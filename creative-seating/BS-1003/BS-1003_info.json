@@ -1,0 +1,35 @@
+{
+  "model": "BS-1003",
+  "catalogue": "bar stool",
+  "catalogue_page": 2,
+  "catalogue_price": 6424,
+  "colours": [
+    "RED",
+    "WHITE",
+    "BLACK"
+  ],
+  "design": "bright red butterfly stool with a separate curved wing back and upswept saddle cushion gas-lift bar stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU leather (estimated), chrome-finished metal",
+  "width_cm": 53,
+  "depth_cm": 53,
+  "height_min_cm": 89,
+  "height_max_cm": 109,
+  "seat_min_cm": 61,
+  "seat_max_cm": 84,
+  "pack": 1,
+  "images": [
+    "BS-1003_1_main.jpg",
+    "BS-1003_2_side.jpg",
+    "BS-1003_3_lifestyle.jpg",
+    "BS-1003_4_lifestyle2.jpg",
+    "BS-1003_5_detail.jpg",
+    "BS-1003_6_dimensions.jpg",
+    "BS-1003_RED_1_main.jpg",
+    "BS-1003_WHITE_1_main.jpg",
+    "BS-1003_BLACK_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
