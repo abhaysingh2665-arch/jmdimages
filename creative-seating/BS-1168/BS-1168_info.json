@@ -1,0 +1,35 @@
+{
+  "model": "BS-1168",
+  "catalogue": "bar stool",
+  "catalogue_page": 6,
+  "catalogue_price": 5830,
+  "colours": [
+    "BLACK",
+    "CAMEL",
+    "GREY"
+  ],
+  "design": "Low bucket-back adjustable stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU and metal (estimated)",
+  "width_cm": 47,
+  "depth_cm": 54,
+  "height_min_cm": 89,
+  "height_max_cm": 109.5,
+  "seat_min_cm": 61,
+  "seat_max_cm": 82,
+  "pack": 1,
+  "images": [
+    "BS-1168_1_main.jpg",
+    "BS-1168_2_side.jpg",
+    "BS-1168_3_lifestyle.jpg",
+    "BS-1168_4_lifestyle2.jpg",
+    "BS-1168_5_detail.jpg",
+    "BS-1168_6_dimensions.jpg",
+    "BS-1168_BLACK_1_main.jpg",
+    "BS-1168_CAMEL_1_main.jpg",
+    "BS-1168_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
