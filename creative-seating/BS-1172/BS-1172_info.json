@@ -1,0 +1,38 @@
+{
+  "model": "BS-1172",
+  "catalogue": "bar stool",
+  "catalogue_page": 9,
+  "catalogue_price": 5445,
+  "colours": [
+    "GREY",
+    "BROWN",
+    "BLACK",
+    "WHITE"
+  ],
+  "design": "Pale cool grey rounded trapezoid padded back on two thin exposed black supports with gap above grey padded seat, four black thin wire legs and bent U foot rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Upholstery and metal (estimated)",
+  "width_cm": 46,
+  "depth_cm": 49,
+  "height_min_cm": 99,
+  "height_max_cm": 99,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1172_1_main.jpg",
+    "BS-1172_2_side.jpg",
+    "BS-1172_3_lifestyle.jpg",
+    "BS-1172_4_lifestyle2.jpg",
+    "BS-1172_5_detail.jpg",
+    "BS-1172_6_dimensions.jpg",
+    "BS-1172_GREY_1_main.jpg",
+    "BS-1172_BROWN_1_main.jpg",
+    "BS-1172_BLACK_1_main.jpg",
+    "BS-1172_WHITE_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "BLACK follows the printed name, but swatch appears pink."
+}
