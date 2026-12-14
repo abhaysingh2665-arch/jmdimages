@@ -1,0 +1,33 @@
+{
+  "model": "BS-1127",
+  "catalogue": "bar stool",
+  "catalogue_page": 5,
+  "catalogue_price": 9240,
+  "colours": [
+    "GREY",
+    "WHITE"
+  ],
+  "design": "Tub stool with open gold arms and gold legs",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Metal and upholstery (estimated)",
+  "width_cm": 51,
+  "depth_cm": 48,
+  "height_min_cm": 98,
+  "height_max_cm": 98,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1127_1_main.jpg",
+    "BS-1127_2_side.jpg",
+    "BS-1127_3_lifestyle.jpg",
+    "BS-1127_4_lifestyle2.jpg",
+    "BS-1127_5_detail.jpg",
+    "BS-1127_6_dimensions.jpg",
+    "BS-1127_WHITE_1_main.jpg",
+    "BS-1127_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
