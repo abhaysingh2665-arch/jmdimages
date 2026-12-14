@@ -1,0 +1,31 @@
+{
+  "model": "BS-1097-ROSE",
+  "catalogue": "bar stool",
+  "catalogue_page": 4,
+  "catalogue_price": 13970,
+  "colours": [
+    "TERRACOTTA"
+  ],
+  "design": "Spindle-back stool with terracotta cushions and light frame",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Wood, metal and PU leather (estimated)",
+  "width_cm": 51,
+  "depth_cm": 48,
+  "height_min_cm": 100,
+  "height_max_cm": 100,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1097-ROSE_1_main.jpg",
+    "BS-1097-ROSE_2_side.jpg",
+    "BS-1097-ROSE_3_lifestyle.jpg",
+    "BS-1097-ROSE_4_lifestyle2.jpg",
+    "BS-1097-ROSE_5_detail.jpg",
+    "BS-1097-ROSE_6_dimensions.jpg",
+    "BS-1097-ROSE_TERRACOTTA_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
