@@ -1,0 +1,33 @@
+{
+  "model": "BS-1011",
+  "catalogue": "bar stool",
+  "catalogue_page": 2,
+  "catalogue_price": 5687,
+  "colours": [
+    "BLACK",
+    "WHITE"
+  ],
+  "design": "Round padded seat with curved chrome arms gas-lift bar stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "PU leather (estimated), chrome-finished metal",
+  "width_cm": 51,
+  "depth_cm": 48,
+  "height_min_cm": 94,
+  "height_max_cm": 107,
+  "seat_min_cm": 64,
+  "seat_max_cm": 84,
+  "pack": 1,
+  "images": [
+    "BS-1011_1_main.jpg",
+    "BS-1011_2_side.jpg",
+    "BS-1011_3_lifestyle.jpg",
+    "BS-1011_4_lifestyle2.jpg",
+    "BS-1011_5_detail.jpg",
+    "BS-1011_6_dimensions.jpg",
+    "BS-1011_BLACK_1_main.jpg",
+    "BS-1011_WHITE_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
