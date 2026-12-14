@@ -1,0 +1,30 @@
+{
+  "model": "BS-1002",
+  "catalogue": "bar stool",
+  "catalogue_page": 2,
+  "catalogue_price": 5687,
+  "colours": [
+    "CREAM"
+  ],
+  "design": "cream ivory smooth padded moon ring gas-lift bar stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU leather (estimated), chrome-finished metal",
+  "width_cm": 50,
+  "depth_cm": 49,
+  "height_min_cm": 79,
+  "height_max_cm": 100,
+  "seat_min_cm": 60,
+  "seat_max_cm": 81,
+  "pack": 1,
+  "images": [
+    "BS-1002_1_main.jpg",
+    "BS-1002_2_side.jpg",
+    "BS-1002_3_lifestyle.jpg",
+    "BS-1002_4_lifestyle2.jpg",
+    "BS-1002_5_detail.jpg",
+    "BS-1002_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
