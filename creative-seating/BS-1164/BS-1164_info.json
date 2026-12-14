@@ -1,0 +1,41 @@
+{
+  "model": "BS-1164",
+  "catalogue": "bar stool",
+  "catalogue_page": 7,
+  "catalogue_price": 9680,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "RED",
+    "GREEN",
+    "BLUE",
+    "GREY"
+  ],
+  "design": "Open barrel-back tufted arm stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Velvet and gold-finished metal (estimated)",
+  "width_cm": 51,
+  "depth_cm": 48,
+  "height_min_cm": 94,
+  "height_max_cm": 107,
+  "seat_min_cm": 64,
+  "seat_max_cm": 84,
+  "pack": 1,
+  "images": [
+    "BS-1164_1_main.jpg",
+    "BS-1164_2_side.jpg",
+    "BS-1164_3_lifestyle.jpg",
+    "BS-1164_4_lifestyle2.jpg",
+    "BS-1164_5_detail.jpg",
+    "BS-1164_6_dimensions.jpg",
+    "BS-1164_BLUE_1_main.jpg",
+    "BS-1164_BLACK_1_main.jpg",
+    "BS-1164_WHITE_1_main.jpg",
+    "BS-1164_RED_1_main.jpg",
+    "BS-1164_GREEN_1_main.jpg",
+    "BS-1164_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
