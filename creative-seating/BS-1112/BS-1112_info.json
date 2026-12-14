@@ -1,0 +1,35 @@
+{
+  "model": "BS-1112",
+  "catalogue": "bar stool",
+  "catalogue_page": 8,
+  "catalogue_price": 4840,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "GREY"
+  ],
+  "design": "Smooth matte black moulded shell with black seat pad, rounded medium height backrest without openings and four long pale wood splayed tapered legs with thin black metal ring footrest and short black mounts",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Moulded plastic, padded seat, wood and metal (estimated)",
+  "width_cm": 46,
+  "depth_cm": 48,
+  "height_min_cm": 98,
+  "height_max_cm": 98,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1112_1_main.jpg",
+    "BS-1112_2_side.jpg",
+    "BS-1112_3_lifestyle.jpg",
+    "BS-1112_4_lifestyle2.jpg",
+    "BS-1112_5_detail.jpg",
+    "BS-1112_6_dimensions.jpg",
+    "BS-1112_BLACK_1_main.jpg",
+    "BS-1112_WHITE_1_main.jpg",
+    "BS-1112_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
