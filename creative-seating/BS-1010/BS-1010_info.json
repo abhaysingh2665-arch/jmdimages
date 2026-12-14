@@ -1,0 +1,30 @@
+{
+  "model": "BS-1010",
+  "catalogue": "bar stool",
+  "catalogue_page": 5,
+  "catalogue_price": 9020,
+  "colours": [
+    "GREEN"
+  ],
+  "design": "Channel-stitched curved back with gold legs",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Metal and upholstery (estimated)",
+  "width_cm": 50,
+  "depth_cm": 49,
+  "height_min_cm": 97,
+  "height_max_cm": 97,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1010_1_main.jpg",
+    "BS-1010_2_side.jpg",
+    "BS-1010_3_lifestyle.jpg",
+    "BS-1010_4_lifestyle2.jpg",
+    "BS-1010_5_detail.jpg",
+    "BS-1010_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
