@@ -1,0 +1,35 @@
+{
+  "model": "BS-1087",
+  "catalogue": "bar stool",
+  "catalogue_page": 2,
+  "catalogue_price": 4730,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "RED"
+  ],
+  "design": "Low-back cantilever footrest gas-lift bar stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU leather (estimated), chrome-finished metal",
+  "width_cm": 36,
+  "depth_cm": 41,
+  "height_min_cm": 66,
+  "height_max_cm": 89,
+  "seat_min_cm": 53,
+  "seat_max_cm": 76,
+  "pack": 1,
+  "images": [
+    "BS-1087_1_main.jpg",
+    "BS-1087_2_side.jpg",
+    "BS-1087_3_lifestyle.jpg",
+    "BS-1087_4_lifestyle2.jpg",
+    "BS-1087_5_detail.jpg",
+    "BS-1087_6_dimensions.jpg",
+    "BS-1087_BLACK_1_main.jpg",
+    "BS-1087_WHITE_1_main.jpg",
+    "BS-1087_RED_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
