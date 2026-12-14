@@ -1,0 +1,35 @@
+{
+  "model": "BS-1113",
+  "catalogue": "bar stool",
+  "catalogue_page": 8,
+  "catalogue_price": 4840,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "GREY"
+  ],
+  "design": "Very low curved black oval wraparound back with narrow open horizontal slot between seat and back, round seat on four natural blonde wood tapered splayed legs with black mounts and thin black circular foot ring",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Moulded plastic, wood and metal (estimated)",
+  "width_cm": 45,
+  "depth_cm": 45,
+  "height_min_cm": 83,
+  "height_max_cm": 83,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1113_1_main.jpg",
+    "BS-1113_2_side.jpg",
+    "BS-1113_3_lifestyle.jpg",
+    "BS-1113_4_lifestyle2.jpg",
+    "BS-1113_5_detail.jpg",
+    "BS-1113_6_dimensions.jpg",
+    "BS-1113_BLACK_1_main.jpg",
+    "BS-1113_WHITE_1_main.jpg",
+    "BS-1113_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
