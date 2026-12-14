@@ -1,0 +1,30 @@
+{
+  "model": "BS-1001",
+  "catalogue": "bar stool",
+  "catalogue_page": 2,
+  "catalogue_price": 4730,
+  "colours": [
+    "BLACK"
+  ],
+  "design": "Ribbed high-back gas-lift stool with chrome disc base and ring footrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU leather, chrome-finished metal",
+  "width_cm": 41.5,
+  "depth_cm": 38.5,
+  "height_min_cm": 97.5,
+  "height_max_cm": 117.5,
+  "seat_min_cm": 58,
+  "seat_max_cm": 78,
+  "pack": 1,
+  "images": [
+    "BS-1001_1_main.jpg",
+    "BS-1001_2_side.jpg",
+    "BS-1001_3_lifestyle.jpg",
+    "BS-1001_4_lifestyle2.jpg",
+    "BS-1001_5_detail.jpg",
+    "BS-1001_6_dimensions.jpg"
+  ],
+  "status": "done"
+}
