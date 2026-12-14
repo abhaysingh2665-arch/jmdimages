@@ -1,0 +1,30 @@
+{
+  "model": "BS-1009",
+  "catalogue": "bar stool",
+  "catalogue_page": 5,
+  "catalogue_price": 6380,
+  "colours": [
+    "TEAL"
+  ],
+  "design": "Round cushioned stool with rectangular back and ring footrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Metal and upholstery (estimated)",
+  "width_cm": 44,
+  "depth_cm": 46,
+  "height_min_cm": 98,
+  "height_max_cm": 98,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1009_1_main.jpg",
+    "BS-1009_2_side.jpg",
+    "BS-1009_3_lifestyle.jpg",
+    "BS-1009_4_lifestyle2.jpg",
+    "BS-1009_5_detail.jpg",
+    "BS-1009_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
