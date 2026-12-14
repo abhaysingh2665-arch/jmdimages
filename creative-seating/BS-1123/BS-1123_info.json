@@ -1,0 +1,31 @@
+{
+  "model": "BS-1123",
+  "catalogue": "bar stool",
+  "catalogue_page": 4,
+  "catalogue_price": 13200,
+  "colours": [
+    "IVORY"
+  ],
+  "design": "Woven grey wraparound back with ivory cushions",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Wood, metal, rope and upholstery (estimated)",
+  "width_cm": 52,
+  "depth_cm": 51,
+  "height_min_cm": 100,
+  "height_max_cm": 100,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1123_1_main.jpg",
+    "BS-1123_2_side.jpg",
+    "BS-1123_3_lifestyle.jpg",
+    "BS-1123_4_lifestyle2.jpg",
+    "BS-1123_5_detail.jpg",
+    "BS-1123_6_dimensions.jpg",
+    "BS-1123_IVORY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
