@@ -1,0 +1,31 @@
+{
+  "model": "BS-1004",
+  "catalogue": "bar stool",
+  "catalogue_page": 3,
+  "catalogue_price": 9350,
+  "colours": [
+    "BLACK"
+  ],
+  "design": "Saddle seat stool with floating backrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Wood, metal and PU leather (estimated)",
+  "width_cm": 46,
+  "depth_cm": 48,
+  "height_min_cm": 97,
+  "height_max_cm": 97,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1004_1_main.jpg",
+    "BS-1004_2_side.jpg",
+    "BS-1004_3_lifestyle.jpg",
+    "BS-1004_4_lifestyle2.jpg",
+    "BS-1004_5_detail.jpg",
+    "BS-1004_6_dimensions.jpg",
+    "BS-1004_BLACK_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
