@@ -1,0 +1,41 @@
+{
+  "model": "BS-1104",
+  "catalogue": "bar stool",
+  "catalogue_page": 7,
+  "catalogue_price": 8470,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "RED",
+    "GREEN",
+    "BLUE",
+    "GREY"
+  ],
+  "design": "Open diamond tufted round-back stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Upholstery and gold-finished metal (estimated)",
+  "width_cm": 50,
+  "depth_cm": 49,
+  "height_min_cm": 79,
+  "height_max_cm": 100,
+  "seat_min_cm": 60,
+  "seat_max_cm": 81,
+  "pack": 1,
+  "images": [
+    "BS-1104_1_main.jpg",
+    "BS-1104_2_side.jpg",
+    "BS-1104_3_lifestyle.jpg",
+    "BS-1104_4_lifestyle2.jpg",
+    "BS-1104_5_detail.jpg",
+    "BS-1104_6_dimensions.jpg",
+    "BS-1104_WHITE_1_main.jpg",
+    "BS-1104_BLACK_1_main.jpg",
+    "BS-1104_RED_1_main.jpg",
+    "BS-1104_GREEN_1_main.jpg",
+    "BS-1104_BLUE_1_main.jpg",
+    "BS-1104_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
