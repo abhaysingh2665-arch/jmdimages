@@ -1,0 +1,38 @@
+{
+  "model": "BS-1173",
+  "catalogue": "bar stool",
+  "catalogue_page": 9,
+  "catalogue_price": 5445,
+  "colours": [
+    "GREY",
+    "BROWN",
+    "BLACK",
+    "WHITE"
+  ],
+  "design": "Light camel brown curved wraparound upholstered low back joining matching padded seat, four slender black wire legs and bent U foot rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Upholstery and metal (estimated)",
+  "width_cm": 47,
+  "depth_cm": 49,
+  "height_min_cm": 96,
+  "height_max_cm": 96,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1173_1_main.jpg",
+    "BS-1173_2_side.jpg",
+    "BS-1173_3_lifestyle.jpg",
+    "BS-1173_4_lifestyle2.jpg",
+    "BS-1173_5_detail.jpg",
+    "BS-1173_6_dimensions.jpg",
+    "BS-1173_GREY_1_main.jpg",
+    "BS-1173_BROWN_1_main.jpg",
+    "BS-1173_BLACK_1_main.jpg",
+    "BS-1173_WHITE_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "BLACK follows the printed name, but swatch appears pink."
+}
