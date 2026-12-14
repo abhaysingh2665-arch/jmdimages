@@ -1,0 +1,30 @@
+{
+  "model": "BS-1029",
+  "catalogue": "bar stool",
+  "catalogue_page": 9,
+  "catalogue_price": 6270,
+  "colours": [
+    "BROWN"
+  ],
+  "design": "Small dark charcoal rectangular back on one wide dark central bracket, round reddish brown wooden seat and four splayed dark metal legs with square foot rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Wood and metal (estimated)",
+  "width_cm": 41,
+  "depth_cm": 45,
+  "height_min_cm": 98,
+  "height_max_cm": 98,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1029_1_main.jpg",
+    "BS-1029_2_side.jpg",
+    "BS-1029_3_lifestyle.jpg",
+    "BS-1029_4_lifestyle2.jpg",
+    "BS-1029_5_detail.jpg",
+    "BS-1029_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
