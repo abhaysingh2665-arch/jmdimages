@@ -1,0 +1,30 @@
+{
+  "model": "BS-1134-WOOD",
+  "catalogue": "bar stool",
+  "catalogue_page": 3,
+  "catalogue_price": 14212,
+  "colours": [
+    "BROWN"
+  ],
+  "design": "Double bolster back stool with wood frame",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Wood, metal and PU leather (estimated)",
+  "width_cm": 45,
+  "depth_cm": 46,
+  "height_min_cm": 97,
+  "height_max_cm": 97,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1134-WOOD_1_main.jpg",
+    "BS-1134-WOOD_2_side.jpg",
+    "BS-1134-WOOD_3_lifestyle.jpg",
+    "BS-1134-WOOD_4_lifestyle2.jpg",
+    "BS-1134-WOOD_5_detail.jpg",
+    "BS-1134-WOOD_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
