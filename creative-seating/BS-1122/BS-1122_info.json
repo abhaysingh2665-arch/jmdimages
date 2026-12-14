@@ -1,0 +1,31 @@
+{
+  "model": "BS-1122",
+  "catalogue": "bar stool",
+  "catalogue_page": 6,
+  "catalogue_price": 4840,
+  "colours": [
+    "MULTICOLOUR"
+  ],
+  "design": "Patchwork shell adjustable stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Fabric and chrome-plated metal (estimated)",
+  "width_cm": 42,
+  "depth_cm": 45,
+  "height_min_cm": 85,
+  "height_max_cm": 106,
+  "seat_min_cm": 60,
+  "seat_max_cm": 81,
+  "pack": 1,
+  "images": [
+    "BS-1122_1_main.jpg",
+    "BS-1122_2_side.jpg",
+    "BS-1122_3_lifestyle.jpg",
+    "BS-1122_4_lifestyle2.jpg",
+    "BS-1122_5_detail.jpg",
+    "BS-1122_6_dimensions.jpg",
+    "BS-1122_MULTICOLOUR_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
