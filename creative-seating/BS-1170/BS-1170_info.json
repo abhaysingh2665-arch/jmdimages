@@ -1,0 +1,35 @@
+{
+  "model": "BS-1170",
+  "catalogue": "bar stool",
+  "catalogue_page": 6,
+  "catalogue_price": 8360,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "GREY"
+  ],
+  "design": "Button-tufted adjustable arm stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Velvet and chrome-plated metal (estimated)",
+  "width_cm": 51,
+  "depth_cm": 48,
+  "height_min_cm": 94,
+  "height_max_cm": 107,
+  "seat_min_cm": 64,
+  "seat_max_cm": 84,
+  "pack": 1,
+  "images": [
+    "BS-1170_1_main.jpg",
+    "BS-1170_2_side.jpg",
+    "BS-1170_3_lifestyle.jpg",
+    "BS-1170_4_lifestyle2.jpg",
+    "BS-1170_5_detail.jpg",
+    "BS-1170_6_dimensions.jpg",
+    "BS-1170_GREY_1_main.jpg",
+    "BS-1170_BLACK_1_main.jpg",
+    "BS-1170_WHITE_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
