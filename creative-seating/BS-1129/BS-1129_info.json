@@ -1,0 +1,31 @@
+{
+  "model": "BS-1129",
+  "catalogue": "bar stool",
+  "catalogue_page": 9,
+  "catalogue_price": 5500,
+  "colours": [
+    "BROWN"
+  ],
+  "design": "Curved open black spindle back with six upright rods and curved top, round light tan brown padded seat on black rim, four curved tubular black metal legs with ring footrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Upholstery and metal (estimated)",
+  "width_cm": 44,
+  "depth_cm": 46,
+  "height_min_cm": 94,
+  "height_max_cm": 94,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1129_1_main.jpg",
+    "BS-1129_2_side.jpg",
+    "BS-1129_3_lifestyle.jpg",
+    "BS-1129_4_lifestyle2.jpg",
+    "BS-1129_5_detail.jpg",
+    "BS-1129_6_dimensions.jpg",
+    "BS-1129_BROWN_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
