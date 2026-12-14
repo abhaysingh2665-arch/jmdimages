@@ -1,0 +1,30 @@
+{
+  "model": "BS-1159",
+  "catalogue": "bar stool",
+  "catalogue_page": 8,
+  "catalogue_price": 9020,
+  "colours": [
+    "IVORY"
+  ],
+  "design": "Ivory padded sloping armchair stool, darker grey outer shell, plain unbranded back, four tapered black legs with gold tips and square gold foot rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Upholstery and metal (estimated)",
+  "width_cm": 51,
+  "depth_cm": 51,
+  "height_min_cm": 102,
+  "height_max_cm": 102,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1159_1_main.jpg",
+    "BS-1159_2_side.jpg",
+    "BS-1159_3_lifestyle.jpg",
+    "BS-1159_4_lifestyle2.jpg",
+    "BS-1159_5_detail.jpg",
+    "BS-1159_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
