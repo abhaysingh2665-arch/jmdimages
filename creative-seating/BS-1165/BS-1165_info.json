@@ -1,0 +1,41 @@
+{
+  "model": "BS-1165",
+  "catalogue": "bar stool",
+  "catalogue_page": 7,
+  "catalogue_price": 9680,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "RED",
+    "GREEN",
+    "BLUE",
+    "GREY"
+  ],
+  "design": "Tufted arm stool with gold trim",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Upholstery and gold-finished metal (estimated)",
+  "width_cm": 51,
+  "depth_cm": 48,
+  "height_min_cm": 94,
+  "height_max_cm": 107,
+  "seat_min_cm": 64,
+  "seat_max_cm": 84,
+  "pack": 1,
+  "images": [
+    "BS-1165_1_main.jpg",
+    "BS-1165_2_side.jpg",
+    "BS-1165_3_lifestyle.jpg",
+    "BS-1165_4_lifestyle2.jpg",
+    "BS-1165_5_detail.jpg",
+    "BS-1165_6_dimensions.jpg",
+    "BS-1165_GREY_1_main.jpg",
+    "BS-1165_BLACK_1_main.jpg",
+    "BS-1165_WHITE_1_main.jpg",
+    "BS-1165_RED_1_main.jpg",
+    "BS-1165_GREEN_1_main.jpg",
+    "BS-1165_BLUE_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
