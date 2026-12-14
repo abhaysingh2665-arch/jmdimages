@@ -1,0 +1,31 @@
+{
+  "model": "BS-1106",
+  "catalogue": "bar stool",
+  "catalogue_page": 5,
+  "catalogue_price": 11660,
+  "colours": [
+    "GOLD"
+  ],
+  "design": "Diamond lattice stool with sled legs",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Metal (estimated)",
+  "width_cm": 45,
+  "depth_cm": 49,
+  "height_min_cm": 102,
+  "height_max_cm": 102,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1106_1_main.jpg",
+    "BS-1106_2_side.jpg",
+    "BS-1106_3_lifestyle.jpg",
+    "BS-1106_4_lifestyle2.jpg",
+    "BS-1106_5_detail.jpg",
+    "BS-1106_6_dimensions.jpg",
+    "BS-1106_GOLD_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
