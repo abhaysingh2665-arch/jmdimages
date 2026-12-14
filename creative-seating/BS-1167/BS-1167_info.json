@@ -1,0 +1,35 @@
+{
+  "model": "BS-1167",
+  "catalogue": "bar stool",
+  "catalogue_page": 6,
+  "catalogue_price": 5720,
+  "colours": [
+    "BLACK",
+    "CAMEL",
+    "GREY"
+  ],
+  "design": "Split padded back adjustable stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU and metal (estimated)",
+  "width_cm": 42,
+  "depth_cm": 45,
+  "height_min_cm": 87,
+  "height_max_cm": 108,
+  "seat_min_cm": 60,
+  "seat_max_cm": 81,
+  "pack": 1,
+  "images": [
+    "BS-1167_1_main.jpg",
+    "BS-1167_2_side.jpg",
+    "BS-1167_3_lifestyle.jpg",
+    "BS-1167_4_lifestyle2.jpg",
+    "BS-1167_5_detail.jpg",
+    "BS-1167_6_dimensions.jpg",
+    "BS-1167_CAMEL_1_main.jpg",
+    "BS-1167_BLACK_1_main.jpg",
+    "BS-1167_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
