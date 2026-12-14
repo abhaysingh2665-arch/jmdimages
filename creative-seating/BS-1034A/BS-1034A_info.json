@@ -1,0 +1,30 @@
+{
+  "model": "BS-1034A",
+  "catalogue": "bar stool",
+  "catalogue_page": 2,
+  "catalogue_price": 6160,
+  "colours": [
+    "BLACK"
+  ],
+  "design": "black tub seat with low wraparound sloping back with narrow vertical stitched channels on inside and smooth outside gas-lift bar stool",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU leather (estimated), chrome-finished metal",
+  "width_cm": 47,
+  "depth_cm": 54,
+  "height_min_cm": 89,
+  "height_max_cm": 109.5,
+  "seat_min_cm": 61,
+  "seat_max_cm": 82,
+  "pack": 1,
+  "images": [
+    "BS-1034A_1_main.jpg",
+    "BS-1034A_2_side.jpg",
+    "BS-1034A_3_lifestyle.jpg",
+    "BS-1034A_4_lifestyle2.jpg",
+    "BS-1034A_5_detail.jpg",
+    "BS-1034A_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
