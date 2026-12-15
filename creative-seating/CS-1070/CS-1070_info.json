@@ -1,0 +1,40 @@
+{
+  "model": "CS-1070",
+  "catalogue": "hotel chair",
+  "catalogue_page": 2,
+  "catalogue_price": 4070,
+  "colours": [
+    "ORANGE",
+    "WHITE",
+    "RED",
+    "BLACK",
+    "BLUE"
+  ],
+  "design": "Orange armless chair with angular irregular branch lattice backrest, open lumbar gap, slim seat and four matching legs",
+  "product_type": "CHAIR",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Polypropylene (estimated)",
+  "width_cm": 47,
+  "depth_cm": 52,
+  "height_min_cm": 82,
+  "height_max_cm": 82,
+  "seat_min_cm": 46,
+  "seat_max_cm": 46,
+  "pack": 1,
+  "images": [
+    "CS-1070_1_main.jpg",
+    "CS-1070_2_side.jpg",
+    "CS-1070_3_lifestyle.jpg",
+    "CS-1070_4_lifestyle2.jpg",
+    "CS-1070_5_detail.jpg",
+    "CS-1070_6_dimensions.jpg",
+    "CS-1070_ORANGE_1_main.jpg",
+    "CS-1070_WHITE_1_main.jpg",
+    "CS-1070_RED_1_main.jpg",
+    "CS-1070_BLACK_1_main.jpg",
+    "CS-1070_BLUE_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Unlabelled swatches. Verify lattice pattern and shade."
+}
