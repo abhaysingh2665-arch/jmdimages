@@ -1,0 +1,32 @@
+{
+  "model": "BS-1090",
+  "catalogue": "bar stool",
+  "catalogue_page": 11,
+  "catalogue_price": 10560,
+  "colours": [
+    "BLACK"
+  ],
+  "design": "Dark woven curved back and seat with brown bentwood arms, braced legs and front rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "yes",
+  "upholstered": "no",
+  "material": "Wood and woven fibre (estimated)",
+  "width_cm": 53,
+  "depth_cm": 51,
+  "height_min_cm": 102,
+  "height_max_cm": 102,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1090_1_main.jpg",
+    "BS-1090_2_side.jpg",
+    "BS-1090_3_lifestyle.jpg",
+    "BS-1090_4_lifestyle2.jpg",
+    "BS-1090_5_detail.jpg",
+    "BS-1090_6_dimensions.jpg",
+    "BS-1090_BLACK_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Standard colour labelled Black. Frame appears brown. Verify arm connections and weaving."
+}
