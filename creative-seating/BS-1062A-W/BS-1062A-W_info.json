@@ -1,0 +1,30 @@
+{
+  "model": "BS-1062A-W",
+  "catalogue": "bar stool",
+  "catalogue_page": 11,
+  "catalogue_price": 4730,
+  "colours": [
+    "BLACK"
+  ],
+  "design": "Backless industrial stool with square light wood seat and four flared black pressed metal legs and square black rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Steel and wood (estimated)",
+  "width_cm": 43,
+  "depth_cm": 43,
+  "height_min_cm": 75,
+  "height_max_cm": 75,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1062A-W_1_main.jpg",
+    "BS-1062A-W_2_side.jpg",
+    "BS-1062A-W_3_lifestyle.jpg",
+    "BS-1062A-W_4_lifestyle2.jpg",
+    "BS-1062A-W_5_detail.jpg",
+    "BS-1062A-W_6_dimensions.jpg"
+  ],
+  "status": "needs_review"
+}
