@@ -1,0 +1,61 @@
+[
+  {
+    "model": "BS-1070",
+    "catalogue": "bar stool",
+    "catalogue_page": 12,
+    "catalogue_price": 1210,
+    "colours": [
+      "BEIGE"
+    ],
+    "design": "Round light beige natural wood disc seat on four thin straight chrome wire legs with single circular chrome hoop on the floor and four small black glides. No middle rail",
+    "product_type": "STOOL_SEATING",
+    "arms": "no",
+    "upholstered": "no",
+    "material": "Wood and chrome-plated metal (estimated)",
+    "width_cm": 35,
+    "depth_cm": 35,
+    "height_min_cm": 46,
+    "height_max_cm": 46,
+    "seat_min_cm": 46,
+    "seat_max_cm": 46,
+    "pack": 1,
+    "images": [
+      "BS-1070_1_main.jpg",
+      "BS-1070_2_side.jpg",
+      "BS-1070_3_lifestyle.jpg",
+      "BS-1070_4_lifestyle2.jpg",
+      "BS-1070_5_detail.jpg",
+      "BS-1070_6_dimensions.jpg",
+      "BS-1070_BEIGE_1_main.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "No labelled swatch. Beige denotes photographed natural wood tone. Dimensions estimated from proportions."
+  },
+  {
+    "model": "BS-1070",
+    "catalogue": "bar stool",
+    "catalogue_page": 12,
+    "catalogue_price": 1210,
+    "colours": [
+      "BEIGE"
+    ],
+    "design": "Round light beige natural wood disc seat on four thin straight chrome wire legs with single circular chrome hoop on the floor and four small black glides. No middle rail",
+    "product_type": "STOOL_SEATING",
+    "arms": "no",
+    "upholstered": "no",
+    "material": "Wood and chrome-plated metal (estimated)",
+    "width_cm": 35,
+    "depth_cm": 35,
+    "height_min_cm": 46,
+    "height_max_cm": 46,
+    "seat_min_cm": 46,
+    "seat_max_cm": 46,
+    "pack": 2,
+    "images": [
+      "BS-1070_SET2_1_main.jpg",
+      "BS-1070_SET2_3_lifestyle.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "No labelled swatch. Beige denotes photographed natural wood tone. Dimensions estimated from proportions."
+  }
+]
