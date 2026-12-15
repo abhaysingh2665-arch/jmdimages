@@ -1,0 +1,32 @@
+{
+  "model": "S-028",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "ORANGE"
+  ],
+  "design": "Burnt orange compact tub armchair with two buttons in the tall curved back, low rounded arms, single seat cushion and covered base",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Fabric (estimated)",
+  "width_cm": 76,
+  "depth_cm": 79,
+  "height_min_cm": 83,
+  "height_max_cm": 83,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-028_1_main.jpg",
+    "S-028_2_side.jpg",
+    "S-028_3_lifestyle.jpg",
+    "S-028_4_lifestyle2.jpg",
+    "S-028_5_detail.jpg",
+    "S-028_6_dimensions.jpg",
+    "S-028_ORANGE_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
