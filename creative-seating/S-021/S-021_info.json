@@ -1,0 +1,32 @@
+{
+  "model": "S-021",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "GREY"
+  ],
+  "design": "Charcoal grey two-seat sofa with rolled arms, two tilted back cushions, two seat pads and dark tapered wooden legs",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Fabric (estimated)",
+  "width_cm": 154,
+  "depth_cm": 84,
+  "height_min_cm": 83,
+  "height_max_cm": 83,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-021_1_main.jpg",
+    "S-021_2_side.jpg",
+    "S-021_3_lifestyle.jpg",
+    "S-021_4_lifestyle2.jpg",
+    "S-021_5_detail.jpg",
+    "S-021_6_dimensions.jpg",
+    "S-021_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
