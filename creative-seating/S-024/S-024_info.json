@@ -1,0 +1,32 @@
+{
+  "model": "S-024",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "GREY"
+  ],
+  "design": "Grey two-seat sofa with single button tufted back, two separate seat cushions, slightly flared arms and slim splayed dark legs",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Fabric and wood (estimated)",
+  "width_cm": 150,
+  "depth_cm": 81,
+  "height_min_cm": 83,
+  "height_max_cm": 83,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-024_1_main.jpg",
+    "S-024_2_side.jpg",
+    "S-024_3_lifestyle.jpg",
+    "S-024_4_lifestyle2.jpg",
+    "S-024_5_detail.jpg",
+    "S-024_6_dimensions.jpg",
+    "S-024_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
