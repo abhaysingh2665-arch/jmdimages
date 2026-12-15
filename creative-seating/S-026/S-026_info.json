@@ -1,0 +1,32 @@
+{
+  "model": "S-026",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "GREY"
+  ],
+  "design": "Dark grey oversized square lounge armchair with broad straight arms, vertical channels down seat front, single loose back cushion and low chrome plinth",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Fabric and metal (estimated)",
+  "width_cm": 96,
+  "depth_cm": 88,
+  "height_min_cm": 76,
+  "height_max_cm": 76,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-026_1_main.jpg",
+    "S-026_2_side.jpg",
+    "S-026_3_lifestyle.jpg",
+    "S-026_4_lifestyle2.jpg",
+    "S-026_5_detail.jpg",
+    "S-026_6_dimensions.jpg",
+    "S-026_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
