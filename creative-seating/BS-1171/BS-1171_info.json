@@ -1,0 +1,37 @@
+{
+  "model": "BS-1171",
+  "catalogue": "bar stool",
+  "catalogue_page": 10,
+  "catalogue_price": 4840,
+  "colours": [
+    "YELLOW",
+    "BLACK",
+    "WHITE",
+    "GREY"
+  ],
+  "design": "Bright yellow low squared back and rounded seat, four pale wood legs with thin black square footrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU, wood and metal (estimated)",
+  "width_cm": 43,
+  "depth_cm": 44,
+  "height_min_cm": 88,
+  "height_max_cm": 88,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1171_1_main.jpg",
+    "BS-1171_2_side.jpg",
+    "BS-1171_3_lifestyle.jpg",
+    "BS-1171_4_lifestyle2.jpg",
+    "BS-1171_5_detail.jpg",
+    "BS-1171_6_dimensions.jpg",
+    "BS-1171_YELLOW_1_main.jpg",
+    "BS-1171_BLACK_1_main.jpg",
+    "BS-1171_WHITE_1_main.jpg",
+    "BS-1171_GREY_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
