@@ -1,0 +1,36 @@
+{
+  "model": "BS-1175",
+  "catalogue": "bar stool",
+  "catalogue_page": 11,
+  "catalogue_price": 6776,
+  "colours": [
+    "WHITE",
+    "BLACK",
+    "GREY"
+  ],
+  "design": "Round white padded seat with wide curved black back, four splayed black legs and square footrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU and metal (estimated)",
+  "width_cm": 47,
+  "depth_cm": 48,
+  "height_min_cm": 93,
+  "height_max_cm": 93,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1175_1_main.jpg",
+    "BS-1175_2_side.jpg",
+    "BS-1175_3_lifestyle.jpg",
+    "BS-1175_4_lifestyle2.jpg",
+    "BS-1175_5_detail.jpg",
+    "BS-1175_6_dimensions.jpg",
+    "BS-1175_WHITE_1_main.jpg",
+    "BS-1175_BLACK_1_main.jpg",
+    "BS-1175_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Assumed swatches apply to seat pad only."
+}
