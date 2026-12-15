@@ -1,0 +1,40 @@
+{
+  "model": "BS-1100",
+  "catalogue": "bar stool",
+  "catalogue_page": 10,
+  "catalogue_price": 2970,
+  "colours": [
+    "YELLOW",
+    "BLACK",
+    "WHITE",
+    "RED",
+    "GREY"
+  ],
+  "design": "Mustard yellow shallow saddle shell, thin black wire sled legs with two distinct side floor runners and double front foot rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Moulded plastic and metal (estimated)",
+  "width_cm": 43,
+  "depth_cm": 42,
+  "height_min_cm": 75,
+  "height_max_cm": 75,
+  "seat_min_cm": 68,
+  "seat_max_cm": 68,
+  "pack": 1,
+  "images": [
+    "BS-1100_1_main.jpg",
+    "BS-1100_2_side.jpg",
+    "BS-1100_3_lifestyle.jpg",
+    "BS-1100_4_lifestyle2.jpg",
+    "BS-1100_5_detail.jpg",
+    "BS-1100_6_dimensions.jpg",
+    "BS-1100_YELLOW_1_main.jpg",
+    "BS-1100_BLACK_1_main.jpg",
+    "BS-1100_WHITE_1_main.jpg",
+    "BS-1100_RED_1_main.jpg",
+    "BS-1100_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Seat height excludes the raised rear lip. Material and edge stitching require confirmation."
+}
