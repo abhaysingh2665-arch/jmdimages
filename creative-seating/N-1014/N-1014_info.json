@@ -1,0 +1,42 @@
+{
+  "model": "N-1014",
+  "catalogue": "hotel chair",
+  "catalogue_page": 2,
+  "catalogue_price": 4070,
+  "colours": [
+    "ORANGE",
+    "GREEN",
+    "YELLOW",
+    "RED",
+    "BLACK",
+    "WHITE"
+  ],
+  "design": "Orange armless chair with wide diamond lattice back, solid matching seat and four flared orange legs, seamless solid plastic without stitching or upholstery",
+  "product_type": "CHAIR",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Polypropylene (estimated)",
+  "width_cm": 47,
+  "depth_cm": 53,
+  "height_min_cm": 83,
+  "height_max_cm": 83,
+  "seat_min_cm": 46,
+  "seat_max_cm": 46,
+  "pack": 1,
+  "images": [
+    "N-1014_1_main.jpg",
+    "N-1014_2_side.jpg",
+    "N-1014_3_lifestyle.jpg",
+    "N-1014_4_lifestyle2.jpg",
+    "N-1014_5_detail.jpg",
+    "N-1014_6_dimensions.jpg",
+    "N-1014_ORANGE_1_main.jpg",
+    "N-1014_GREEN_1_main.jpg",
+    "N-1014_YELLOW_1_main.jpg",
+    "N-1014_RED_1_main.jpg",
+    "N-1014_BLACK_1_main.jpg",
+    "N-1014_WHITE_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Photo interpreted as ORANGE. Verify colours from swatches."
+}
