@@ -1,0 +1,31 @@
+{
+  "model": "BS-1020",
+  "catalogue": "bar stool",
+  "catalogue_page": 12,
+  "catalogue_price": 4840,
+  "colours": [
+    "BLACK"
+  ],
+  "design": "Backless black round padded gas lift stool, black lever chrome centre column with small forward loop footrest and round chrome disc base",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU and chrome-plated metal (estimated)",
+  "width_cm": 38,
+  "depth_cm": 40,
+  "height_min_cm": 62,
+  "height_max_cm": 82,
+  "seat_min_cm": 62,
+  "seat_max_cm": 82,
+  "pack": 1,
+  "images": [
+    "BS-1020_1_main.jpg",
+    "BS-1020_2_side.jpg",
+    "BS-1020_3_lifestyle.jpg",
+    "BS-1020_4_lifestyle2.jpg",
+    "BS-1020_5_detail.jpg",
+    "BS-1020_6_dimensions.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Black photographed finish, made to order. Height range estimated."
+}
