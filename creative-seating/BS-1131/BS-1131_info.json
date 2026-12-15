@@ -1,0 +1,37 @@
+{
+  "model": "BS-1131",
+  "catalogue": "bar stool",
+  "catalogue_page": 11,
+  "catalogue_price": 5280,
+  "colours": [
+    "BLACK",
+    "WHITE",
+    "GREY",
+    "YELLOW"
+  ],
+  "design": "Black moulded stool with perforated low rectangular back, solid seat, four slim black legs and rectangular rail, monochrome",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Polypropylene (estimated)",
+  "width_cm": 44,
+  "depth_cm": 46,
+  "height_min_cm": 92,
+  "height_max_cm": 92,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1131_1_main.jpg",
+    "BS-1131_2_side.jpg",
+    "BS-1131_3_lifestyle.jpg",
+    "BS-1131_4_lifestyle2.jpg",
+    "BS-1131_5_detail.jpg",
+    "BS-1131_6_dimensions.jpg",
+    "BS-1131_BLACK_1_main.jpg",
+    "BS-1131_WHITE_1_main.jpg",
+    "BS-1131_GREY_1_main.jpg",
+    "BS-1131_YELLOW_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
