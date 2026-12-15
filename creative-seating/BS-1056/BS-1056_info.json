@@ -1,0 +1,34 @@
+{
+  "model": "BS-1056",
+  "catalogue": "bar stool",
+  "catalogue_page": 12,
+  "catalogue_price": 4477,
+  "colours": [
+    "BLACK",
+    "BROWN"
+  ],
+  "design": "Black round padded rolling stool with semicircle padded backrest supported by two chrome rods, chrome gas lift, five arched chrome legs with black casters",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU and chrome-plated metal (estimated)",
+  "width_cm": 46,
+  "depth_cm": 48,
+  "height_min_cm": 73,
+  "height_max_cm": 93,
+  "seat_min_cm": 45,
+  "seat_max_cm": 65,
+  "pack": 1,
+  "images": [
+    "BS-1056_1_main.jpg",
+    "BS-1056_2_side.jpg",
+    "BS-1056_3_lifestyle.jpg",
+    "BS-1056_4_lifestyle2.jpg",
+    "BS-1056_5_detail.jpg",
+    "BS-1056_6_dimensions.jpg",
+    "BS-1056_BLACK_1_main.jpg",
+    "BS-1056_BROWN_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Estimated adjustable caster stool. Confirm height range."
+}
