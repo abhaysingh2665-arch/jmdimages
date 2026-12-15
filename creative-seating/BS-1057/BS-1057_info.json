@@ -1,0 +1,65 @@
+[
+  {
+    "model": "BS-1057",
+    "catalogue": "bar stool",
+    "catalogue_page": 12,
+    "catalogue_price": 2090,
+    "colours": [
+      "RED",
+      "BLACK"
+    ],
+    "design": "Red round padded seat with circular channels, black lever, chrome gas lift with circular ring and arched chrome legs with flat glides",
+    "product_type": "STOOL_SEATING",
+    "arms": "no",
+    "upholstered": "yes",
+    "material": "PU and chrome-plated metal (estimated)",
+    "width_cm": 42,
+    "depth_cm": 42,
+    "height_min_cm": 45,
+    "height_max_cm": 65,
+    "seat_min_cm": 45,
+    "seat_max_cm": 65,
+    "pack": 1,
+    "images": [
+      "BS-1057_1_main.jpg",
+      "BS-1057_2_side.jpg",
+      "BS-1057_3_lifestyle.jpg",
+      "BS-1057_4_lifestyle2.jpg",
+      "BS-1057_5_detail.jpg",
+      "BS-1057_6_dimensions.jpg",
+      "BS-1057_RED_1_main.jpg",
+      "BS-1057_BLACK_1_main.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "Estimated low gas lift range 45 to 65 cm. Foot count and stitching inferred."
+  },
+  {
+    "model": "BS-1057",
+    "catalogue": "bar stool",
+    "catalogue_page": 12,
+    "catalogue_price": 2090,
+    "colours": [
+      "RED",
+      "BLACK"
+    ],
+    "design": "Red round padded seat with circular channels, black lever, chrome gas lift with circular ring and arched chrome legs with flat glides",
+    "product_type": "STOOL_SEATING",
+    "arms": "no",
+    "upholstered": "yes",
+    "material": "PU and chrome-plated metal (estimated)",
+    "width_cm": 42,
+    "depth_cm": 42,
+    "height_min_cm": 45,
+    "height_max_cm": 65,
+    "seat_min_cm": 45,
+    "seat_max_cm": 65,
+    "pack": 2,
+    "images": [
+      "BS-1057_RED_SET2_1_main.jpg",
+      "BS-1057_BLACK_SET2_1_main.jpg",
+      "BS-1057_SET2_3_lifestyle.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "Estimated low gas lift range 45 to 65 cm. Foot count and stitching inferred."
+  }
+]
