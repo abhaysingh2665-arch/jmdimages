@@ -1,0 +1,32 @@
+{
+  "model": "S-023",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "RED"
+  ],
+  "design": "Deep red two-seat sofa with thick curved arms flowing to floor, two tall separate back cushions and two split seat pads above solid red front apron",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Fabric (estimated)",
+  "width_cm": 164,
+  "depth_cm": 86,
+  "height_min_cm": 88,
+  "height_max_cm": 88,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-023_1_main.jpg",
+    "S-023_2_side.jpg",
+    "S-023_3_lifestyle.jpg",
+    "S-023_4_lifestyle2.jpg",
+    "S-023_5_detail.jpg",
+    "S-023_6_dimensions.jpg",
+    "S-023_RED_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
