@@ -1,0 +1,43 @@
+{
+  "model": "BS-1094",
+  "catalogue": "bar stool",
+  "catalogue_page": 10,
+  "catalogue_price": 8140,
+  "colours": [
+    "BLACK",
+    "GREY",
+    "WHITE",
+    "RED",
+    "ORANGE",
+    "YELLOW",
+    "BLUE"
+  ],
+  "design": "Smooth black high-back shell with thin black padded seat on four tapered natural beech legs with square wood footrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Polypropylene, seat pad and wood (estimated)",
+  "width_cm": 46,
+  "depth_cm": 50,
+  "height_min_cm": 105,
+  "height_max_cm": 105,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1094_1_main.jpg",
+    "BS-1094_2_side.jpg",
+    "BS-1094_3_lifestyle.jpg",
+    "BS-1094_4_lifestyle2.jpg",
+    "BS-1094_5_detail.jpg",
+    "BS-1094_6_dimensions.jpg",
+    "BS-1094_BLACK_1_main.jpg",
+    "BS-1094_GREY_1_main.jpg",
+    "BS-1094_WHITE_1_main.jpg",
+    "BS-1094_RED_1_main.jpg",
+    "BS-1094_ORANGE_1_main.jpg",
+    "BS-1094_YELLOW_1_main.jpg",
+    "BS-1094_BLUE_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
