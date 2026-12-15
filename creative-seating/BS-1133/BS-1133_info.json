@@ -1,0 +1,38 @@
+{
+  "model": "BS-1133",
+  "catalogue": "bar stool",
+  "catalogue_page": 11,
+  "catalogue_price": 5060,
+  "colours": [
+    "WHITE",
+    "BLACK",
+    "GREY",
+    "YELLOW"
+  ],
+  "design": "Red moulded stool with wide rounded perforated low back, crescent opening above seat, four slim red legs and box rail, monochrome",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Polypropylene (estimated)",
+  "width_cm": 45,
+  "depth_cm": 46,
+  "height_min_cm": 94,
+  "height_max_cm": 94,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1133_1_main.jpg",
+    "BS-1133_2_side.jpg",
+    "BS-1133_3_lifestyle.jpg",
+    "BS-1133_4_lifestyle2.jpg",
+    "BS-1133_5_detail.jpg",
+    "BS-1133_6_dimensions.jpg",
+    "BS-1133_WHITE_1_main.jpg",
+    "BS-1133_BLACK_1_main.jpg",
+    "BS-1133_GREY_1_main.jpg",
+    "BS-1133_YELLOW_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Photo red is not listed as standard. Only white, black, grey and yellow are swatched."
+}
