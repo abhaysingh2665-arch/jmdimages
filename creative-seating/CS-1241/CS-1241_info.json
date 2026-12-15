@@ -1,0 +1,38 @@
+{
+  "model": "CS-1241",
+  "catalogue": "hotel chair",
+  "catalogue_page": 2,
+  "catalogue_price": 3190,
+  "colours": [
+    "GREEN",
+    "BLACK",
+    "BROWN",
+    "GREY"
+  ],
+  "design": "Olive green slim frame with matching open arms, honey cane mesh inserts in seat and back, four slim green legs",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "no",
+  "material": "Polypropylene and cane-style mesh (estimated)",
+  "width_cm": 54,
+  "depth_cm": 54,
+  "height_min_cm": 83,
+  "height_max_cm": 83,
+  "seat_min_cm": 46,
+  "seat_max_cm": 46,
+  "pack": 1,
+  "images": [
+    "CS-1241_1_main.jpg",
+    "CS-1241_2_side.jpg",
+    "CS-1241_3_lifestyle.jpg",
+    "CS-1241_4_lifestyle2.jpg",
+    "CS-1241_5_detail.jpg",
+    "CS-1241_6_dimensions.jpg",
+    "CS-1241_GREEN_1_main.jpg",
+    "CS-1241_BLACK_1_main.jpg",
+    "CS-1241_BROWN_1_main.jpg",
+    "CS-1241_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Verify woven seat material and frame colours."
+}
