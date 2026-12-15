@@ -1,0 +1,36 @@
+{
+  "model": "BS-1098",
+  "catalogue": "bar stool",
+  "catalogue_page": 11,
+  "catalogue_price": 5280,
+  "colours": [
+    "YELLOW",
+    "BLACK",
+    "GREY"
+  ],
+  "design": "Ochre yellow stool with wavy sculpted back, open lumbar area, slim legs and matching footrest",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Moulded plastic (estimated)",
+  "width_cm": 49,
+  "depth_cm": 47,
+  "height_min_cm": 93,
+  "height_max_cm": 93,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1098_1_main.jpg",
+    "BS-1098_2_side.jpg",
+    "BS-1098_3_lifestyle.jpg",
+    "BS-1098_4_lifestyle2.jpg",
+    "BS-1098_5_detail.jpg",
+    "BS-1098_6_dimensions.jpg",
+    "BS-1098_YELLOW_1_main.jpg",
+    "BS-1098_BLACK_1_main.jpg",
+    "BS-1098_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Yellow swatch and photo appear ochre. Confirm material, seam details and rail configuration."
+}
