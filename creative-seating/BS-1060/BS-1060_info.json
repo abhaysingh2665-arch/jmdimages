@@ -1,0 +1,63 @@
+[
+  {
+    "model": "BS-1060",
+    "catalogue": "bar stool",
+    "catalogue_page": 12,
+    "catalogue_price": 1100,
+    "colours": [
+      "RED",
+      "BLACK"
+    ],
+    "design": "Smooth round red padded seat supported by four chrome tube legs bent at top and bottom, joined to one circular chrome ring at floor level. No intermediate footrest",
+    "product_type": "STOOL_SEATING",
+    "arms": "no",
+    "upholstered": "yes",
+    "material": "PU and chrome-plated metal (estimated)",
+    "width_cm": 36,
+    "depth_cm": 36,
+    "height_min_cm": 48,
+    "height_max_cm": 48,
+    "seat_min_cm": 48,
+    "seat_max_cm": 48,
+    "pack": 1,
+    "images": [
+      "BS-1060_1_main.jpg",
+      "BS-1060_2_side.jpg",
+      "BS-1060_3_lifestyle.jpg",
+      "BS-1060_4_lifestyle2.jpg",
+      "BS-1060_5_detail.jpg",
+      "BS-1060_6_dimensions.jpg",
+      "BS-1060_RED_1_main.jpg",
+      "BS-1060_BLACK_1_main.jpg"
+    ],
+    "status": "needs_review"
+  },
+  {
+    "model": "BS-1060",
+    "catalogue": "bar stool",
+    "catalogue_page": 12,
+    "catalogue_price": 1100,
+    "colours": [
+      "RED",
+      "BLACK"
+    ],
+    "design": "Smooth round red padded seat supported by four chrome tube legs bent at top and bottom, joined to one circular chrome ring at floor level. No intermediate footrest",
+    "product_type": "STOOL_SEATING",
+    "arms": "no",
+    "upholstered": "yes",
+    "material": "PU and chrome-plated metal (estimated)",
+    "width_cm": 36,
+    "depth_cm": 36,
+    "height_min_cm": 48,
+    "height_max_cm": 48,
+    "seat_min_cm": 48,
+    "seat_max_cm": 48,
+    "pack": 2,
+    "images": [
+      "BS-1060_RED_SET2_1_main.jpg",
+      "BS-1060_BLACK_SET2_1_main.jpg",
+      "BS-1060_SET2_3_lifestyle.jpg"
+    ],
+    "status": "needs_review"
+  }
+]
