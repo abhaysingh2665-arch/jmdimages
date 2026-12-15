@@ -1,0 +1,32 @@
+{
+  "model": "S-027",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "YELLOW"
+  ],
+  "design": "Mustard yellow block armchair with square arms, angled single back cushion, loose seat cushion, open shadow recess below front rail",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Fabric (estimated)",
+  "width_cm": 85,
+  "depth_cm": 84,
+  "height_min_cm": 81,
+  "height_max_cm": 81,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-027_1_main.jpg",
+    "S-027_2_side.jpg",
+    "S-027_3_lifestyle.jpg",
+    "S-027_4_lifestyle2.jpg",
+    "S-027_5_detail.jpg",
+    "S-027_6_dimensions.jpg",
+    "S-027_YELLOW_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
