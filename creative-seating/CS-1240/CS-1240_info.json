@@ -1,0 +1,73 @@
+[
+  {
+    "model": "CS-1240",
+    "catalogue": "hotel chair",
+    "catalogue_page": 2,
+    "catalogue_price": 2640,
+    "colours": [
+      "BLACK",
+      "GREEN",
+      "BROWN",
+      "GREY"
+    ],
+    "design": "Black slim armless frame with honey cane mesh inserts in both seat and back, four slim black legs",
+    "product_type": "CHAIR",
+    "arms": "no",
+    "upholstered": "no",
+    "material": "Polypropylene and cane-style mesh (estimated)",
+    "width_cm": 47,
+    "depth_cm": 52,
+    "height_min_cm": 82,
+    "height_max_cm": 82,
+    "seat_min_cm": 46,
+    "seat_max_cm": 46,
+    "pack": 1,
+    "images": [
+      "CS-1240_1_main.jpg",
+      "CS-1240_2_side.jpg",
+      "CS-1240_3_lifestyle.jpg",
+      "CS-1240_4_lifestyle2.jpg",
+      "CS-1240_5_detail.jpg",
+      "CS-1240_6_dimensions.jpg",
+      "CS-1240_BLACK_1_main.jpg",
+      "CS-1240_GREEN_1_main.jpg",
+      "CS-1240_BROWN_1_main.jpg",
+      "CS-1240_GREY_1_main.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "Verify woven seat material and frame colours."
+  },
+  {
+    "model": "CS-1240",
+    "catalogue": "hotel chair",
+    "catalogue_page": 2,
+    "catalogue_price": 2640,
+    "colours": [
+      "BLACK",
+      "GREEN",
+      "BROWN",
+      "GREY"
+    ],
+    "design": "Black slim armless frame with honey cane mesh inserts in both seat and back, four slim black legs",
+    "product_type": "CHAIR",
+    "arms": "no",
+    "upholstered": "no",
+    "material": "Polypropylene and cane-style mesh (estimated)",
+    "width_cm": 47,
+    "depth_cm": 52,
+    "height_min_cm": 82,
+    "height_max_cm": 82,
+    "seat_min_cm": 46,
+    "seat_max_cm": 46,
+    "pack": 2,
+    "images": [
+      "CS-1240_BLACK_SET2_1_main.jpg",
+      "CS-1240_GREEN_SET2_1_main.jpg",
+      "CS-1240_BROWN_SET2_1_main.jpg",
+      "CS-1240_GREY_SET2_1_main.jpg",
+      "CS-1240_SET2_3_lifestyle.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "Verify woven seat material and frame colours."
+  }
+]
