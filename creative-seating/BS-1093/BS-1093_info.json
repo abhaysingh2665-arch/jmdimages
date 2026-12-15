@@ -1,0 +1,39 @@
+{
+  "model": "BS-1093",
+  "catalogue": "bar stool",
+  "catalogue_page": 10,
+  "catalogue_price": 4840,
+  "colours": [
+    "BLACK",
+    "GREY",
+    "WHITE",
+    "RED",
+    "YELLOW"
+  ],
+  "design": "Diamond lattice black scoop back, black seat, four slender bronze legs and square bronze foot rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "Lattice shell, seat pad and metal (estimated)",
+  "width_cm": 47,
+  "depth_cm": 46,
+  "height_min_cm": 90,
+  "height_max_cm": 90,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1093_1_main.jpg",
+    "BS-1093_2_side.jpg",
+    "BS-1093_3_lifestyle.jpg",
+    "BS-1093_4_lifestyle2.jpg",
+    "BS-1093_5_detail.jpg",
+    "BS-1093_6_dimensions.jpg",
+    "BS-1093_BLACK_1_main.jpg",
+    "BS-1093_GREY_1_main.jpg",
+    "BS-1093_WHITE_1_main.jpg",
+    "BS-1093_RED_1_main.jpg",
+    "BS-1093_YELLOW_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
