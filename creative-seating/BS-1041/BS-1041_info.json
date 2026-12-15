@@ -1,0 +1,40 @@
+{
+  "model": "BS-1041",
+  "catalogue": "bar stool",
+  "catalogue_page": 10,
+  "catalogue_price": 5500,
+  "colours": [
+    "RED",
+    "BLACK",
+    "WHITE",
+    "YELLOW",
+    "GREY"
+  ],
+  "design": "Red shallow rounded scoop seat with tiny curved lip, four pale wooden legs and square black foot rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU, wood and metal (estimated)",
+  "width_cm": 43,
+  "depth_cm": 43,
+  "height_min_cm": 80,
+  "height_max_cm": 80,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1041_1_main.jpg",
+    "BS-1041_2_side.jpg",
+    "BS-1041_3_lifestyle.jpg",
+    "BS-1041_4_lifestyle2.jpg",
+    "BS-1041_5_detail.jpg",
+    "BS-1041_6_dimensions.jpg",
+    "BS-1041_RED_1_main.jpg",
+    "BS-1041_BLACK_1_main.jpg",
+    "BS-1041_WHITE_1_main.jpg",
+    "BS-1041_YELLOW_1_main.jpg",
+    "BS-1041_GREY_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Wood option INR 5500 pictured. Metal option INR 4730 also listed."
+}
