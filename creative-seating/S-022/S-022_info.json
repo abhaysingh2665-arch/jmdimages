@@ -1,0 +1,32 @@
+{
+  "model": "S-022",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "BROWN"
+  ],
+  "design": "Cognac brown leather-look two-seater with two loose back cushions and two seat pads, low slim straight arms and tapered wood legs",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "PU leather and wood (estimated)",
+  "width_cm": 156,
+  "depth_cm": 84,
+  "height_min_cm": 82,
+  "height_max_cm": 82,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-022_1_main.jpg",
+    "S-022_2_side.jpg",
+    "S-022_3_lifestyle.jpg",
+    "S-022_4_lifestyle2.jpg",
+    "S-022_5_detail.jpg",
+    "S-022_6_dimensions.jpg",
+    "S-022_BROWN_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
