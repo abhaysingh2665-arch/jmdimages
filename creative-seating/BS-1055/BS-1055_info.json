@@ -1,0 +1,31 @@
+{
+  "model": "BS-1055",
+  "catalogue": "bar stool",
+  "catalogue_page": 12,
+  "catalogue_price": 4400,
+  "colours": [
+    "BLACK"
+  ],
+  "design": "Dark black padded round stool with narrow curved horizontal rectangular back pad on a single black support, black gas lift, lever and black five-spoke caster base",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "yes",
+  "material": "PU and metal (estimated)",
+  "width_cm": 45,
+  "depth_cm": 47,
+  "height_min_cm": 70,
+  "height_max_cm": 90,
+  "seat_min_cm": 45,
+  "seat_max_cm": 65,
+  "pack": 1,
+  "images": [
+    "BS-1055_1_main.jpg",
+    "BS-1055_2_side.jpg",
+    "BS-1055_3_lifestyle.jpg",
+    "BS-1055_4_lifestyle2.jpg",
+    "BS-1055_5_detail.jpg",
+    "BS-1055_6_dimensions.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Very dark photographed colour may be brown. Height range estimated."
+}
