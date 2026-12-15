@@ -1,0 +1,41 @@
+{
+  "model": "BS-1108",
+  "catalogue": "bar stool",
+  "catalogue_page": 10,
+  "catalogue_price": 5214,
+  "colours": [
+    "RED",
+    "BLACK",
+    "GREY",
+    "WHITE",
+    "BLUE",
+    "YELLOW"
+  ],
+  "design": "Red wide semicircular spindle back and red round seat with four splayed wood legs with wood square rail",
+  "product_type": "STOOL_SEATING",
+  "arms": "no",
+  "upholstered": "no",
+  "material": "Wood and moulded plastic (estimated)",
+  "width_cm": 47,
+  "depth_cm": 47,
+  "height_min_cm": 100,
+  "height_max_cm": 100,
+  "seat_min_cm": 75,
+  "seat_max_cm": 75,
+  "pack": 1,
+  "images": [
+    "BS-1108_1_main.jpg",
+    "BS-1108_2_side.jpg",
+    "BS-1108_3_lifestyle.jpg",
+    "BS-1108_4_lifestyle2.jpg",
+    "BS-1108_5_detail.jpg",
+    "BS-1108_6_dimensions.jpg",
+    "BS-1108_RED_1_main.jpg",
+    "BS-1108_BLACK_1_main.jpg",
+    "BS-1108_GREY_1_main.jpg",
+    "BS-1108_WHITE_1_main.jpg",
+    "BS-1108_BLUE_1_main.jpg",
+    "BS-1108_YELLOW_1_main.jpg"
+  ],
+  "status": "needs_review"
+}
