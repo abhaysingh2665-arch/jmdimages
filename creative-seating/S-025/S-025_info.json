@@ -1,0 +1,32 @@
+{
+  "model": "S-025",
+  "catalogue": "bar stool",
+  "catalogue_page": 16,
+  "catalogue_price": null,
+  "colours": [
+    "BROWN"
+  ],
+  "design": "Dark brown armchair, thick raised headrest and lumbar cushion, square arms, box seat and short dark tapered feet",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "yes",
+  "material": "Fabric (estimated)",
+  "width_cm": 84,
+  "depth_cm": 85,
+  "height_min_cm": 91,
+  "height_max_cm": 91,
+  "seat_min_cm": 44,
+  "seat_max_cm": 44,
+  "pack": 1,
+  "images": [
+    "S-025_1_main.jpg",
+    "S-025_2_side.jpg",
+    "S-025_3_lifestyle.jpg",
+    "S-025_4_lifestyle2.jpg",
+    "S-025_5_detail.jpg",
+    "S-025_6_dimensions.jpg",
+    "S-025_BROWN_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Also hotel chair catalogue page 22. Neither page shows a price. Pair eligibility unknown. Dimensions, materials and hidden views estimated. CHAIR used for lounge seating."
+}
