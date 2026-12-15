@@ -1,0 +1,32 @@
+{
+  "model": "G-01",
+  "catalogue": "bar stool",
+  "catalogue_page": 13,
+  "catalogue_price": null,
+  "colours": [
+    "BROWN"
+  ],
+  "design": "Cafe armchair with dark brown woven back and seat, curved wood-tone arms, four wood-tone legs with dark bindings and cross-braces",
+  "product_type": "CHAIR",
+  "arms": "yes",
+  "upholstered": "no",
+  "material": "Woven fibre and wood-tone frame (estimated)",
+  "width_cm": 54,
+  "depth_cm": 55,
+  "height_min_cm": 81,
+  "height_max_cm": 81,
+  "seat_min_cm": 46,
+  "seat_max_cm": 46,
+  "pack": 1,
+  "images": [
+    "G-01_1_main.jpg",
+    "G-01_2_side.jpg",
+    "G-01_3_lifestyle.jpg",
+    "G-01_4_lifestyle2.jpg",
+    "G-01_5_detail.jpg",
+    "G-01_6_dimensions.jpg",
+    "G-01_BROWN_1_main.jpg"
+  ],
+  "status": "needs_review",
+  "review_note": "Room image only. Price and pair eligibility unknown. Chair depicted individually. Verify whether table is bundled."
+}
