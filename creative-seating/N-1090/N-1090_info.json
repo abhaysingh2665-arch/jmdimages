@@ -1,0 +1,81 @@
+[
+  {
+    "model": "N-1090",
+    "catalogue": "hotel chair",
+    "catalogue_page": 2,
+    "catalogue_price": 2178,
+    "colours": [
+      "GREEN",
+      "BLACK",
+      "BEIGE",
+      "ORANGE",
+      "RED",
+      "GREY"
+    ],
+    "design": "Sage green armless chair with rounded rectangular natural cane mesh back panel, matching solid sage seat and four slim sage legs",
+    "product_type": "CHAIR",
+    "arms": "no",
+    "upholstered": "no",
+    "material": "Polypropylene and cane-style mesh (estimated)",
+    "width_cm": 46,
+    "depth_cm": 51,
+    "height_min_cm": 81,
+    "height_max_cm": 81,
+    "seat_min_cm": 45,
+    "seat_max_cm": 45,
+    "pack": 1,
+    "images": [
+      "N-1090_1_main.jpg",
+      "N-1090_2_side.jpg",
+      "N-1090_3_lifestyle.jpg",
+      "N-1090_4_lifestyle2.jpg",
+      "N-1090_5_detail.jpg",
+      "N-1090_6_dimensions.jpg",
+      "N-1090_GREEN_1_main.jpg",
+      "N-1090_BLACK_1_main.jpg",
+      "N-1090_BEIGE_1_main.jpg",
+      "N-1090_ORANGE_1_main.jpg",
+      "N-1090_RED_1_main.jpg",
+      "N-1090_GREY_1_main.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "Tan swatch interpreted as BEIGE and sage as GREEN. Confirm weave and material."
+  },
+  {
+    "model": "N-1090",
+    "catalogue": "hotel chair",
+    "catalogue_page": 2,
+    "catalogue_price": 2178,
+    "colours": [
+      "GREEN",
+      "BLACK",
+      "BEIGE",
+      "ORANGE",
+      "RED",
+      "GREY"
+    ],
+    "design": "Sage green armless chair with rounded rectangular natural cane mesh back panel, matching solid sage seat and four slim sage legs",
+    "product_type": "CHAIR",
+    "arms": "no",
+    "upholstered": "no",
+    "material": "Polypropylene and cane-style mesh (estimated)",
+    "width_cm": 46,
+    "depth_cm": 51,
+    "height_min_cm": 81,
+    "height_max_cm": 81,
+    "seat_min_cm": 45,
+    "seat_max_cm": 45,
+    "pack": 2,
+    "images": [
+      "N-1090_GREEN_SET2_1_main.jpg",
+      "N-1090_BLACK_SET2_1_main.jpg",
+      "N-1090_BEIGE_SET2_1_main.jpg",
+      "N-1090_ORANGE_SET2_1_main.jpg",
+      "N-1090_RED_SET2_1_main.jpg",
+      "N-1090_GREY_SET2_1_main.jpg",
+      "N-1090_SET2_3_lifestyle.jpg"
+    ],
+    "status": "needs_review",
+    "review_note": "Tan swatch interpreted as BEIGE and sage as GREEN. Confirm weave and material."
+  }
+]
