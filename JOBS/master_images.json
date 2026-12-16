@@ -6051,6 +6051,7 @@
 "GEO-8821/GEO-8821_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6061,6 +6062,7 @@
 "size": "Depth from wall 7.5 cm x Length 35 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6071,6 +6073,7 @@
 "size": "Depth from wall 7.5 cm x Length 50 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6084,6 +6087,7 @@
 "GEO-8822/GEO-8822_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6094,6 +6098,7 @@
 "size": "Height 7 cm x Length 35 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6104,6 +6109,7 @@
 "size": "Height 7 cm x Length 50 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6117,6 +6123,7 @@
 "GEO-8842/GEO-8842_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6127,6 +6134,7 @@
 "size": "Width 8 cm x Height 18 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6137,6 +6145,7 @@
 "size": "Diameter 23 cm x Height 28 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6149,6 +6158,7 @@
 "GEO-9194-8A/GEO-9194-8A_6_catalogue_v8.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6162,6 +6172,7 @@
 "GEO-9711/GEO-9711_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6172,6 +6183,7 @@
 "size": "Diameter 15 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6182,6 +6194,7 @@
 "size": "Diameter 20 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6195,6 +6208,7 @@
 "GEO-99431/GEO-99431_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6205,6 +6219,7 @@
 "size": "Height 5 cm x Depth from wall 10 cm x Length 46 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6215,6 +6230,7 @@
 "size": "Height 5 cm x Depth from wall 10 cm x Length 60 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6227,6 +6243,7 @@
 "GEO-BAM-4/GEO-BAM-4_6_catalogue_v8.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6239,6 +6256,7 @@
 "GEO-DZ068/GEO-DZ068_6_catalogue_v8.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6249,6 +6267,7 @@
 "size": "65 cm tall x 11 cm wide, a tall slim sconce that fits beside beds, sofas, mirrors and doorways",
 "truth": [],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6262,6 +6281,7 @@
 "GEO-FY08/GEO-FY08_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6272,6 +6292,7 @@
 "size": "Diameter 25 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6282,6 +6303,7 @@
 "size": "Diameter 40 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6295,6 +6317,7 @@
 "GEO-GEH-RING/GEO-GEH-RING_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6305,6 +6328,7 @@
 "size": "Diameter 40 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6315,6 +6339,7 @@
 "size": "Diameter 60 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6325,6 +6350,7 @@
 "size": "Diameter 90 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6335,6 +6361,7 @@
 "size": "Height 13 cm x Depth from wall 15 cm x Length 40 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6345,6 +6372,7 @@
 "size": "Height 13 cm x Depth from wall 15 cm x Length 60 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6355,6 +6383,7 @@
 "size": "Height 13 cm x Depth from wall 15 cm x Length 40 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6365,6 +6394,7 @@
 "size": "Height 13 cm x Depth from wall 15 cm x Length 60 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6377,6 +6407,7 @@
 "GEO-GEW-318/GEO-GEW-318_6_catalogue_v8.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6387,6 +6418,7 @@
 "size": "Height 60 cm x Depth from wall 5 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6397,6 +6429,7 @@
 "size": "Height 80 cm x Depth from wall 5 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6407,6 +6440,7 @@
 "size": "Height 60 cm x Depth from wall 5 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6417,6 +6451,7 @@
 "size": "Height 80 cm x Depth from wall 5 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6429,6 +6464,7 @@
 "GEO-LED-3X-AB/GEO-LED-3X-AB_6_catalogue_v8.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6441,6 +6477,7 @@
 "GEO-LED-5X-AB/GEO-LED-5X-AB_6_catalogue_v8.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6454,6 +6491,7 @@
 "GEO-MB/GEO-MB_ref_catalogue_page.jpg"
 ],
 "make": [
+"1_main_v10",
 "4_dimensions_v10"
 ]
 },
@@ -6464,6 +6502,7 @@
 "size": "Width 15 cm x Depth from wall 6 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
 ]
 },
@@ -6474,7 +6513,2436 @@
 "size": "Width 25 cm x Depth from wall 6 cm",
 "truth": [],
 "make": [
+"1_main_v10",
 "2_room_v10"
+]
+},
+{
+"sku": "GEO-0012-1",
+"brand": "geo",
+"product": "0012-1 Antique Brass and Black and Gold Pendant Light, 1 x E27",
+"size": "Diameter 280 mm, overall drop up to 1500 mm",
+"truth": [
+"GEO-0012-1/GEO-0012-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0016-GY",
+"brand": "geo",
+"product": "0016-GY Black & Sand Grey Pendant Light, 1 x E27, 23 cm",
+"size": "Diameter 23 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-0016-GY/GEO-0016-GY_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-002-C-1",
+"brand": "geo",
+"product": "002-C-1 Black & Light Wood Ceiling Light, LED, 35 cm",
+"size": "Diameter 35 cm x Height 19 cm",
+"truth": [
+"GEO-002-C-1/GEO-002-C-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-002-C-2",
+"brand": "geo",
+"product": "002-C-2 Black & Light Wood Ceiling Light, LED, 35 cm",
+"size": "Diameter 35 cm x Height 22 cm",
+"truth": [
+"GEO-002-C-2/GEO-002-C-2_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0040-1AB",
+"brand": "geo",
+"product": "0040-1AB Antique Brass Wall Light, 7W LED, 12 cm",
+"size": "Diameter 12 cm x Height 5 cm",
+"truth": [
+"GEO-0040-1AB/GEO-0040-1AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0050-1AC",
+"brand": "geo",
+"product": "0050-1AC Antique Copper Wall Light, 6W LED, 14 cm",
+"size": "Diameter 14 cm x Width 7 cm x Height 9 cm",
+"truth": [
+"GEO-0050-1AC/GEO-0050-1AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0050-1WH",
+"brand": "geo",
+"product": "0050-1WH White Wall Light, 6W LED, 14 cm",
+"size": "Width 7 cm x Height 9 cm x Depth from wall 14 cm",
+"truth": [
+"GEO-0050-1WH/GEO-0050-1WH_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-006-H",
+"brand": "geo",
+"product": "006-H Black Pendant Light, 1 x E27, 27.5 cm",
+"size": "Diameter 27.5 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-006-H/GEO-006-H_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0060-1AB",
+"brand": "geo",
+"product": "0060-1AB Antique Brass Wall Light, 7W LED, 14 cm",
+"size": "Diameter 14 cm x Width 7 cm x Height 9 cm",
+"truth": [
+"GEO-0060-1AB/GEO-0060-1AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0060-1WD",
+"brand": "geo",
+"product": "0060-1WD Brown Wall Light, 7W LED, 14 cm",
+"size": "Diameter 14 cm x Width 7 cm x Height 9 cm",
+"truth": [
+"GEO-0060-1WD/GEO-0060-1WD_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0080-1AB",
+"brand": "geo",
+"product": "0080-1AB Antique Brass Wall Light, 7W LED, 13 cm",
+"size": "Diameter 13 cm x Length 10 cm x Height 7 cm",
+"truth": [
+"GEO-0080-1AB/GEO-0080-1AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0080-1AC",
+"brand": "geo",
+"product": "0080-1AC Antique Copper Wall Light, 7W LED, 13 cm",
+"size": "Diameter 13 cm x Length 10 cm x Height 7 cm",
+"truth": [
+"GEO-0080-1AC/GEO-0080-1AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0090-WH",
+"brand": "geo",
+"product": "0090-WH White Wall Light, 12W LED, 21 cm",
+"size": "Diameter 6.5 cm x Length 21 cm x Height 6.5 cm",
+"truth": [
+"GEO-0090-WH/GEO-0090-WH_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-028-1",
+"brand": "geo",
+"product": "028-1 Rustic Pendant Light, 1 x E27, 30 cm",
+"size": "Diameter 30 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-028-1/GEO-028-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-029-1",
+"brand": "geo",
+"product": "029-1 Rustic Gold & Gold Pendant Light, 1 x E27, 30 cm",
+"size": "Diameter 30 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-029-1/GEO-029-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-037-1",
+"brand": "geo",
+"product": "037-1 Antique Brass & Black Pendant Light, 1 x E27, 23 cm",
+"size": "Diameter 23 cm x Height 130 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-037-1/GEO-037-1_6_catalogue_v8.jpg",
+"GEO-037-1/GEO-037-1_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0480-0350",
+"brand": "geo",
+"product": "0350-1 / 0480-1 Pendant Light",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-0480-0350/GEO-0480-0350_6_catalogue_v8.jpg",
+"GEO-0480-0350/GEO-0480-0350_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0480-0350-350",
+"brand": "geo",
+"product": "0350-1 Black Pendant Light, 1 x E27, 35 cm",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-0480-0350-480",
+"brand": "geo",
+"product": "0480-1 Black Pendant Light, 3 x E27, 48 cm",
+"size": "Diameter 48 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-054-1",
+"brand": "geo",
+"product": "054-1 Antique Brass Pendant Light, 1 x E27, 20 cm",
+"size": "Diameter 20 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-054-1/GEO-054-1_6_catalogue_v8.jpg",
+"GEO-054-1/GEO-054-1_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-066-1300",
+"brand": "geo",
+"product": "066-1300 Matt Black Floor Lamp, 1 x E27, 130 cm",
+"size": "Diameter 38 cm x Height 130 cm",
+"truth": [
+"GEO-066-1300/GEO-066-1300_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1023-1BK",
+"brand": "geo",
+"product": "1023-1BK Black Wall Light, 1 x E27, 35.5 cm",
+"size": "Width 14.5 cm x Height 35.5 cm x Depth from wall 17 cm",
+"truth": [
+"GEO-1023-1BK/GEO-1023-1BK_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1025",
+"brand": "geo",
+"product": "1025 Pendant Light",
+"size": "Diameter 40 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-1025/GEO-1025_6_catalogue_v8.jpg",
+"GEO-1025/GEO-1025_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1025-1000",
+"brand": "geo",
+"product": "1025 Antique Brass Pendant Light, LED, 100 cm",
+"size": "Diameter 100 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1025-400",
+"brand": "geo",
+"product": "1025 Antique Brass Pendant Light, LED, 40 cm",
+"size": "Diameter 40 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1025-600",
+"brand": "geo",
+"product": "1025 Antique Brass Pendant Light, LED, 60 cm",
+"size": "Diameter 60 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1025-800",
+"brand": "geo",
+"product": "1025 Antique Brass Pendant Light, LED, 80 cm",
+"size": "Diameter 80 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-10305-3GD",
+"brand": "geo",
+"product": "10305-3GD Matt Gold Pendant Light, 1 x E27, 34 cm",
+"size": "Diameter 34 cm x Height 140 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-10305-3GD/GEO-10305-3GD_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1155-1000",
+"brand": "geo",
+"product": "1155-1000 Rose Gold Pendant Light, LED",
+"size": "Width 400 mm, length 1100 mm, overall drop up to 1500 mm",
+"truth": [
+"GEO-1155-1000/GEO-1155-1000_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1163-1500",
+"brand": "geo",
+"product": "1163-1500 Black Pendant Light, LED",
+"size": "Width 470 mm, length 1500 mm, overall drop up to 1500 mm",
+"truth": [
+"GEO-1163-1500/GEO-1163-1500_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1215",
+"brand": "geo",
+"product": "1215 Pendant Light",
+"size": "Diameter 40 cm x Height 140 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-1215/GEO-1215_6_catalogue_v8.jpg",
+"GEO-1215/GEO-1215_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1215-400",
+"brand": "geo",
+"product": "1215 Antique Brass Pendant Light, LED, 40 cm",
+"size": "Diameter 40 cm x Height 140 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1215-600",
+"brand": "geo",
+"product": "1215 Antique Brass Pendant Light, LED, 60 cm",
+"size": "Diameter 60 cm x Height 140 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1215-800",
+"brand": "geo",
+"product": "1215 Antique Brass Pendant Light, LED, 80 cm",
+"size": "Diameter 80 cm x Height 140 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-12239-6",
+"brand": "geo",
+"product": "12239-6 Black Pendant Light, 6 x E27, 80 cm",
+"size": "Length 80 cm x Width 25 cm x Height 110 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-12239-6/GEO-12239-6_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1225-1",
+"brand": "geo",
+"product": "1225-1 Antique Brass Pendant Light, 1 x E27, 29 cm",
+"size": "Diameter 29 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-1225-1/GEO-1225-1_6_catalogue_v8.jpg",
+"GEO-1225-1/GEO-1225-1_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-1417-W-BK-GD",
+"brand": "geo",
+"product": "1417-W BK-GD Black and Gold Wall Light, 1 x E27",
+"size": "Depth 300 mm, width 150 mm",
+"truth": [
+"GEO-1417-W-BK-GD/GEO-1417-W-BK-GD_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-150X200-BK",
+"brand": "geo",
+"product": "150 X 200 Black Marble Pendant Light, LED, 15 cm",
+"size": "Diameter 15 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-150X200-BK/GEO-150X200-BK_6_catalogue_v8.jpg",
+"GEO-150X200-BK/GEO-150X200-BK_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-150X200-WH",
+"brand": "geo",
+"product": "150 X 200 White Marble Pendant Light, LED, 15 cm",
+"size": "Diameter 15 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-150X200-WH/GEO-150X200-WH_6_catalogue_v8.jpg",
+"GEO-150X200-WH/GEO-150X200-WH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-16016-GR",
+"brand": "geo",
+"product": "16016-GR Green & White Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-16016-GR/GEO-16016-GR_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-16016-GY",
+"brand": "geo",
+"product": "16016-GY White & Grey Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-16016-GY/GEO-16016-GY_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-16017-GR",
+"brand": "geo",
+"product": "16017-GR Green & White Pendant Light, 1 x E27, 28 cm",
+"size": "Diameter 28 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-16017-GR/GEO-16017-GR_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-16017-GY",
+"brand": "geo",
+"product": "16017-GY Grey & White Pendant Light, 1 x E27, 28 cm",
+"size": "Diameter 28 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-16017-GY/GEO-16017-GY_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-16035-200-BK",
+"brand": "geo",
+"product": "16035-200 BK Black & White & Chrome Pendant Light, 1 x E27, 20 cm",
+"size": "Diameter 20 cm x Height 131.5 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-16035-200-BK/GEO-16035-200-BK_6_catalogue_v8.jpg",
+"GEO-16035-200-BK/GEO-16035-200-BK_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-16035-250-WH",
+"brand": "geo",
+"product": "16035-250 WH White & Chrome Pendant Light, 1 x E27, 20 cm",
+"size": "Diameter 20 cm x Height 131.5 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-16035-250-WH/GEO-16035-250-WH_6_catalogue_v8.jpg",
+"GEO-16035-250-WH/GEO-16035-250-WH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-19038-6-6",
+"brand": "geo",
+"product": "19038-6+6 Antique Brass Pendant Light, 12 x E14, 61 cm",
+"size": "Diameter 61 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-19038-6-6/GEO-19038-6-6_6_catalogue_v8.jpg",
+"GEO-19038-6-6/GEO-19038-6-6_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2002",
+"brand": "geo",
+"product": "2002 Wall Light",
+"size": "Width 22 cm x Depth from wall 8 cm",
+"truth": [
+"GEO-2002/GEO-2002_6_catalogue_v8.jpg",
+"GEO-2002/GEO-2002_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2002-220",
+"brand": "geo",
+"product": "2002 White & Rose Gold Wall Light, LED, 22 cm",
+"size": "Width 22 cm x Depth from wall 8 cm",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2002-320",
+"brand": "geo",
+"product": "2002 White & Rose Gold Wall Light, LED, 32 cm",
+"size": "Width 32 cm x Depth from wall 8 cm",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-20021-1",
+"brand": "geo",
+"product": "20021-1 Black & White Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-20021-1/GEO-20021-1_6_catalogue_v8.jpg",
+"GEO-20021-1/GEO-20021-1_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-200836-1-AM",
+"brand": "geo",
+"product": "200836-1 Gold & Amber Glass Pendant Light, 1 x E14, 30 cm",
+"size": "Diameter 30 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-200836-1-AM/GEO-200836-1-AM_6_catalogue_v8.jpg",
+"GEO-200836-1-AM/GEO-200836-1-AM_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-200836-1-SM",
+"brand": "geo",
+"product": "200836-1 Gold & Smoke Glass Pendant Light, 1 x E14, 30 cm",
+"size": "Diameter 30 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-200836-1-SM/GEO-200836-1-SM_6_catalogue_v8.jpg",
+"GEO-200836-1-SM/GEO-200836-1-SM_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-200MM-C",
+"brand": "geo",
+"product": "200MM Satin Nickel Pendant Light, 1 x E27, 20 cm",
+"size": "Diameter 20 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-200MM-C/GEO-200MM-C_6_catalogue_v8.jpg",
+"GEO-200MM-C/GEO-200MM-C_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2013L",
+"brand": "geo",
+"product": "2013L Pendant Light",
+"size": "Length 120 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2013L/GEO-2013L_6_catalogue_v8.jpg",
+"GEO-2013L/GEO-2013L_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2013L-1200",
+"brand": "geo",
+"product": "2013L Antique Brass Pendant Light, LED, 120 cm",
+"size": "Length 120 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2013L-1500",
+"brand": "geo",
+"product": "2013L Antique Brass Pendant Light, LED, 150 cm",
+"size": "Length 150 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2014-H",
+"brand": "geo",
+"product": "2014-H Pendant Light",
+"size": "Diameter 36 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2014-H/GEO-2014-H_6_catalogue_v8.jpg",
+"GEO-2014-H/GEO-2014-H_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2014-H-360",
+"brand": "geo",
+"product": "2014-H Rustic Black Pendant Light, 1 x E27, 36 cm",
+"size": "Diameter 36 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2014-H-450",
+"brand": "geo",
+"product": "2014-H Rustic Black Pendant Light, 1 x E27, 45 cm",
+"size": "Diameter 45 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2016-1",
+"brand": "geo",
+"product": "2016-1 Black & Off White Pendant Light, 1 x E27, 30 cm",
+"size": "Diameter 30 cm x Height 180 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2016-1/GEO-2016-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2017-1BK",
+"brand": "geo",
+"product": "2017-1BK Black Pendant Light, 1 x E27, 30 cm",
+"size": "Diameter 30 cm x Height 180 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2017-1BK/GEO-2017-1BK_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-20188-1-CH",
+"brand": "geo",
+"product": "20188-1 Chrome Pendant Light, 1 x E27, 28 cm",
+"size": "Diameter 28 cm x Height 200 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-20188-1-CH/GEO-20188-1-CH_6_catalogue_v8.jpg",
+"GEO-20188-1-CH/GEO-20188-1-CH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-20188-1-COP",
+"brand": "geo",
+"product": "20188-1 Copper Pendant Light, 1 x E27, 28 cm",
+"size": "Diameter 28 cm x Height 200 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-20188-1-COP/GEO-20188-1-COP_6_catalogue_v8.jpg",
+"GEO-20188-1-COP/GEO-20188-1-COP_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-20188-1-GD",
+"brand": "geo",
+"product": "20188-1 Gold Pendant Light, 1 x E27, 28 cm",
+"size": "Diameter 28 cm x Height 200 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-20188-1-GD/GEO-20188-1-GD_6_catalogue_v8.jpg",
+"GEO-20188-1-GD/GEO-20188-1-GD_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2023-3",
+"brand": "geo",
+"product": "2023-3 Gold Pendant Light, LED",
+"size": "Length 1040 mm, overall drop up to 1200 mm, fixture height 400 mm",
+"truth": [
+"GEO-2023-3/GEO-2023-3_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-20485-CP",
+"brand": "geo",
+"product": "20485-CP Antique Copper and White Wall Light, 1 x G9, 25 cm",
+"size": "Diameter 15 cm x Width 10 cm x Height 25 cm",
+"truth": [
+"GEO-20485-CP/GEO-20485-CP_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2109-320",
+"brand": "geo",
+"product": "2109-320 Black Pendant Light, LED",
+"size": "Diameter 320 mm, overall drop up to 1500 mm",
+"truth": [
+"GEO-2109-320/GEO-2109-320_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2204-1",
+"brand": "geo",
+"product": "2204-1 Black & White Pendant Light, 1 x E27, 30 cm",
+"size": "Diameter 30 cm x Height 100 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2204-1/GEO-2204-1_6_catalogue_v8.jpg",
+"GEO-2204-1/GEO-2204-1_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2205-DW",
+"brand": "geo",
+"product": "2205-DW Dark Wood & White Pendant Light, 1 x E27, 17.5 cm",
+"size": "Diameter 17.5 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2205-DW/GEO-2205-DW_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2205-LW",
+"brand": "geo",
+"product": "2205-LW Light Wood & White Pendant Light, 1 x E27, 17.5 cm",
+"size": "Diameter 17.5 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2205-LW/GEO-2205-LW_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2206-1BL",
+"brand": "geo",
+"product": "2206-1BL Rustic Blue & Gold Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2206-1BL/GEO-2206-1BL_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2206-1BR",
+"brand": "geo",
+"product": "2206-1BR Rustic Brown & Gold Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2206-1BR/GEO-2206-1BR_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2206-1GR",
+"brand": "geo",
+"product": "2206-1GR Rustic Green & Gold Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2206-1GR/GEO-2206-1GR_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2206-1RED",
+"brand": "geo",
+"product": "2206-1RED Rustic Red & Gold Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2206-1RED/GEO-2206-1RED_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2206-LW",
+"brand": "geo",
+"product": "2206-LW Light Wood & White Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2206-LW/GEO-2206-LW_6_catalogue_v8.jpg",
+"GEO-2206-LW/GEO-2206-LW_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2207-AB",
+"brand": "geo",
+"product": "2207-AB Pendant Light",
+"size": "Diameter 30 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2207-AB/GEO-2207-AB_6_catalogue_v8.jpg",
+"GEO-2207-AB/GEO-2207-AB_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2207-AB-300",
+"brand": "geo",
+"product": "2207-AB Antique Brass & Gold Pendant Light, 1 x E27, 30 cm",
+"size": "Diameter 30 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2207-AB-420",
+"brand": "geo",
+"product": "2207-AB Antique Brass & Gold Pendant Light, 1 x E27, 42 cm",
+"size": "Diameter 42 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2208-AB",
+"brand": "geo",
+"product": "2208-AB Antique Brass & Gold Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2208-AB/GEO-2208-AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2208-AC",
+"brand": "geo",
+"product": "2208-AC Antique Copper & Gold Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2208-AC/GEO-2208-AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2208-RUSTIC",
+"brand": "geo",
+"product": "2208-RUSTIC Rustic Copper Pendant Light, 1 x E27, 16 cm",
+"size": "Diameter 16 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2208-RUSTIC/GEO-2208-RUSTIC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2209-AB",
+"brand": "geo",
+"product": "2209-AB Antique Brass & Gold Pendant Light, 1 x E27, 17.5 cm",
+"size": "Diameter 17.5 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2209-AB/GEO-2209-AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2209-AC",
+"brand": "geo",
+"product": "2209-AC Antique Copper & Gold Pendant Light, 1 x E27, 17.5 cm",
+"size": "Diameter 17.5 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2209-AC/GEO-2209-AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2210-AB-245",
+"brand": "geo",
+"product": "2210 Antique Brass Pendant Light, 1 x E27, 24.5 cm",
+"size": "Diameter 24.5 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2210-AB-330",
+"brand": "geo",
+"product": "2210 Antique Brass Pendant Light, 1 x E27, 33 cm",
+"size": "Diameter 33 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2210-AC-245",
+"brand": "geo",
+"product": "2210 Antique Copper Pendant Light, 1 x E27, 24.5 cm",
+"size": "Diameter 24.5 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2210-AC-330",
+"brand": "geo",
+"product": "2210 Antique Copper Pendant Light, 1 x E27, 33 cm",
+"size": "Diameter 33 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2214-1",
+"brand": "geo",
+"product": "2214-1 Rustic Bronze Pendant Light, 1 x E27, 16.5 cm",
+"size": "Diameter 16.5 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2214-1/GEO-2214-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2280-1W",
+"brand": "geo",
+"product": "2280-1W Antique Brass & Black Wall Light, 1 x E27, 20 cm",
+"size": "Width 16 cm x Height 20 cm x Depth from wall 18 cm",
+"truth": [
+"GEO-2280-1W/GEO-2280-1W_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2394-1-AMB",
+"brand": "geo",
+"product": "2394-1 Antique Brass & Amber Glass Pendant Light, LED, 15 cm",
+"size": "Diameter 15 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2394-1-AMB/GEO-2394-1-AMB_6_catalogue_v8.jpg",
+"GEO-2394-1-AMB/GEO-2394-1-AMB_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2394-1-SM",
+"brand": "geo",
+"product": "2394-1 Antique Brass & Smoke Glass Pendant Light, LED, 15 cm",
+"size": "Diameter 15 cm x Height 120 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-2394-1-SM/GEO-2394-1-SM_6_catalogue_v8.jpg",
+"GEO-2394-1-SM/GEO-2394-1-SM_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2394-W-AMB",
+"brand": "geo",
+"product": "2394-W Antique Brass & Amber Glass Wall Light, LED, 20 cm",
+"size": "Width 20 cm x Depth from wall 10 cm",
+"truth": [
+"GEO-2394-W-AMB/GEO-2394-W-AMB_6_catalogue_v8.jpg",
+"GEO-2394-W-AMB/GEO-2394-W-AMB_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2394-W-SM",
+"brand": "geo",
+"product": "2394-W Antique Brass & Smoke Glass Wall Light, LED, 20 cm",
+"size": "Width 20 cm x Depth from wall 10 cm",
+"truth": [
+"GEO-2394-W-SM/GEO-2394-W-SM_6_catalogue_v8.jpg",
+"GEO-2394-W-SM/GEO-2394-W-SM_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-2568-2",
+"brand": "geo",
+"product": "2568-2 Antique Brass Wall Light, LED, 40 cm",
+"size": "Height 10 cm x Depth from wall 7.5 cm x Length 40 cm",
+"truth": [
+"GEO-2568-2/GEO-2568-2_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-300-2B-AMB-A",
+"brand": "geo",
+"product": "300-2B AMB Antique Brass Pendant Light, 12W LED, 30 cm",
+"size": "Diameter 30 cm x Height 100 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-300-2B-AMB-A/GEO-300-2B-AMB-A_6_catalogue_v8.jpg",
+"GEO-300-2B-AMB-A/GEO-300-2B-AMB-A_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-300-2B-SM",
+"brand": "geo",
+"product": "300-2B SM Antique Brass Pendant Light, LED, 30 cm",
+"size": "Diameter 30 cm x Height 100 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-300-2B-SM/GEO-300-2B-SM_6_catalogue_v8.jpg",
+"GEO-300-2B-SM/GEO-300-2B-SM_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-3409-W-BK",
+"brand": "geo",
+"product": "3409-W-BK Black Wall Light, LED, 24 cm",
+"size": "Diameter 5 cm x Width 24 cm",
+"truth": [
+"GEO-3409-W-BK/GEO-3409-W-BK_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-3444-H",
+"brand": "geo",
+"product": "3444-H White Pendant Light, 12W LED, 36 cm",
+"size": "Diameter 36 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-3444-H/GEO-3444-H_6_catalogue_v8.jpg",
+"GEO-3444-H/GEO-3444-H_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4036-8",
+"brand": "geo",
+"product": "4036-8 Antique Brass Pendant Light, LED, 100 cm",
+"size": "Diameter 100 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-4036-8/GEO-4036-8_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4312",
+"brand": "geo",
+"product": "4312 Pendant Light",
+"size": "Diameter 25 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-4312/GEO-4312_6_catalogue_v8.jpg",
+"GEO-4312/GEO-4312_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4312-250",
+"brand": "geo",
+"product": "4312 Black & Gold Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4312-300",
+"brand": "geo",
+"product": "4312 Black & Gold Pendant Light, 1 x E27, 30 cm",
+"size": "Diameter 30 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4340-1BK",
+"brand": "geo",
+"product": "4340-1BK Black & Gold Pendant Light, 1 x E27, 31 cm",
+"size": "Diameter 31 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-4340-1BK/GEO-4340-1BK_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4340-1GY",
+"brand": "geo",
+"product": "4340-1GY Grey & Gold Pendant Light, 1 x E27, 31 cm",
+"size": "Diameter 31 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-4340-1GY/GEO-4340-1GY_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-480-350",
+"brand": "geo",
+"product": "350-1 / 480-1 Pendant Light",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-480-350/GEO-480-350_6_catalogue_v8.jpg",
+"GEO-480-350/GEO-480-350_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-480-350-350",
+"brand": "geo",
+"product": "350-1 Black & White Pendant Light, 1 x E27, 35 cm",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-480-350-480",
+"brand": "geo",
+"product": "480-1 Black & White Pendant Light, 1 x E27, 48 cm",
+"size": "Diameter 48 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-490-390",
+"brand": "geo",
+"product": "390-1 / 490-1 Pendant Light",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-490-390/GEO-490-390_6_catalogue_v8.jpg",
+"GEO-490-390/GEO-490-390_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-490-390-350",
+"brand": "geo",
+"product": "390-1 White & Gold Pendant Light, 1 x E27, 35 cm",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-490-390-480",
+"brand": "geo",
+"product": "490-1 White & Gold Pendant Light, 1 x E27, 48 cm",
+"size": "Diameter 48 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4998",
+"brand": "geo",
+"product": "4998 Pendant Light",
+"size": "Diameter 24.5 cm x Height 170 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-4998/GEO-4998_6_catalogue_v8.jpg",
+"GEO-4998/GEO-4998_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4998-245",
+"brand": "geo",
+"product": "4998 Antique Brass & Gold Pendant Light, 1 x E27, 24.5 cm",
+"size": "Diameter 24.5 cm x Height 170 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4998-330",
+"brand": "geo",
+"product": "4998 Antique Brass & Gold Pendant Light, 1 x E27, 33 cm",
+"size": "Diameter 33 cm x Height 170 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-4998-420",
+"brand": "geo",
+"product": "4998 Antique Brass & Gold Pendant Light, 1 x E27, 42 cm",
+"size": "Diameter 42 cm x Height 170 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5111-T",
+"brand": "geo",
+"product": "5111-T Chrome Table Lamp, 1 x E27, 58.5 cm",
+"size": "Width 30 cm x Height 58.5 cm",
+"truth": [
+"GEO-5111-T/GEO-5111-T_6_catalogue_v8.jpg",
+"GEO-5111-T/GEO-5111-T_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5112-W",
+"brand": "geo",
+"product": "5112-W Chrome Wall Light, 1 x E27, 30 cm",
+"size": "Width 20 cm x Height 30 cm",
+"truth": [
+"GEO-5112-W/GEO-5112-W_6_catalogue_v8.jpg",
+"GEO-5112-W/GEO-5112-W_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5113-W",
+"brand": "geo",
+"product": "5113-W Chrome Wall Light, 1 x E27 + 3W LED Reading Arm, 55 cm",
+"size": "Width 20 cm x Height 55 cm",
+"truth": [
+"GEO-5113-W/GEO-5113-W_6_catalogue_v8.jpg",
+"GEO-5113-W/GEO-5113-W_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-51501-PC",
+"brand": "geo",
+"product": "51501-PC Dull Gold Pendant Light, 9W LED",
+"size": "Diameter 200 mm, overall drop up to 1200 mm",
+"truth": [
+"GEO-51501-PC/GEO-51501-PC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5150BK",
+"brand": "geo",
+"product": "5150BK Pendant Light",
+"size": "Diameter 18 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-5150BK/GEO-5150BK_6_catalogue_v8.jpg",
+"GEO-5150BK/GEO-5150BK_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5150BK-180",
+"brand": "geo",
+"product": "5150BK Black & Gold Pendant Light, 1 x E27, 18 cm",
+"size": "Diameter 18 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5150BK-250",
+"brand": "geo",
+"product": "5150BK Black & Gold Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5150BK-400",
+"brand": "geo",
+"product": "5150BK Black & Gold Pendant Light, 1 x E27, 40 cm",
+"size": "Diameter 40 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-51573-W",
+"brand": "geo",
+"product": "51573-W White and Brushed Gold Wall Light, 12W LED",
+"size": "D-160MM X DEPTH-60MM",
+"truth": [
+"GEO-51573-W/GEO-51573-W_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5200-6FL",
+"brand": "geo",
+"product": "5200-6FL Antique Brass and Black Floor Lamp, LED, 160 cm",
+"size": "Width 28 cm x Height 160 cm",
+"truth": [
+"GEO-5200-6FL/GEO-5200-6FL_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5220-F",
+"brand": "geo",
+"product": "5220-F Chrome Floor Lamp, 1 x E27, 150 cm",
+"size": "Width 40 cm x Height 150 cm",
+"truth": [
+"GEO-5220-F/GEO-5220-F_6_catalogue_v8.jpg",
+"GEO-5220-F/GEO-5220-F_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5222-W",
+"brand": "geo",
+"product": "5222-W Chrome Wall Light, 1 x E27, 20 cm",
+"size": "Width 20 cm x Height 18 cm",
+"truth": [
+"GEO-5222-W/GEO-5222-W_6_catalogue_v8.jpg",
+"GEO-5222-W/GEO-5222-W_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5223-W",
+"brand": "geo",
+"product": "5223-W Chrome Wall Light, 1 x E27 + 3W LED Reading Arm, 49 cm",
+"size": "Width 20 cm x Height 49 cm",
+"truth": [
+"GEO-5223-W/GEO-5223-W_6_catalogue_v8.jpg",
+"GEO-5223-W/GEO-5223-W_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5248-1AB",
+"brand": "geo",
+"product": "5248-1AB Antique Brass Pendant Light, LED",
+"size": "Diameter 3 cm x Height 200 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-5248-1AB/GEO-5248-1AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5330-F",
+"brand": "geo",
+"product": "5330-F Chrome Floor Lamp, 1 x E27, 154.5 cm",
+"size": "Width 45 cm x Height 154.5 cm",
+"truth": [
+"GEO-5330-F/GEO-5330-F_6_catalogue_v8.jpg",
+"GEO-5330-F/GEO-5330-F_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5331-T",
+"brand": "geo",
+"product": "5331-T Chrome Table Lamp, 1 x E27, 56 cm",
+"size": "Width 23 cm x Height 56 cm",
+"truth": [
+"GEO-5331-T/GEO-5331-T_6_catalogue_v8.jpg",
+"GEO-5331-T/GEO-5331-T_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5332-W",
+"brand": "geo",
+"product": "5332-W Chrome Wall Light, 1 x E27, 27 cm",
+"size": "Width 18 cm x Height 27 cm",
+"truth": [
+"GEO-5332-W/GEO-5332-W_6_catalogue_v8.jpg",
+"GEO-5332-W/GEO-5332-W_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5333-W",
+"brand": "geo",
+"product": "5333-W Chrome Wall Light, 1 x E27 + 3W LED Reading Arm, 36 cm",
+"size": "Width 20 cm x Height 36 cm",
+"truth": [
+"GEO-5333-W/GEO-5333-W_6_catalogue_v8.jpg",
+"GEO-5333-W/GEO-5333-W_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5440-1",
+"brand": "geo",
+"product": "5440-1 Antique Brass Wall Light, 1 x E27, 29 cm",
+"size": "Diameter 29 cm x Width 20 cm x Height 29 cm",
+"truth": [
+"GEO-5440-1/GEO-5440-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5445-1",
+"brand": "geo",
+"product": "5445-1 Black Wall Light, 1 x E27, 25 cm",
+"size": "Width 20 cm x Height 25 cm x Depth from wall 20 cm",
+"truth": [
+"GEO-5445-1/GEO-5445-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5600-AC",
+"brand": "geo",
+"product": "5600-AC Antique Copper Wall Light, 10W LED",
+"size": "Width 400 mm, height 55 mm",
+"truth": [
+"GEO-5600-AC/GEO-5600-AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5602-1",
+"brand": "geo",
+"product": "5602-1 Black & Antique Brass & White Pendant Light, 1 x E27, 26 cm",
+"size": "Diameter 26 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-5602-1/GEO-5602-1_6_catalogue_v8.jpg",
+"GEO-5602-1/GEO-5602-1_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-5952-3",
+"brand": "geo",
+"product": "5952-3 Antique Brass and White and Black Pendant Light, 3 x E27, 35 cm",
+"size": "Diameter 35 cm; overall hanging height up to 130 cm (with cord); cord length can be adjusted at installation",
+"truth": [
+"GEO-5952-3/GEO-5952-3_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6022-1B",
+"brand": "geo",
+"product": "6022-1B Antique Brass Wall Light, 8W LED, 23 cm",
+"size": "Width 23 cm x Depth from wall 6.5 cm",
+"truth": [
+"GEO-6022-1B/GEO-6022-1B_6_catalogue_v8.jpg",
+"GEO-6022-1B/GEO-6022-1B_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-603-AB",
+"brand": "geo",
+"product": "603-AB Antique Brass & Gold Wall Light, LED, 21 cm",
+"size": "Width 21 cm x Depth from wall 8 cm",
+"truth": [
+"GEO-603-AB/GEO-603-AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-603-AC",
+"brand": "geo",
+"product": "603-AC Antique Copper & Gold Wall Light, LED, 21 cm",
+"size": "Width 21 cm x Depth from wall 8 cm",
+"truth": [
+"GEO-603-AC/GEO-603-AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-603-BR",
+"brand": "geo",
+"product": "603-BR Black Rustic & Gold Wall Light, LED, 21 cm",
+"size": "Width 21 cm x Depth from wall 8 cm",
+"truth": [
+"GEO-603-BR/GEO-603-BR_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-603-RUSTIC",
+"brand": "geo",
+"product": "603-RUSTIC Rustic Copper & Gold Wall Light, LED, 21 cm",
+"size": "Width 21 cm x Depth from wall 8 cm",
+"truth": [
+"GEO-603-RUSTIC/GEO-603-RUSTIC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6066-2WH",
+"brand": "geo",
+"product": "6066-2WH White & Gold Pendant Light, 16W LED, 26 cm",
+"size": "Width 26 cm x Height 110 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6066-2WH/GEO-6066-2WH_6_catalogue_v8.jpg",
+"GEO-6066-2WH/GEO-6066-2WH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6099-1-BR",
+"brand": "geo",
+"product": "6099-1 Antique Brass Wall Light, LED, 28 cm",
+"size": "Width 17 cm x Height 28 cm x Depth from wall 10 cm",
+"truth": [
+"GEO-6099-1-BR/GEO-6099-1-BR_6_catalogue_v8.jpg",
+"GEO-6099-1-BR/GEO-6099-1-BR_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6099-1-COP",
+"brand": "geo",
+"product": "6099-1 Copper Wall Light, LED, 28 cm",
+"size": "Width 17 cm x Height 28 cm x Depth from wall 10 cm",
+"truth": [
+"GEO-6099-1-COP/GEO-6099-1-COP_6_catalogue_v8.jpg",
+"GEO-6099-1-COP/GEO-6099-1-COP_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6501-600",
+"brand": "geo",
+"product": "6501-600 Black Pendant Light, LED",
+"size": "Diameter 7.5 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6501-600/GEO-6501-600_6_catalogue_v8.jpg",
+"GEO-6501-600/GEO-6501-600_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6503-1200",
+"brand": "geo",
+"product": "6503-1200 Black Pendant Light, LED, 120 cm",
+"size": "Length 120 cm x Width 1.6 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6503-1200/GEO-6503-1200_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6509-400CH",
+"brand": "geo",
+"product": "6509-400CH Chrome Wall Light, 16W LED, 40 cm",
+"size": "Diameter 8 cm x Length 40 cm x Height 6 cm",
+"truth": [
+"GEO-6509-400CH/GEO-6509-400CH_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6770-1AB",
+"brand": "geo",
+"product": "6770-1AB Black and Antique Brass Wall Light, LED, 20 cm",
+"size": "Diameter 14 cm x Width 12 cm x Height 20 cm",
+"truth": [
+"GEO-6770-1AB/GEO-6770-1AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6776-1-AB",
+"brand": "geo",
+"product": "6776-1 AB Antique Brass & Black Pendant Light, 1 x E27, 15 cm",
+"size": "Diameter 15 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6776-1-AB/GEO-6776-1-AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6776-1-AC",
+"brand": "geo",
+"product": "6776-1 AC Antique Copper & White Pendant Light, 1 x E27, 15 cm",
+"size": "Diameter 15 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6776-1-AC/GEO-6776-1-AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6886-1AB",
+"brand": "geo",
+"product": "6886-1AB Antique Brass & White Pendant Light, 1 x E27, 18 cm",
+"size": "Diameter 18 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6886-1AB/GEO-6886-1AB_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6886-1AC",
+"brand": "geo",
+"product": "6886-1AC Antique Copper & Gold Pendant Light, 1 x E27, 18 cm",
+"size": "Diameter 18 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6886-1AC/GEO-6886-1AC_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6980-1BK",
+"brand": "geo",
+"product": "6980-1BK Black & White Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 170 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6980-1BK/GEO-6980-1BK_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6980-1WH",
+"brand": "geo",
+"product": "6980-1WH White Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6980-1WH/GEO-6980-1WH_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6996-1BK",
+"brand": "geo",
+"product": "6996-1BK Black & White & Satin Nickel Pendant Light, 1 x E27, 17 cm",
+"size": "Diameter 17 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6996-1BK/GEO-6996-1BK_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6996-1WH",
+"brand": "geo",
+"product": "6996-1WH White & Satin Nickel Pendant Light, 1 x E27, 17 cm",
+"size": "Diameter 17 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6996-1WH/GEO-6996-1WH_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6996-3BK",
+"brand": "geo",
+"product": "6996-3BK Black & White & Satin Nickel Pendant Light, 3 x E27, 35 cm",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6996-3BK/GEO-6996-3BK_6_catalogue_v8.jpg",
+"GEO-6996-3BK/GEO-6996-3BK_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-6996-3WH",
+"brand": "geo",
+"product": "6996-3WH White & Satin Nickel Pendant Light, 3 x E27, 35 cm",
+"size": "Diameter 35 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-6996-3WH/GEO-6996-3WH_6_catalogue_v8.jpg",
+"GEO-6996-3WH/GEO-6996-3WH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7017-1",
+"brand": "geo",
+"product": "7017-1 Antique Brass Wall Light, 1 x E27, 35 cm",
+"size": "Width 15 cm x Height 35 cm",
+"truth": [
+"GEO-7017-1/GEO-7017-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7130-1",
+"brand": "geo",
+"product": "7130-1 Antique Brass & Black Wall Light, 1 x E27, 30 cm",
+"size": "Diameter 26.5 cm x Width 19 cm x Height 30 cm",
+"truth": [
+"GEO-7130-1/GEO-7130-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7558-1WH",
+"brand": "geo",
+"product": "7558-1WH White & Gold Pendant Light, 1 x E27, 33 cm",
+"size": "Diameter 33 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-7558-1WH/GEO-7558-1WH_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-76042",
+"brand": "geo",
+"product": "76042 Antique Brass Wall Light, 1 x G9, 12 cm",
+"size": "Width 10 cm x Depth from wall 12 cm",
+"truth": [
+"GEO-76042/GEO-76042_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-76043",
+"brand": "geo",
+"product": "76043 Antique Brass Wall Light, 1 x G9, 12 cm",
+"size": "Width 10 cm x Depth from wall 12 cm",
+"truth": [
+"GEO-76043/GEO-76043_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7666-1-CH",
+"brand": "geo",
+"product": "7666-1 CH Chrome Wall Light, LED, 33 cm",
+"size": "Width 33 cm",
+"truth": [
+"GEO-7666-1-CH/GEO-7666-1-CH_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7666-1-COP",
+"brand": "geo",
+"product": "7666-1 COP Copper & Black Wall Light, LED, 33 cm",
+"size": "Width 33 cm",
+"truth": [
+"GEO-7666-1-COP/GEO-7666-1-COP_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7666-1-SN",
+"brand": "geo",
+"product": "7666-1 SN Satin Nickel Wall Light, LED, 33 cm",
+"size": "Width 33 cm",
+"truth": [
+"GEO-7666-1-SN/GEO-7666-1-SN_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7668",
+"brand": "geo",
+"product": "7668 Pendant Light",
+"size": "Diameter 33 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-7668/GEO-7668_6_catalogue_v8.jpg",
+"GEO-7668/GEO-7668_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7668-330",
+"brand": "geo",
+"product": "7668 White & Black Pendant Light, 1 x E27, 33 cm",
+"size": "Diameter 33 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7668-420",
+"brand": "geo",
+"product": "7668 White & Black Pendant Light, 1 x E27, 42 cm",
+"size": "Diameter 42 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7720-7730-AB-180",
+"brand": "geo",
+"product": "7720/7730 Antique Brass Pendant Light, 1 x E27, 18 cm",
+"size": "Width 18 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7720-7730-AB-240",
+"brand": "geo",
+"product": "7720/7730 Antique Brass Pendant Light, 1 x E27, 24 cm",
+"size": "Width 24 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7720-7730-AC-180",
+"brand": "geo",
+"product": "7720/7730 Antique Copper Pendant Light, 1 x E27, 18 cm",
+"size": "Width 18 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-7720-7730-AC-240",
+"brand": "geo",
+"product": "7720/7730 Antique Copper Pendant Light, 1 x E27, 24 cm",
+"size": "Width 24 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8003-DW",
+"brand": "geo",
+"product": "8003-DW Brown Floor Lamp, 1 x E27, 135 cm",
+"size": "Diameter 45 cm x Height 135 cm",
+"truth": [
+"GEO-8003-DW/GEO-8003-DW_6_catalogue_v8.jpg",
+"GEO-8003-DW/GEO-8003-DW_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8026-300",
+"brand": "geo",
+"product": "8026-300 Antique Brass Pendant Light, LED, 30 cm",
+"size": "Diameter 30 cm; overall hanging height up to 140 cm (with cord); cord length can be adjusted at installation",
+"truth": [
+"GEO-8026-300/GEO-8026-300_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8080-1-WH",
+"brand": "geo",
+"product": "8080-1 WH White & Antique Brass Wall Light, 1 x E27, 31 cm",
+"size": "Width 18 cm x Height 31 cm x Depth from wall 22 cm",
+"truth": [
+"GEO-8080-1-WH/GEO-8080-1-WH_6_catalogue_v8.jpg",
+"GEO-8080-1-WH/GEO-8080-1-WH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8080-1BK",
+"brand": "geo",
+"product": "8080-1BK Black & Antique Brass Wall Light, 1 x E27, 31 cm",
+"size": "Width 18 cm x Height 31 cm",
+"truth": [
+"GEO-8080-1BK/GEO-8080-1BK_6_catalogue_v8.jpg",
+"GEO-8080-1BK/GEO-8080-1BK_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-81002-BK",
+"brand": "geo",
+"product": "81002 Black Pendant Light, 1 x E27, 21 cm",
+"size": "Diameter 21 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-81002-BK/GEO-81002-BK_6_catalogue_v8.jpg",
+"GEO-81002-BK/GEO-81002-BK_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-81002-WH",
+"brand": "geo",
+"product": "81002 White Pendant Light, 1 x E27, 21 cm",
+"size": "Diameter 21 cm x Height 160 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-81002-WH/GEO-81002-WH_6_catalogue_v8.jpg",
+"GEO-81002-WH/GEO-81002-WH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8202-3C",
+"brand": "geo",
+"product": "8202-3C Antique Brass & Black Ceiling Light, 3 x GU10, 33 cm",
+"size": "Width 33 cm x Height 18 cm",
+"truth": [
+"GEO-8202-3C/GEO-8202-3C_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8204-1",
+"brand": "geo",
+"product": "8204-1 Antique Brass & Black & Gold Wall Light, 1 x GU10, 22.5 cm",
+"size": "Diameter 12 cm x Width 8.5 cm x Height 22.5 cm",
+"truth": [
+"GEO-8204-1/GEO-8204-1_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8205-5",
+"brand": "geo",
+"product": "8205-5 Antique Brass and Black Pendant Light, 5 x GU10",
+"size": "Width 100 mm, length 1100 mm, overall drop up to 1200 mm",
+"truth": [
+"GEO-8205-5/GEO-8205-5_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-8516-T",
+"brand": "geo",
+"product": "8516-T Antique Brass & Dark Wood Table Lamp, 1 x E27, 47.5 cm",
+"size": "Length 42.5 cm x Height 47.5 cm",
+"truth": [
+"GEO-8516-T/GEO-8516-T_6_catalogue_v8.jpg",
+"GEO-8516-T/GEO-8516-T_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-882",
+"brand": "geo",
+"product": "882 Wall Light",
+"size": "Width 22 cm x Depth from wall 7 cm",
+"truth": [
+"GEO-882/GEO-882_6_catalogue_v8.jpg",
+"GEO-882/GEO-882_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-882-220",
+"brand": "geo",
+"product": "882 Matt Gold Wall Light, LED, 22 cm",
+"size": "Width 22 cm x Depth from wall 7 cm",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-882-330",
+"brand": "geo",
+"product": "882 Matt Gold Wall Light, LED, 33 cm",
+"size": "Width 33 cm x Depth from wall 7 cm",
+"truth": [],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-9041-450",
+"brand": "geo",
+"product": "9041-450 Brass Gold Ceiling Light, 4 x E27, 45 cm",
+"size": "Diameter 45 cm x Height 15 cm",
+"truth": [
+"GEO-9041-450/GEO-9041-450_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-C6055-S",
+"brand": "geo",
+"product": "C6055-S Brass Gold Ceiling Light, 2 x E27, 30 cm",
+"size": "Diameter 30 cm",
+"truth": [
+"GEO-C6055-S/GEO-C6055-S_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-FY039-1-GREY",
+"brand": "geo",
+"product": "FY039-1 GREY Concrete Grey & Wood & White Pendant Light, 1 x E27, 23 cm",
+"size": "Diameter 23 cm x Height 180 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-FY039-1-GREY/GEO-FY039-1-GREY_6_catalogue_v8.jpg",
+"GEO-FY039-1-GREY/GEO-FY039-1-GREY_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-FY309-1-GREY",
+"brand": "geo",
+"product": "FY309-1 GREY Concrete Grey & Wood & White Pendant Light, 1 x E27, 23 cm",
+"size": "Diameter 23 cm x Height 180 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-FY309-1-GREY/GEO-FY309-1-GREY_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-GEH-3U",
+"brand": "geo",
+"product": "GEH-3U Antique Brass Pendant Light, 1 x E27, 25 cm",
+"size": "Diameter 25 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-GEH-3U/GEO-GEH-3U_6_catalogue_v8.jpg",
+"GEO-GEH-3U/GEO-GEH-3U_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-K11-M",
+"brand": "geo",
+"product": "K11-M Antique Brass & Black Marble Pendant Light, 1 x GU10, 14 cm",
+"size": "Diameter 14 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-K11-M/GEO-K11-M_6_catalogue_v8.jpg",
+"GEO-K11-M/GEO-K11-M_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-MB1WBK",
+"brand": "geo",
+"product": "MB1WBK Black Wall Light, LED, 25 cm",
+"size": "Diameter 5 cm x Height 25 cm",
+"truth": [
+"GEO-MB1WBK/GEO-MB1WBK_6_catalogue_v8.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-MD1606-LCH",
+"brand": "geo",
+"product": "MD1606-LCH Chrome Pendant Light, LED, 80 cm",
+"size": "Length 80 cm x Width 40 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-MD1606-LCH/GEO-MD1606-LCH_6_catalogue_v8.jpg",
+"GEO-MD1606-LCH/GEO-MD1606-LCH_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-MD1606-LGD",
+"brand": "geo",
+"product": "MD1606-LGD Gold Pendant Light, LED, 80 cm",
+"size": "Length 80 cm x Width 40 cm x Height 150 cm; overall height includes the hanging rod/cord, adjustable at installation",
+"truth": [
+"GEO-MD1606-LGD/GEO-MD1606-LGD_6_catalogue_v8.jpg",
+"GEO-MD1606-LGD/GEO-MD1606-LGD_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-TL-05",
+"brand": "geo",
+"product": "TL 05 Antique Brass Table Lamp, 1 x E14, 62 cm",
+"size": "Diameter 35 cm x Height 62 cm",
+"truth": [
+"GEO-TL-05/GEO-TL-05_6_catalogue_v8.jpg",
+"GEO-TL-05/GEO-TL-05_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-TL2205D-DW",
+"brand": "geo",
+"product": "TL2205D-DW Dark Wood Table Lamp, 1 x E27, 38 cm",
+"size": "Diameter 23 cm x Height 38 cm",
+"truth": [
+"GEO-TL2205D-DW/GEO-TL2205D-DW_6_catalogue_v8.jpg",
+"GEO-TL2205D-DW/GEO-TL2205D-DW_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-TL2206C-DW",
+"brand": "geo",
+"product": "TL2206C-DW Dark Wood Table Lamp, 1 x E27, 41 cm",
+"size": "Diameter 26 cm x Height 41 cm",
+"truth": [
+"GEO-TL2206C-DW/GEO-TL2206C-DW_6_catalogue_v8.jpg",
+"GEO-TL2206C-DW/GEO-TL2206C-DW_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-TL2206D-LW",
+"brand": "geo",
+"product": "TL2206D-LW Light Wood Table Lamp, 1 x E27, 41 cm",
+"size": "Diameter 26 cm x Height 41 cm",
+"truth": [
+"GEO-TL2206D-LW/GEO-TL2206D-LW_6_catalogue_v8.jpg",
+"GEO-TL2206D-LW/GEO-TL2206D-LW_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-TL2208C-AB",
+"brand": "geo",
+"product": "TL2208C-AB Antique Brass Table Lamp, 1 x E27, 41 cm",
+"size": "Diameter 26 cm x Height 41 cm",
+"truth": [
+"GEO-TL2208C-AB/GEO-TL2208C-AB_6_catalogue_v8.jpg",
+"GEO-TL2208C-AB/GEO-TL2208C-AB_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-TL2208D-AC",
+"brand": "geo",
+"product": "TL2208D-AC Antique Copper Table Lamp, 1 x E27, 41 cm",
+"size": "Diameter 26 cm x Height 41 cm",
+"truth": [
+"GEO-TL2208D-AC/GEO-TL2208D-AC_6_catalogue_v8.jpg",
+"GEO-TL2208D-AC/GEO-TL2208D-AC_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
+]
+},
+{
+"sku": "GEO-TL2209D-AB",
+"brand": "geo",
+"product": "TL2209D-AB Antique Brass Table Lamp, 1 x E27, 38 cm",
+"size": "Diameter 23 cm x Height 38 cm",
+"truth": [
+"GEO-TL2209D-AB/GEO-TL2209D-AB_6_catalogue_v8.jpg",
+"GEO-TL2209D-AB/GEO-TL2209D-AB_ref_catalogue_page.jpg"
+],
+"make": [
+"1_main_v10"
 ]
 },
 {
