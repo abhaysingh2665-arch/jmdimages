@@ -358,7 +358,17 @@
     "GEO-9817-3",
     "GEO-9818-TL",
     "GEO-9869-COP",
-    "GEO-9869-T"
+    "GEO-9869-T",
+    "GEO-99431-CH",
+    "GEO-9951-900L",
+    "GEO-ACO2-GY",
+    "GEO-AW-AM",
+    "GEO-AW-SM",
+    "GEO-B1041-W",
+    "GEO-B6001-M",
+    "GEO-B6001-S",
+    "GEO-B6007-1",
+    "GEO-B6007-3"
   ],
   "failed": [
     {
