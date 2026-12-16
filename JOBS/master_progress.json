@@ -59,7 +59,17 @@
     "GEO-1612-2",
     "GEO-1625-3",
     "GEO-1625-5",
-    "GEO-1650-W-AB"
+    "GEO-1650-W-AB",
+    "GEO-1651-3",
+    "GEO-1651-W",
+    "GEO-1652-3",
+    "GEO-1652-W",
+    "GEO-17116-C",
+    "GEO-1750-1",
+    "GEO-1752-1",
+    "GEO-1753-400",
+    "GEO-18006",
+    "GEO-18009-1"
   ],
   "failed": [],
   "note": "ChatGPT updates this after every batch"
