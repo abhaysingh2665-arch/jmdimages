@@ -378,7 +378,17 @@
     "GEO-C-1722",
     "GEO-C002",
     "GEO-C003",
-    "GEO-C114-5"
+    "GEO-C114-5",
+    "GEO-C114-8",
+    "GEO-CP031",
+    "GEO-CP033",
+    "GEO-D6001-M",
+    "GEO-D6025",
+    "GEO-D6201",
+    "GEO-D6208",
+    "GEO-DXB259-HL-2581",
+    "GEO-DXB259-HL-2585",
+    "GEO-FD1629-AB"
   ],
   "failed": [
     {
