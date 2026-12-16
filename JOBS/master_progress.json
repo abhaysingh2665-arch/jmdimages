@@ -388,7 +388,17 @@
     "GEO-D6208",
     "GEO-DXB259-HL-2581",
     "GEO-DXB259-HL-2585",
-    "GEO-FD1629-AB"
+    "GEO-FD1629-AB",
+    "GEO-FD1629-COP",
+    "GEO-FD1629-WH",
+    "GEO-FD1630-DW--A",
+    "GEO-FD1630-GY--B",
+    "GEO-FD1630-LW--B",
+    "GEO-FD1630-TR--A",
+    "GEO-FD1633",
+    "GEO-FY-043",
+    "GEO-FY-044",
+    "GEO-FY02"
   ],
   "failed": [
     {
