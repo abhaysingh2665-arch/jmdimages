@@ -428,7 +428,17 @@
     "GEO-FY111-BR",
     "GEO-FY111-GY",
     "GEO-FY2201",
-    "GEO-G304-L--A"
+    "GEO-G304-L--A",
+    "GEO-G304-S--B",
+    "GEO-G304-W",
+    "GEO-GEH--002",
+    "GEO-GEH--1881",
+    "GEO-GEH-025-3",
+    "GEO-GEH-1160",
+    "GEO-GEH-14",
+    "GEO-GEH-15",
+    "GEO-GEH-18H",
+    "GEO-GEH-3"
   ],
   "failed": [
     {
