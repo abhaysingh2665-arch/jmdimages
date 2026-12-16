@@ -169,8 +169,22 @@
     "GEO-4000-T",
     "GEO-4016---M-L-XL",
     "GEO-40305-GD",
-    "GEO-4035-5"
+    "GEO-4035-5",
+    "GEO-4038",
+    "GEO-419-2AB",
+    "GEO-420-10AM",
+    "GEO-4311-M-AB",
+    "GEO-4311-M-AC",
+    "GEO-4320-1",
+    "GEO-4321-1",
+    "GEO-4602-1",
+    "GEO-4795-6"
   ],
-  "failed": [],
+  "failed": [
+    {
+      "sku": "GEO-4795-105",
+      "reason": "Could not reproduce the 10+5 candle count reliably after repeated reference-based renders."
+    }
+  ],
   "note": "ChatGPT updates this after every batch"
 }
