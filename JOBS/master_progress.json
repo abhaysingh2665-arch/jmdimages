@@ -139,7 +139,17 @@
     "GEO-3001-16",
     "GEO-3001-25",
     "GEO-300MM--A",
-    "GEO-3033-1AC"
+    "GEO-3033-1AC",
+    "GEO-3033-1P",
+    "GEO-3039-4",
+    "GEO-3040-4",
+    "GEO-30567-1",
+    "GEO-3106-3",
+    "GEO-31068-3",
+    "GEO-3150-1F-SN",
+    "GEO-3160-1T-SN",
+    "GEO-322-W",
+    "GEO-3260-F-COP"
   ],
   "failed": [],
   "note": "ChatGPT updates this after every batch"
