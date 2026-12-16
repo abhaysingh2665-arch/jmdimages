@@ -328,7 +328,17 @@
     "GEO-8595-AB-BK",
     "GEO-8595-BK-AB",
     "GEO-8596-AB-BK",
-    "GEO-8596-BK-AB"
+    "GEO-8596-BK-AB",
+    "GEO-8596-CONE",
+    "GEO-8596-F-AB",
+    "GEO-8596-F-BK",
+    "GEO-8597-AB",
+    "GEO-8598-BK",
+    "GEO-8605-3",
+    "GEO-8801-15",
+    "GEO-8801-36",
+    "GEO-8813-1",
+    "GEO-883-DW"
   ],
   "failed": [
     {
