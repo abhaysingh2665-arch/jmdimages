@@ -29,7 +29,17 @@
     "GEO-066-480",
     "GEO-081-108",
     "GEO-081-162",
-    "GEO-081-45"
+    "GEO-081-45",
+    "GEO-088-F",
+    "GEO-091-F",
+    "GEO-100-8",
+    "GEO-1008-1",
+    "GEO-1022-1",
+    "GEO-1024-1",
+    "GEO-1025-1-AB",
+    "GEO-103-1200",
+    "GEO-103-3-RD",
+    "GEO-103-3-SQ"
   ],
   "failed": [],
   "note": "ChatGPT updates this after every batch"
