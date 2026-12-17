@@ -628,7 +628,17 @@
     "GEO-2208-AC",
     "GEO-2208-RUSTIC",
     "GEO-2209-AB",
-    "GEO-2209-AC"
+    "GEO-2209-AC",
+    "GEO-2210-AB-245",
+    "GEO-2210-AB-330",
+    "GEO-2210-AC-245",
+    "GEO-2210-AC-330",
+    "GEO-2214-1",
+    "GEO-2280-1W",
+    "GEO-2394-1-AMB",
+    "GEO-2394-1-SM",
+    "GEO-2394-W-AMB",
+    "GEO-2394-W-SM"
   ],
   "failed": [
     {
