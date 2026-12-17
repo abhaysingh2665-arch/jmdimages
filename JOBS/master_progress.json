@@ -748,7 +748,17 @@
     "GEO-TL2206D-LW",
     "GEO-TL2208C-AB",
     "GEO-TL2208D-AC",
-    "GEO-TL2209D-AB"
+    "GEO-TL2209D-AB",
+    "FULUX-FX-001",
+    "FULUX-FX-001-3C",
+    "FULUX-FX-004",
+    "FULUX-FX-007",
+    "FULUX-FX-013",
+    "FULUX-FX-014",
+    "FULUX-FX-015",
+    "FULUX-FX-025",
+    "FULUX-FX-027",
+    "FULUX-FX-029"
   ],
   "failed": [
     {
