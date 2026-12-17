@@ -518,7 +518,17 @@
     "GEO-9194-8A",
     "GEO-9711",
     "GEO-9711-150",
-    "GEO-9711-200"
+    "GEO-9711-200",
+    "GEO-99431",
+    "GEO-99431-460",
+    "GEO-99431-600",
+    "GEO-BAM-4",
+    "GEO-DZ068",
+    "GEO-FEATHER-WL-65",
+    "GEO-FY08",
+    "GEO-FY08-250",
+    "GEO-FY08-400",
+    "GEO-GEH-RING"
   ],
   "failed": [
     {
