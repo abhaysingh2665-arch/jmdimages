@@ -1,1 +1,15 @@
-{"done": [], "failed": []}
+{
+  "done": [
+    "GEO-00100-AB",
+    "GEO-00100-COP",
+    "GEO-0018-2W",
+    "GEO-0040-2AC",
+    "GEO-0050-2AB",
+    "GEO-0060-2AB",
+    "GEO-0060-2AC",
+    "GEO-0080-2AB",
+    "GEO-0080-2AC",
+    "GEO-0090-AB"
+  ],
+  "failed": []
+}
