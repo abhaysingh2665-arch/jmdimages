@@ -1,1 +1,13 @@
-{"done": [], "failed": []}
+{
+  "done": [
+    "JMD-TLC-2016-1-PINK/JMD-TLC-2016-1-PINK_aplus_header_v1.jpg",
+    "JMD-TLC-2016-1-PINK/JMD-TLC-2016-1-PINK_aplus_detail1_v1.jpg",
+    "JMD-TLC-2016-1-PINK/JMD-TLC-2016-1-PINK_aplus_detail2_v1.jpg",
+    "JMD-TLC-2016-1-PINK/JMD-TLC-2016-1-PINK_aplus_room2_v1.jpg",
+    "JMD-TLC-2016-1-SMOKE/JMD-TLC-2016-1-SMOKE_aplus_header_v1.jpg",
+    "JMD-TLC-2016-1-SMOKE/JMD-TLC-2016-1-SMOKE_aplus_detail1_v1.jpg",
+    "JMD-TLC-2016-1-SMOKE/JMD-TLC-2016-1-SMOKE_aplus_detail2_v1.jpg",
+    "JMD-TLC-2016-1-SMOKE/JMD-TLC-2016-1-SMOKE_aplus_room2_v1.jpg"
+  ],
+  "failed": []
+}
