@@ -618,7 +618,17 @@
     "GEO-2205-LW",
     "GEO-2206-1BL",
     "GEO-2206-1BR",
-    "GEO-2206-1GR"
+    "GEO-2206-1GR",
+    "GEO-2206-1RED",
+    "GEO-2206-LW",
+    "GEO-2207-AB",
+    "GEO-2207-AB-300",
+    "GEO-2207-AB-420",
+    "GEO-2208-AB",
+    "GEO-2208-AC",
+    "GEO-2208-RUSTIC",
+    "GEO-2209-AB",
+    "GEO-2209-AC"
   ],
   "failed": [
     {
