@@ -538,7 +538,17 @@
     "GEO-GEP-COP-600",
     "GEO-GEW-318",
     "GEO-GEW-6506-AB-600",
-    "GEO-GEW-6506-AB-800"
+    "GEO-GEW-6506-AB-800",
+    "GEO-GEW-6506-BK-600",
+    "GEO-GEW-6506-BK-800",
+    "GEO-LED-3X-AB",
+    "GEO-LED-5X-AB",
+    "GEO-MB",
+    "GEO-MB-150",
+    "GEO-MB-250",
+    "GEO-0012-1",
+    "GEO-0016-GY",
+    "GEO-002-C-1"
   ],
   "failed": [
     {
