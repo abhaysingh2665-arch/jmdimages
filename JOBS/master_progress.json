@@ -738,7 +738,17 @@
     "GEO-FY039-1-GREY",
     "GEO-FY309-1-GREY",
     "GEO-GEH-3U",
-    "GEO-K11-M"
+    "GEO-K11-M",
+    "GEO-MB1WBK",
+    "GEO-MD1606-LCH",
+    "GEO-MD1606-LGD",
+    "GEO-TL-05",
+    "GEO-TL2205D-DW",
+    "GEO-TL2206C-DW",
+    "GEO-TL2206D-LW",
+    "GEO-TL2208C-AB",
+    "GEO-TL2208D-AC",
+    "GEO-TL2209D-AB"
   ],
   "failed": [
     {
