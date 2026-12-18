@@ -1,0 +1,6195 @@
+[
+ {
+  "catalogue": "ARTX",
+  "page": 2,
+  "image": "DELITON/pages/ARTX/p-02.jpg",
+  "dealer_prices": [
+   26550
+  ],
+  "ocr_codes": [
+   "DL80A"
+  ]
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 3,
+  "image": "DELITON/pages/ARTX/p-03.jpg",
+  "dealer_prices": [
+   37200
+  ],
+  "ocr_codes": [
+   "DL8IA",
+   "DL81A"
+  ]
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 4,
+  "image": "DELITON/pages/ARTX/p-04.jpg",
+  "dealer_prices": [
+   3600,
+   3600
+  ],
+  "ocr_codes": [
+   "DL82T",
+   "DL83T"
+  ]
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 5,
+  "image": "DELITON/pages/ARTX/p-05.jpg",
+  "dealer_prices": [
+   1700
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 6,
+  "image": "DELITON/pages/ARTX/p-06.jpg",
+  "dealer_prices": [
+   1660
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 7,
+  "image": "DELITON/pages/ARTX/p-07.jpg",
+  "dealer_prices": [
+   650
+  ],
+  "ocr_codes": [
+   "DL344T"
+  ]
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 9,
+  "image": "DELITON/pages/ARTX/p-09.jpg",
+  "dealer_prices": [
+   3200
+  ],
+  "ocr_codes": [
+   "DL84F"
+  ]
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 10,
+  "image": "DELITON/pages/ARTX/p-10.jpg",
+  "dealer_prices": [
+   3600
+  ],
+  "ocr_codes": [
+   "DL89F"
+  ]
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 11,
+  "image": "DELITON/pages/ARTX/p-11.jpg",
+  "dealer_prices": [
+   4050
+  ],
+  "ocr_codes": [
+   "DL88F"
+  ]
+ },
+ {
+  "catalogue": "ARTX",
+  "page": 12,
+  "image": "DELITON/pages/ARTX/p-12.jpg",
+  "dealer_prices": [
+   4850
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CCH",
+  "page": 2,
+  "image": "DELITON/pages/CCH/p-02.jpg",
+  "dealer_prices": [
+   6061
+  ],
+  "ocr_codes": [
+   "DCL-02-561"
+  ]
+ },
+ {
+  "catalogue": "CCH",
+  "page": 3,
+  "image": "DELITON/pages/CCH/p-03.jpg",
+  "dealer_prices": [
+   3232,
+   4288,
+   6688
+  ],
+  "ocr_codes": [
+   "DCL-01-195",
+   "DCL-01-196",
+   "DCL-01-197"
+  ]
+ },
+ {
+  "catalogue": "CCH",
+  "page": 4,
+  "image": "DELITON/pages/CCH/p-04.jpg",
+  "dealer_prices": [
+   3104,
+   4032
+  ],
+  "ocr_codes": [
+   "DCL-01-199",
+   "DCL-01-200"
+  ]
+ },
+ {
+  "catalogue": "CCH",
+  "page": 5,
+  "image": "DELITON/pages/CCH/p-05.jpg",
+  "dealer_prices": [
+   4160
+  ],
+  "ocr_codes": [
+   "DCL-01-202"
+  ]
+ },
+ {
+  "catalogue": "CCH",
+  "page": 6,
+  "image": "DELITON/pages/CCH/p-06.jpg",
+  "dealer_prices": [
+   3984,
+   4784,
+   37184
+  ],
+  "ocr_codes": [
+   "DCL-01-210",
+   "DCL-01-211",
+   "DCL-01-212"
+  ]
+ },
+ {
+  "catalogue": "CCH",
+  "page": 7,
+  "image": "DELITON/pages/CCH/p-07.jpg",
+  "dealer_prices": [
+   3120,
+   3920
+  ],
+  "ocr_codes": [
+   "DL210C",
+   "DL211C"
+  ]
+ },
+ {
+  "catalogue": "CCH",
+  "page": 8,
+  "image": "DELITON/pages/CCH/p-08.jpg",
+  "dealer_prices": [
+   4640
+  ],
+  "ocr_codes": [
+   "DL213C"
+  ]
+ },
+ {
+  "catalogue": "CCH",
+  "page": 9,
+  "image": "DELITON/pages/CCH/p-09.jpg",
+  "dealer_prices": [
+   1520
+  ],
+  "ocr_codes": [
+   "DL212C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 2,
+  "image": "DELITON/pages/CEIL/p-02.jpg",
+  "dealer_prices": [
+   2180,
+   2180
+  ],
+  "ocr_codes": [
+   "DL353C",
+   "DL354C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 3,
+  "image": "DELITON/pages/CEIL/p-03.jpg",
+  "dealer_prices": [
+   4885,
+   4885,
+   4885
+  ],
+  "ocr_codes": [
+   "DL385c",
+   "DL386C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 4,
+  "image": "DELITON/pages/CEIL/p-04.jpg",
+  "dealer_prices": [
+   4550
+  ],
+  "ocr_codes": [
+   "DL270",
+   "DL270C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 5,
+  "image": "DELITON/pages/CEIL/p-05.jpg",
+  "dealer_prices": [
+   1860,
+   1860
+  ],
+  "ocr_codes": [
+   "DL356C",
+   "DL357C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 6,
+  "image": "DELITON/pages/CEIL/p-06.jpg",
+  "dealer_prices": [
+   4625,
+   2975
+  ],
+  "ocr_codes": [
+   "DL337C",
+   "DL342C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 7,
+  "image": "DELITON/pages/CEIL/p-07.jpg",
+  "dealer_prices": [
+   4625,
+   4625
+  ],
+  "ocr_codes": [
+   "DL338C",
+   "DL339C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 8,
+  "image": "DELITON/pages/CEIL/p-08.jpg",
+  "dealer_prices": [
+   5125,
+   5125
+  ],
+  "ocr_codes": [
+   "DL340C",
+   "DL341C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 9,
+  "image": "DELITON/pages/CEIL/p-09.jpg",
+  "dealer_prices": [
+   4500
+  ],
+  "ocr_codes": [
+   "DL355C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 10,
+  "image": "DELITON/pages/CEIL/p-10.jpg",
+  "dealer_prices": [
+   5900,
+   2925
+  ],
+  "ocr_codes": [
+   "DL276C",
+   "DL358C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 11,
+  "image": "DELITON/pages/CEIL/p-11.jpg",
+  "dealer_prices": [
+   2165,
+   2165
+  ],
+  "ocr_codes": [
+   "DL274C",
+   "DL275C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 12,
+  "image": "DELITON/pages/CEIL/p-12.jpg",
+  "dealer_prices": [
+   7550,
+   10325
+  ],
+  "ocr_codes": [
+   "DL333C",
+   "DL334C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 13,
+  "image": "DELITON/pages/CEIL/p-13.jpg",
+  "dealer_prices": [
+   1790
+  ],
+  "ocr_codes": [
+   "DL271C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 14,
+  "image": "DELITON/pages/CEIL/p-14.jpg",
+  "dealer_prices": [
+   1540
+  ],
+  "ocr_codes": [
+   "DL264C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 15,
+  "image": "DELITON/pages/CEIL/p-15.jpg",
+  "dealer_prices": [
+   11065
+  ],
+  "ocr_codes": [
+   "DL35C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 16,
+  "image": "DELITON/pages/CEIL/p-16.jpg",
+  "dealer_prices": [
+   2010,
+   2010
+  ],
+  "ocr_codes": [
+   "DL380C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 17,
+  "image": "DELITON/pages/CEIL/p-17.jpg",
+  "dealer_prices": [
+   1415,
+   1650
+  ],
+  "ocr_codes": [
+   "DL381C",
+   "DL384C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 18,
+  "image": "DELITON/pages/CEIL/p-18.jpg",
+  "dealer_prices": [
+   1475,
+   1475
+  ],
+  "ocr_codes": [
+   "DL382C",
+   "DL383C"
+  ]
+ },
+ {
+  "catalogue": "CEIL",
+  "page": 19,
+  "image": "DELITON/pages/CEIL/p-19.jpg",
+  "dealer_prices": [
+   1950
+  ],
+  "ocr_codes": [
+   "DL272C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 2,
+  "image": "DELITON/pages/CHJ/p-02.jpg",
+  "dealer_prices": [
+   7250
+  ],
+  "ocr_codes": [
+   "DL447C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 3,
+  "image": "DELITON/pages/CHJ/p-03.jpg",
+  "dealer_prices": [
+   6800
+  ],
+  "ocr_codes": [
+   "DL448C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 4,
+  "image": "DELITON/pages/CHJ/p-04.jpg",
+  "dealer_prices": [
+   84000,
+   41300
+  ],
+  "ocr_codes": [
+   "DL30C",
+   "DL31C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 5,
+  "image": "DELITON/pages/CHJ/p-05.jpg",
+  "dealer_prices": [
+   84000
+  ],
+  "ocr_codes": [
+   "DL3Ze"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 6,
+  "image": "DELITON/pages/CHJ/p-06.jpg",
+  "dealer_prices": [
+   77880
+  ],
+  "ocr_codes": [
+   "DSL-04-1057"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 7,
+  "image": "DELITON/pages/CHJ/p-07.jpg",
+  "dealer_prices": [
+   34220
+  ],
+  "ocr_codes": [
+   "DCL-04"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 8,
+  "image": "DELITON/pages/CHJ/p-08.jpg",
+  "dealer_prices": [
+   49000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 9,
+  "image": "DELITON/pages/CHJ/p-09.jpg",
+  "dealer_prices": [
+   19000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 10,
+  "image": "DELITON/pages/CHJ/p-10.jpg",
+  "dealer_prices": [
+   7500,
+   10450,
+   20450,
+   10450
+  ],
+  "ocr_codes": [
+   "DL443C",
+   "DL444C",
+   "DL445C",
+   "DL446G"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 11,
+  "image": "DELITON/pages/CHJ/p-11.jpg",
+  "dealer_prices": [
+   25000,
+   36000
+  ],
+  "ocr_codes": [
+   "DL450C",
+   "DL451C",
+   "DL4SIC"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 12,
+  "image": "DELITON/pages/CHJ/p-12.jpg",
+  "dealer_prices": [
+   20270,
+   14110
+  ],
+  "ocr_codes": [
+   "DL298C",
+   "DL297C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 13,
+  "image": "DELITON/pages/CHJ/p-13.jpg",
+  "dealer_prices": [
+   11070
+  ],
+  "ocr_codes": [
+   "DL306C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 14,
+  "image": "DELITON/pages/CHJ/p-14.jpg",
+  "dealer_prices": [
+   5000,
+   7000
+  ],
+  "ocr_codes": [
+   "DL2ae"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 15,
+  "image": "DELITON/pages/CHJ/p-15.jpg",
+  "dealer_prices": [
+   5300,
+   6350,
+   9540
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 16,
+  "image": "DELITON/pages/CHJ/p-16.jpg",
+  "dealer_prices": [
+   6000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 17,
+  "image": "DELITON/pages/CHJ/p-17.jpg",
+  "dealer_prices": [
+   6020,
+   6020
+  ],
+  "ocr_codes": [
+   "DCL-03-613"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 18,
+  "image": "DELITON/pages/CHJ/p-18.jpg",
+  "dealer_prices": [
+   2300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 19,
+  "image": "DELITON/pages/CHJ/p-19.jpg",
+  "dealer_prices": [
+   11265,
+   14400
+  ],
+  "ocr_codes": [
+   "DL303C",
+   "DL304C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 20,
+  "image": "DELITON/pages/CHJ/p-20.jpg",
+  "dealer_prices": [
+   12510,
+   14870,
+   18880,
+   18880
+  ],
+  "ocr_codes": [
+   "DCL-04-1073",
+   "DCL-04-1074",
+   "DCL-04-1075",
+   "DCL-04-1076"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 21,
+  "image": "DELITON/pages/CHJ/p-21.jpg",
+  "dealer_prices": [
+   9030
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 22,
+  "image": "DELITON/pages/CHJ/p-22.jpg",
+  "dealer_prices": [
+   21000
+  ],
+  "ocr_codes": [
+   "DCL-04-1064"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 23,
+  "image": "DELITON/pages/CHJ/p-23.jpg",
+  "dealer_prices": [
+   13780,
+   9235
+  ],
+  "ocr_codes": [
+   "DL296C",
+   "DL295C"
+  ]
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 24,
+  "image": "DELITON/pages/CHJ/p-24.jpg",
+  "dealer_prices": [
+   11450
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 25,
+  "image": "DELITON/pages/CHJ/p-25.jpg",
+  "dealer_prices": [
+   12980
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 26,
+  "image": "DELITON/pages/CHJ/p-26.jpg",
+  "dealer_prices": [
+   14020
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "CHJ",
+  "page": 27,
+  "image": "DELITON/pages/CHJ/p-27.jpg",
+  "dealer_prices": [
+   11210
+  ],
+  "ocr_codes": [
+   "DCL-04-1142"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 3,
+  "image": "DELITON/pages/IMPR/p-03.jpg",
+  "dealer_prices": [
+   17830
+  ],
+  "ocr_codes": [
+   "DCL-04-1133"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 5,
+  "image": "DELITON/pages/IMPR/p-05.jpg",
+  "dealer_prices": [
+   1248,
+   1248,
+   1248
+  ],
+  "ocr_codes": [
+   "DSL-04-1125",
+   "DSL-04-1126",
+   "DSL-04-1127"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 7,
+  "image": "DELITON/pages/IMPR/p-07.jpg",
+  "dealer_prices": [
+   2160,
+   2160
+  ],
+  "ocr_codes": [
+   "DSL-04-1128",
+   "DSL-04-1129"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 9,
+  "image": "DELITON/pages/IMPR/p-09.jpg",
+  "dealer_prices": [
+   1840,
+   1840,
+   1840
+  ],
+  "ocr_codes": [
+   "DSL-04-1130",
+   "DSL-04-1131",
+   "DSL-04-1132"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 11,
+  "image": "DELITON/pages/IMPR/p-11.jpg",
+  "dealer_prices": [
+   1328,
+   1328,
+   1328,
+   1328
+  ],
+  "ocr_codes": [
+   "DSL-04-1115",
+   "DSL-04-1116",
+   "DSL-04-1117",
+   "DSL-04-1118"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 13,
+  "image": "DELITON/pages/IMPR/p-13.jpg",
+  "dealer_prices": [
+   2448,
+   2448
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 15,
+  "image": "DELITON/pages/IMPR/p-15.jpg",
+  "dealer_prices": [
+   25185
+  ],
+  "ocr_codes": [
+   "DSL-04-1121"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 17,
+  "image": "DELITON/pages/IMPR/p-17.jpg",
+  "dealer_prices": [
+   2195
+  ],
+  "ocr_codes": [
+   "DSL-04-1122"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 19,
+  "image": "DELITON/pages/IMPR/p-19.jpg",
+  "dealer_prices": [
+   2160
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 21,
+  "image": "DELITON/pages/IMPR/p-21.jpg",
+  "dealer_prices": [
+   1921
+  ],
+  "ocr_codes": [
+   "DSL-04-1124"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 23,
+  "image": "DELITON/pages/IMPR/p-23.jpg",
+  "dealer_prices": [
+   1456,
+   1456,
+   1456
+  ],
+  "ocr_codes": [
+   "DSL-04-1107",
+   "DSL-04-1108",
+   "DSL-04-1109"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 25,
+  "image": "DELITON/pages/IMPR/p-25.jpg",
+  "dealer_prices": [
+   1616
+  ],
+  "ocr_codes": [
+   "DSL-04-1110",
+   "DSL-04-1111",
+   "DSL-04-1112"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 27,
+  "image": "DELITON/pages/IMPR/p-27.jpg",
+  "dealer_prices": [
+   1536,
+   1536
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 29,
+  "image": "DELITON/pages/IMPR/p-29.jpg",
+  "dealer_prices": [
+   1936,
+   1936
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 31,
+  "image": "DELITON/pages/IMPR/p-31.jpg",
+  "dealer_prices": [
+   2144,
+   2144,
+   2144
+  ],
+  "ocr_codes": [
+   "DSL-04-1104",
+   "DSL-04-1105",
+   "DSL-04-1106"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 33,
+  "image": "DELITON/pages/IMPR/p-33.jpg",
+  "dealer_prices": [
+   1376,
+   1376
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 35,
+  "image": "DELITON/pages/IMPR/p-35.jpg",
+  "dealer_prices": [
+   1328,
+   1328,
+   1328
+  ],
+  "ocr_codes": [
+   "DSL-04-1099",
+   "DSL-04-1100",
+   "DSL-04-1101"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 37,
+  "image": "DELITON/pages/IMPR/p-37.jpg",
+  "dealer_prices": [
+   1856,
+   3680
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 39,
+  "image": "DELITON/pages/IMPR/p-39.jpg",
+  "dealer_prices": [
+   1712
+  ],
+  "ocr_codes": [
+   "DSL-04-1090"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 41,
+  "image": "DELITON/pages/IMPR/p-41.jpg",
+  "dealer_prices": [
+   2064,
+   2064,
+   2064
+  ],
+  "ocr_codes": [
+   "DSL-04-1091",
+   "DSL-04-1092",
+   "DSL-04-1093"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 43,
+  "image": "DELITON/pages/IMPR/p-43.jpg",
+  "dealer_prices": [
+   2096,
+   2096,
+   2096
+  ],
+  "ocr_codes": [
+   "DSL-04-1094",
+   "DSL-04-1095",
+   "DSL-04-1096"
+  ]
+ },
+ {
+  "catalogue": "IMPR",
+  "page": 45,
+  "image": "DELITON/pages/IMPR/p-45.jpg",
+  "dealer_prices": [
+   3760
+  ],
+  "ocr_codes": [
+   "DSL-04-1150"
+  ]
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 2,
+  "image": "DELITON/pages/MIRC/p-02.jpg",
+  "dealer_prices": [
+   784
+  ],
+  "ocr_codes": [
+   "DL18M",
+   "DL19M"
+  ]
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 3,
+  "image": "DELITON/pages/MIRC/p-03.jpg",
+  "dealer_prices": [
+   464,
+   800
+  ],
+  "ocr_codes": [
+   "DL28M",
+   "DL29M"
+  ]
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 4,
+  "image": "DELITON/pages/MIRC/p-04.jpg",
+  "dealer_prices": [
+   528,
+   880
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 5,
+  "image": "DELITON/pages/MIRC/p-05.jpg",
+  "dealer_prices": [
+   480,
+   768,
+   1040
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 6,
+  "image": "DELITON/pages/MIRC/p-06.jpg",
+  "dealer_prices": [
+   496,
+   800
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 7,
+  "image": "DELITON/pages/MIRC/p-07.jpg",
+  "dealer_prices": [
+   528,
+   976,
+   1232
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 8,
+  "image": "DELITON/pages/MIRC/p-08.jpg",
+  "dealer_prices": [
+   528,
+   976,
+   1232
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 9,
+  "image": "DELITON/pages/MIRC/p-09.jpg",
+  "dealer_prices": [
+   480,
+   784
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 10,
+  "image": "DELITON/pages/MIRC/p-10.jpg",
+  "dealer_prices": [
+   544,
+   928,
+   1248
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 11,
+  "image": "DELITON/pages/MIRC/p-11.jpg",
+  "dealer_prices": [
+   944,
+   1264
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 12,
+  "image": "DELITON/pages/MIRC/p-12.jpg",
+  "dealer_prices": [
+   480,
+   784,
+   992
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 13,
+  "image": "DELITON/pages/MIRC/p-13.jpg",
+  "dealer_prices": [
+   896
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 14,
+  "image": "DELITON/pages/MIRC/p-14.jpg",
+  "dealer_prices": [
+   544,
+   768,
+   976
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 15,
+  "image": "DELITON/pages/MIRC/p-15.jpg",
+  "dealer_prices": [
+   976
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 16,
+  "image": "DELITON/pages/MIRC/p-16.jpg",
+  "dealer_prices": [
+   544,
+   944,
+   1264
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 17,
+  "image": "DELITON/pages/MIRC/p-17.jpg",
+  "dealer_prices": [
+   896
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 18,
+  "image": "DELITON/pages/MIRC/p-18.jpg",
+  "dealer_prices": [
+   1008,
+   1280
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 19,
+  "image": "DELITON/pages/MIRC/p-19.jpg",
+  "dealer_prices": [
+   848
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 20,
+  "image": "DELITON/pages/MIRC/p-20.jpg",
+  "dealer_prices": [
+   1296
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 21,
+  "image": "DELITON/pages/MIRC/p-21.jpg",
+  "dealer_prices": [
+   560,
+   928
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 22,
+  "image": "DELITON/pages/MIRC/p-22.jpg",
+  "dealer_prices": [
+   592,
+   880
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 23,
+  "image": "DELITON/pages/MIRC/p-23.jpg",
+  "dealer_prices": [
+   512,
+   880,
+   1088
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 24,
+  "image": "DELITON/pages/MIRC/p-24.jpg",
+  "dealer_prices": [
+   880
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 25,
+  "image": "DELITON/pages/MIRC/p-25.jpg",
+  "dealer_prices": [
+   560,
+   928
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRC",
+  "page": 26,
+  "image": "DELITON/pages/MIRC/p-26.jpg",
+  "dealer_prices": [
+   528,
+   880
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 2,
+  "image": "DELITON/pages/MIRROR/p-02.jpg",
+  "dealer_prices": [
+   1060,
+   1655,
+   2300
+  ],
+  "ocr_codes": [
+   "DL348M",
+   "DL349M",
+   "DL350M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 3,
+  "image": "DELITON/pages/MIRROR/p-03.jpg",
+  "dealer_prices": [
+   1090,
+   1750,
+   2380
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 4,
+  "image": "DELITON/pages/MIRROR/p-04.jpg",
+  "dealer_prices": [
+   1180,
+   1715,
+   2301
+  ],
+  "ocr_codes": [
+   "DL27M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 5,
+  "image": "DELITON/pages/MIRROR/p-05.jpg",
+  "dealer_prices": [
+   885,
+   1420,
+   1860
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 6,
+  "image": "DELITON/pages/MIRROR/p-06.jpg",
+  "dealer_prices": [
+   925,
+   1720
+  ],
+  "ocr_codes": [
+   "DL346M",
+   "DL347M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 7,
+  "image": "DELITON/pages/MIRROR/p-07.jpg",
+  "dealer_prices": [
+   1090,
+   1750,
+   2380
+  ],
+  "ocr_codes": [
+   "DL227M",
+   "DL228M",
+   "DL229M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 8,
+  "image": "DELITON/pages/MIRROR/p-08.jpg",
+  "dealer_prices": [
+   750,
+   1235
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 10,
+  "image": "DELITON/pages/MIRROR/p-10.jpg",
+  "dealer_prices": [
+   915,
+   1534,
+   2125
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 12,
+  "image": "DELITON/pages/MIRROR/p-12.jpg",
+  "dealer_prices": [
+   925,
+   1585
+  ],
+  "ocr_codes": [
+   "DL351M",
+   "DL352M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 13,
+  "image": "DELITON/pages/MIRROR/p-13.jpg",
+  "dealer_prices": [
+   1090,
+   1250,
+   2315
+  ],
+  "ocr_codes": [
+   "DL224M",
+   "DL225M",
+   "DL226M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 14,
+  "image": "DELITON/pages/MIRROR/p-14.jpg",
+  "dealer_prices": [
+   1920
+  ],
+  "ocr_codes": [
+   "DL231M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 15,
+  "image": "DELITON/pages/MIRROR/p-15.jpg",
+  "dealer_prices": [
+   2010
+  ],
+  "ocr_codes": [
+   "DL357M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 16,
+  "image": "DELITON/pages/MIRROR/p-16.jpg",
+  "dealer_prices": [
+   1920,
+   1770
+  ],
+  "ocr_codes": [
+   "DL235M",
+   "DL236M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 17,
+  "image": "DELITON/pages/MIRROR/p-17.jpg",
+  "dealer_prices": [
+   1060,
+   1720,
+   2315
+  ],
+  "ocr_codes": [
+   "DL221M",
+   "DL222M",
+   "DL223M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 18,
+  "image": "DELITON/pages/MIRROR/p-18.jpg",
+  "dealer_prices": [
+   1190
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 19,
+  "image": "DELITON/pages/MIRROR/p-19.jpg",
+  "dealer_prices": [
+   790,
+   1170
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 20,
+  "image": "DELITON/pages/MIRROR/p-20.jpg",
+  "dealer_prices": [
+   1860
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 21,
+  "image": "DELITON/pages/MIRROR/p-21.jpg",
+  "dealer_prices": [
+   857,
+   1420
+  ],
+  "ocr_codes": [
+   "DL22M",
+   "DL23M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 22,
+  "image": "DELITON/pages/MIRROR/p-22.jpg",
+  "dealer_prices": [
+   620,
+   1050
+  ],
+  "ocr_codes": [
+   "DL18M",
+   "DL19M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 23,
+  "image": "DELITON/pages/MIRROR/p-23.jpg",
+  "dealer_prices": [
+   1535,
+   1770
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 24,
+  "image": "DELITON/pages/MIRROR/p-24.jpg",
+  "dealer_prices": [
+   640,
+   1020,
+   1380
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 25,
+  "image": "DELITON/pages/MIRROR/p-25.jpg",
+  "dealer_prices": [
+   700,
+   1300,
+   1640
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 26,
+  "image": "DELITON/pages/MIRROR/p-26.jpg",
+  "dealer_prices": [
+   640,
+   1040,
+   1400
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 27,
+  "image": "DELITON/pages/MIRROR/p-27.jpg",
+  "dealer_prices": [
+   660,
+   1065
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 28,
+  "image": "DELITON/pages/MIRROR/p-28.jpg",
+  "dealer_prices": [
+   700,
+   1300,
+   1640
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 29,
+  "image": "DELITON/pages/MIRROR/p-29.jpg",
+  "dealer_prices": [
+   885,
+   1475,
+   2010
+  ],
+  "ocr_codes": [
+   "DL232M",
+   "DL233M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 30,
+  "image": "DELITON/pages/MIRROR/p-30.jpg",
+  "dealer_prices": [
+   710
+  ],
+  "ocr_codes": [
+   "DL20M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 31,
+  "image": "DELITON/pages/MIRROR/p-31.jpg",
+  "dealer_prices": [
+   725,
+   1235,
+   1660
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 32,
+  "image": "DELITON/pages/MIRROR/p-32.jpg",
+  "dealer_prices": [
+   1255,
+   1680
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 33,
+  "image": "DELITON/pages/MIRROR/p-33.jpg",
+  "dealer_prices": [
+   700,
+   1170
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 34,
+  "image": "DELITON/pages/MIRROR/p-34.jpg",
+  "dealer_prices": [
+   1420,
+   2010
+  ],
+  "ocr_codes": [
+   "DL355M",
+   "DL3560M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 35,
+  "image": "DELITON/pages/MIRROR/p-35.jpg",
+  "dealer_prices": [
+   640,
+   1040,
+   1320
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 36,
+  "image": "DELITON/pages/MIRROR/p-36.jpg",
+  "dealer_prices": [
+   725,
+   1020,
+   1300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 37,
+  "image": "DELITON/pages/MIRROR/p-37.jpg",
+  "dealer_prices": [
+   1300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 38,
+  "image": "DELITON/pages/MIRROR/p-38.jpg",
+  "dealer_prices": [
+   730,
+   1260,
+   1680
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 39,
+  "image": "DELITON/pages/MIRROR/p-39.jpg",
+  "dealer_prices": [
+   1190
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 40,
+  "image": "DELITON/pages/MIRROR/p-40.jpg",
+  "dealer_prices": [
+   1340,
+   1700
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 41,
+  "image": "DELITON/pages/MIRROR/p-41.jpg",
+  "dealer_prices": [
+   2150
+  ],
+  "ocr_codes": [
+   "DL166M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 42,
+  "image": "DELITON/pages/MIRROR/p-42.jpg",
+  "dealer_prices": [
+   620,
+   1070
+  ],
+  "ocr_codes": [
+   "DL28M",
+   "DL29M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 43,
+  "image": "DELITON/pages/MIRROR/p-43.jpg",
+  "dealer_prices": [
+   1130
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 44,
+  "image": "DELITON/pages/MIRROR/p-44.jpg",
+  "dealer_prices": [
+   1720
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 45,
+  "image": "DELITON/pages/MIRROR/p-45.jpg",
+  "dealer_prices": [
+   750,
+   1235
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 46,
+  "image": "DELITON/pages/MIRROR/p-46.jpg",
+  "dealer_prices": [
+   680,
+   1170,
+   1450
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 47,
+  "image": "DELITON/pages/MIRROR/p-47.jpg",
+  "dealer_prices": [
+   1170
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 48,
+  "image": "DELITON/pages/MIRROR/p-48.jpg",
+  "dealer_prices": [
+   700,
+   1170
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 49,
+  "image": "DELITON/pages/MIRROR/p-49.jpg",
+  "dealer_prices": [
+   895
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 50,
+  "image": "DELITON/pages/MIRROR/p-50.jpg",
+  "dealer_prices": [
+   1180
+  ],
+  "ocr_codes": [
+   "DL230M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 51,
+  "image": "DELITON/pages/MIRROR/p-51.jpg",
+  "dealer_prices": [
+   857,
+   1420
+  ],
+  "ocr_codes": [
+   "DL16M",
+   "DL17M"
+  ]
+ },
+ {
+  "catalogue": "MIRROR",
+  "page": 52,
+  "image": "DELITON/pages/MIRROR/p-52.jpg",
+  "dealer_prices": [
+   975,
+   1625,
+   2215
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 2,
+  "image": "DELITON/pages/MSUSP/p-002.jpg",
+  "dealer_prices": [
+   6000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 3,
+  "image": "DELITON/pages/MSUSP/p-003.jpg",
+  "dealer_prices": [
+   5400
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 4,
+  "image": "DELITON/pages/MSUSP/p-004.jpg",
+  "dealer_prices": [
+   15000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 5,
+  "image": "DELITON/pages/MSUSP/p-005.jpg",
+  "dealer_prices": [
+   3260,
+   5200,
+   7100
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 6,
+  "image": "DELITON/pages/MSUSP/p-006.jpg",
+  "dealer_prices": [
+   1350,
+   1770,
+   2460
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 7,
+  "image": "DELITON/pages/MSUSP/p-007.jpg",
+  "dealer_prices": [
+   4485,
+   2250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 8,
+  "image": "DELITON/pages/MSUSP/p-008.jpg",
+  "dealer_prices": [
+   2900,
+   1760
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 9,
+  "image": "DELITON/pages/MSUSP/p-009.jpg",
+  "dealer_prices": [
+   7100,
+   7100
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 10,
+  "image": "DELITON/pages/MSUSP/p-010.jpg",
+  "dealer_prices": [
+   3000,
+   3000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 11,
+  "image": "DELITON/pages/MSUSP/p-011.jpg",
+  "dealer_prices": [
+   2655
+  ],
+  "ocr_codes": [
+   "DL332S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 12,
+  "image": "DELITON/pages/MSUSP/p-012.jpg",
+  "dealer_prices": [
+   2600,
+   2600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 13,
+  "image": "DELITON/pages/MSUSP/p-013.jpg",
+  "dealer_prices": [
+   2500,
+   2500
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 14,
+  "image": "DELITON/pages/MSUSP/p-014.jpg",
+  "dealer_prices": [
+   3245,
+   3245
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 15,
+  "image": "DELITON/pages/MSUSP/p-015.jpg",
+  "dealer_prices": [
+   3510,
+   3510
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 16,
+  "image": "DELITON/pages/MSUSP/p-016.jpg",
+  "dealer_prices": [
+   2250,
+   2250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 17,
+  "image": "DELITON/pages/MSUSP/p-017.jpg",
+  "dealer_prices": [
+   2305,
+   2305,
+   2305
+  ],
+  "ocr_codes": [
+   "DSL-03-681",
+   "DSL-03-682"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 18,
+  "image": "DELITON/pages/MSUSP/p-018.jpg",
+  "dealer_prices": [
+   1920,
+   1920
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 19,
+  "image": "DELITON/pages/MSUSP/p-019.jpg",
+  "dealer_prices": [
+   4130,
+   4130
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 20,
+  "image": "DELITON/pages/MSUSP/p-020.jpg",
+  "dealer_prices": [
+   3850,
+   3850
+  ],
+  "ocr_codes": [
+   "DL371S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 21,
+  "image": "DELITON/pages/MSUSP/p-021.jpg",
+  "dealer_prices": [
+   3250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 22,
+  "image": "DELITON/pages/MSUSP/p-022.jpg",
+  "dealer_prices": [
+   1950,
+   1950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 23,
+  "image": "DELITON/pages/MSUSP/p-023.jpg",
+  "dealer_prices": [
+   3990,
+   3990
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 24,
+  "image": "DELITON/pages/MSUSP/p-024.jpg",
+  "dealer_prices": [
+   8450
+  ],
+  "ocr_codes": [
+   "DL161S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 25,
+  "image": "DELITON/pages/MSUSP/p-025.jpg",
+  "dealer_prices": [
+   3540,
+   3540
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 27,
+  "image": "DELITON/pages/MSUSP/p-027.jpg",
+  "dealer_prices": [
+   3520,
+   6450
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 28,
+  "image": "DELITON/pages/MSUSP/p-028.jpg",
+  "dealer_prices": [
+   5000,
+   5000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 29,
+  "image": "DELITON/pages/MSUSP/p-029.jpg",
+  "dealer_prices": [
+   4165,
+   4165
+  ],
+  "ocr_codes": [
+   "DL491S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 30,
+  "image": "DELITON/pages/MSUSP/p-030.jpg",
+  "dealer_prices": [
+   4000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 31,
+  "image": "DELITON/pages/MSUSP/p-031.jpg",
+  "dealer_prices": [
+   1950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 32,
+  "image": "DELITON/pages/MSUSP/p-032.jpg",
+  "dealer_prices": [
+   2010
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 33,
+  "image": "DELITON/pages/MSUSP/p-033.jpg",
+  "dealer_prices": [
+   2065,
+   2065,
+   2065
+  ],
+  "ocr_codes": [
+   "DL323S",
+   "DL325S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 34,
+  "image": "DELITON/pages/MSUSP/p-034.jpg",
+  "dealer_prices": [
+   11800
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 35,
+  "image": "DELITON/pages/MSUSP/p-035.jpg",
+  "dealer_prices": [
+   15000,
+   6350
+  ],
+  "ocr_codes": [
+   "DL407S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 36,
+  "image": "DELITON/pages/MSUSP/p-036.jpg",
+  "dealer_prices": [
+   8650
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 37,
+  "image": "DELITON/pages/MSUSP/p-037.jpg",
+  "dealer_prices": [
+   9250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 38,
+  "image": "DELITON/pages/MSUSP/p-038.jpg",
+  "dealer_prices": [
+   10020
+  ],
+  "ocr_codes": [
+   "DL485S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 39,
+  "image": "DELITON/pages/MSUSP/p-039.jpg",
+  "dealer_prices": [
+   12650
+  ],
+  "ocr_codes": [
+   "DL486S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 40,
+  "image": "DELITON/pages/MSUSP/p-040.jpg",
+  "dealer_prices": [
+   5760
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 41,
+  "image": "DELITON/pages/MSUSP/p-041.jpg",
+  "dealer_prices": [
+   10620
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 42,
+  "image": "DELITON/pages/MSUSP/p-042.jpg",
+  "dealer_prices": [
+   7820
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 43,
+  "image": "DELITON/pages/MSUSP/p-043.jpg",
+  "dealer_prices": [
+   8260
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 44,
+  "image": "DELITON/pages/MSUSP/p-044.jpg",
+  "dealer_prices": [
+   7530
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 45,
+  "image": "DELITON/pages/MSUSP/p-045.jpg",
+  "dealer_prices": [
+   8300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 46,
+  "image": "DELITON/pages/MSUSP/p-046.jpg",
+  "dealer_prices": [
+   7080
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 47,
+  "image": "DELITON/pages/MSUSP/p-047.jpg",
+  "dealer_prices": [
+   8500
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 48,
+  "image": "DELITON/pages/MSUSP/p-048.jpg",
+  "dealer_prices": [
+   9975
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 49,
+  "image": "DELITON/pages/MSUSP/p-049.jpg",
+  "dealer_prices": [
+   5430
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 50,
+  "image": "DELITON/pages/MSUSP/p-050.jpg",
+  "dealer_prices": [
+   13000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 51,
+  "image": "DELITON/pages/MSUSP/p-051.jpg",
+  "dealer_prices": [
+   10020
+  ],
+  "ocr_codes": [
+   "DL483S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 52,
+  "image": "DELITON/pages/MSUSP/p-052.jpg",
+  "dealer_prices": [
+   14500
+  ],
+  "ocr_codes": [
+   "DL530S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 53,
+  "image": "DELITON/pages/MSUSP/p-053.jpg",
+  "dealer_prices": [
+   18500
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 54,
+  "image": "DELITON/pages/MSUSP/p-054.jpg",
+  "dealer_prices": [
+   17200
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 55,
+  "image": "DELITON/pages/MSUSP/p-055.jpg",
+  "dealer_prices": [
+   16000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 56,
+  "image": "DELITON/pages/MSUSP/p-056.jpg",
+  "dealer_prices": [
+   45000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 57,
+  "image": "DELITON/pages/MSUSP/p-057.jpg",
+  "dealer_prices": [
+   95000
+  ],
+  "ocr_codes": [
+   "DL52"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 58,
+  "image": "DELITON/pages/MSUSP/p-058.jpg",
+  "dealer_prices": [
+   11500,
+   14200
+  ],
+  "ocr_codes": [
+   "DL513S",
+   "DL514S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 59,
+  "image": "DELITON/pages/MSUSP/p-059.jpg",
+  "dealer_prices": [
+   20000
+  ],
+  "ocr_codes": [
+   "DL515S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 60,
+  "image": "DELITON/pages/MSUSP/p-060.jpg",
+  "dealer_prices": [
+   5400
+  ],
+  "ocr_codes": [
+   "DL541"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 61,
+  "image": "DELITON/pages/MSUSP/p-061.jpg",
+  "dealer_prices": [
+   5500
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 62,
+  "image": "DELITON/pages/MSUSP/p-062.jpg",
+  "dealer_prices": [
+   5450
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 63,
+  "image": "DELITON/pages/MSUSP/p-063.jpg",
+  "dealer_prices": [
+   4620,
+   1950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 64,
+  "image": "DELITON/pages/MSUSP/p-064.jpg",
+  "dealer_prices": [
+   4300,
+   3550
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 65,
+  "image": "DELITON/pages/MSUSP/p-065.jpg",
+  "dealer_prices": [
+   4485
+  ],
+  "ocr_codes": [
+   "DL437S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 66,
+  "image": "DELITON/pages/MSUSP/p-066.jpg",
+  "dealer_prices": [
+   9150
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 67,
+  "image": "DELITON/pages/MSUSP/p-067.jpg",
+  "dealer_prices": [
+   2850
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 68,
+  "image": "DELITON/pages/MSUSP/p-068.jpg",
+  "dealer_prices": [
+   3250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 69,
+  "image": "DELITON/pages/MSUSP/p-069.jpg",
+  "dealer_prices": [
+   13600,
+   27200,
+   40800
+  ],
+  "ocr_codes": [
+   "DL504S",
+   "DL505S",
+   "DL506S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 70,
+  "image": "DELITON/pages/MSUSP/p-070.jpg",
+  "dealer_prices": [
+   12500,
+   25000,
+   37500
+  ],
+  "ocr_codes": [
+   "DL501S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 71,
+  "image": "DELITON/pages/MSUSP/p-071.jpg",
+  "dealer_prices": [
+   7050,
+   7050
+  ],
+  "ocr_codes": [
+   "DL302S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 72,
+  "image": "DELITON/pages/MSUSP/p-072.jpg",
+  "dealer_prices": [
+   13850,
+   27700,
+   41550,
+   55400
+  ],
+  "ocr_codes": [
+   "DL480S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 73,
+  "image": "DELITON/pages/MSUSP/p-073.jpg",
+  "dealer_prices": [
+   8875,
+   14200
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 74,
+  "image": "DELITON/pages/MSUSP/p-074.jpg",
+  "dealer_prices": [
+   720,
+   990,
+   1240,
+   1605,
+   2850
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 75,
+  "image": "DELITON/pages/MSUSP/p-075.jpg",
+  "dealer_prices": [
+   1425
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 76,
+  "image": "DELITON/pages/MSUSP/p-076.jpg",
+  "dealer_prices": [
+   1665
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 77,
+  "image": "DELITON/pages/MSUSP/p-077.jpg",
+  "dealer_prices": [
+   1530,
+   1750
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 78,
+  "image": "DELITON/pages/MSUSP/p-078.jpg",
+  "dealer_prices": [
+   1715
+  ],
+  "ocr_codes": [
+   "DSL-01-332"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 79,
+  "image": "DELITON/pages/MSUSP/p-079.jpg",
+  "dealer_prices": [
+   1860,
+   2010
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 80,
+  "image": "DELITON/pages/MSUSP/p-080.jpg",
+  "dealer_prices": [
+   1490,
+   1735
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 81,
+  "image": "DELITON/pages/MSUSP/p-081.jpg",
+  "dealer_prices": [
+   2480
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 82,
+  "image": "DELITON/pages/MSUSP/p-082.jpg",
+  "dealer_prices": [
+   1920
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 83,
+  "image": "DELITON/pages/MSUSP/p-083.jpg",
+  "dealer_prices": [
+   1715,
+   2065
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 84,
+  "image": "DELITON/pages/MSUSP/p-084.jpg",
+  "dealer_prices": [
+   4600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 85,
+  "image": "DELITON/pages/MSUSP/p-085.jpg",
+  "dealer_prices": [
+   2360,
+   2260
+  ],
+  "ocr_codes": [
+   "DL482s__"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 86,
+  "image": "DELITON/pages/MSUSP/p-086.jpg",
+  "dealer_prices": [
+   1830
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 87,
+  "image": "DELITON/pages/MSUSP/p-087.jpg",
+  "dealer_prices": [
+   2950,
+   11210
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 89,
+  "image": "DELITON/pages/MSUSP/p-089.jpg",
+  "dealer_prices": [
+   7600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 90,
+  "image": "DELITON/pages/MSUSP/p-090.jpg",
+  "dealer_prices": [
+   4000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 91,
+  "image": "DELITON/pages/MSUSP/p-091.jpg",
+  "dealer_prices": [
+   7600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 92,
+  "image": "DELITON/pages/MSUSP/p-092.jpg",
+  "dealer_prices": [
+   2950,
+   2805
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 93,
+  "image": "DELITON/pages/MSUSP/p-093.jpg",
+  "dealer_prices": [
+   1920
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 94,
+  "image": "DELITON/pages/MSUSP/p-094.jpg",
+  "dealer_prices": [
+   1712
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 95,
+  "image": "DELITON/pages/MSUSP/p-095.jpg",
+  "dealer_prices": [
+   2510,
+   2510
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 96,
+  "image": "DELITON/pages/MSUSP/p-096.jpg",
+  "dealer_prices": [
+   6750
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 97,
+  "image": "DELITON/pages/MSUSP/p-097.jpg",
+  "dealer_prices": [
+   15100
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 98,
+  "image": "DELITON/pages/MSUSP/p-098.jpg",
+  "dealer_prices": [
+   10700
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 99,
+  "image": "DELITON/pages/MSUSP/p-099.jpg",
+  "dealer_prices": [
+   7000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 100,
+  "image": "DELITON/pages/MSUSP/p-100.jpg",
+  "dealer_prices": [
+   5460
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 101,
+  "image": "DELITON/pages/MSUSP/p-101.jpg",
+  "dealer_prices": [
+   11092,
+   18235
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 102,
+  "image": "DELITON/pages/MSUSP/p-102.jpg",
+  "dealer_prices": [
+   10050
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 103,
+  "image": "DELITON/pages/MSUSP/p-103.jpg",
+  "dealer_prices": [
+   13800,
+   16800
+  ],
+  "ocr_codes": [
+   "DL547S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 104,
+  "image": "DELITON/pages/MSUSP/p-104.jpg",
+  "dealer_prices": [
+   11500
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 105,
+  "image": "DELITON/pages/MSUSP/p-105.jpg",
+  "dealer_prices": [
+   13000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 106,
+  "image": "DELITON/pages/MSUSP/p-106.jpg",
+  "dealer_prices": [
+   8000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 107,
+  "image": "DELITON/pages/MSUSP/p-107.jpg",
+  "dealer_prices": [
+   13950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 108,
+  "image": "DELITON/pages/MSUSP/p-108.jpg",
+  "dealer_prices": [
+   10400
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 109,
+  "image": "DELITON/pages/MSUSP/p-109.jpg",
+  "dealer_prices": [
+   7080
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 110,
+  "image": "DELITON/pages/MSUSP/p-110.jpg",
+  "dealer_prices": [
+   6640
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 111,
+  "image": "DELITON/pages/MSUSP/p-111.jpg",
+  "dealer_prices": [
+   6400
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 112,
+  "image": "DELITON/pages/MSUSP/p-112.jpg",
+  "dealer_prices": [
+   11750
+  ],
+  "ocr_codes": [
+   "DL549S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 113,
+  "image": "DELITON/pages/MSUSP/p-113.jpg",
+  "dealer_prices": [
+   10050,
+   12300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 114,
+  "image": "DELITON/pages/MSUSP/p-114.jpg",
+  "dealer_prices": [
+   13400
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 115,
+  "image": "DELITON/pages/MSUSP/p-115.jpg",
+  "dealer_prices": [
+   3245,
+   4130
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 116,
+  "image": "DELITON/pages/MSUSP/p-116.jpg",
+  "dealer_prices": [
+   1920,
+   11360,
+   9300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 117,
+  "image": "DELITON/pages/MSUSP/p-117.jpg",
+  "dealer_prices": [
+   1920,
+   12636,
+   10325
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 118,
+  "image": "DELITON/pages/MSUSP/p-118.jpg",
+  "dealer_prices": [
+   2070,
+   9900
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 119,
+  "image": "DELITON/pages/MSUSP/p-119.jpg",
+  "dealer_prices": [
+   2250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 120,
+  "image": "DELITON/pages/MSUSP/p-120.jpg",
+  "dealer_prices": [
+   9000
+  ],
+  "ocr_codes": [
+   "DL37S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 121,
+  "image": "DELITON/pages/MSUSP/p-121.jpg",
+  "dealer_prices": [
+   1975,
+   6000,
+   12000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 122,
+  "image": "DELITON/pages/MSUSP/p-122.jpg",
+  "dealer_prices": [
+   2950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 123,
+  "image": "DELITON/pages/MSUSP/p-123.jpg",
+  "dealer_prices": [
+   16305
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 124,
+  "image": "DELITON/pages/MSUSP/p-124.jpg",
+  "dealer_prices": [
+   2070
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 125,
+  "image": "DELITON/pages/MSUSP/p-125.jpg",
+  "dealer_prices": [
+   1690
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 126,
+  "image": "DELITON/pages/MSUSP/p-126.jpg",
+  "dealer_prices": [
+   2115
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 127,
+  "image": "DELITON/pages/MSUSP/p-127.jpg",
+  "dealer_prices": [
+   1745
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 128,
+  "image": "DELITON/pages/MSUSP/p-128.jpg",
+  "dealer_prices": [
+   1475
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 129,
+  "image": "DELITON/pages/MSUSP/p-129.jpg",
+  "dealer_prices": [
+   2800
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 130,
+  "image": "DELITON/pages/MSUSP/p-130.jpg",
+  "dealer_prices": [
+   2750
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 131,
+  "image": "DELITON/pages/MSUSP/p-131.jpg",
+  "dealer_prices": [
+   2860
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 132,
+  "image": "DELITON/pages/MSUSP/p-132.jpg",
+  "dealer_prices": [
+   2950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 133,
+  "image": "DELITON/pages/MSUSP/p-133.jpg",
+  "dealer_prices": [
+   3250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 134,
+  "image": "DELITON/pages/MSUSP/p-134.jpg",
+  "dealer_prices": [
+   3670
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 135,
+  "image": "DELITON/pages/MSUSP/p-135.jpg",
+  "dealer_prices": [
+   2805
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 136,
+  "image": "DELITON/pages/MSUSP/p-136.jpg",
+  "dealer_prices": [
+   3200,
+   3820
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 137,
+  "image": "DELITON/pages/MSUSP/p-137.jpg",
+  "dealer_prices": [
+   2125
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 138,
+  "image": "DELITON/pages/MSUSP/p-138.jpg",
+  "dealer_prices": [
+   2125
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 139,
+  "image": "DELITON/pages/MSUSP/p-139.jpg",
+  "dealer_prices": [
+   2700,
+   2050
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 140,
+  "image": "DELITON/pages/MSUSP/p-140.jpg",
+  "dealer_prices": [
+   2050,
+   2800
+  ],
+  "ocr_codes": [
+   "DL495S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 141,
+  "image": "DELITON/pages/MSUSP/p-141.jpg",
+  "dealer_prices": [
+   2450,
+   2450
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 142,
+  "image": "DELITON/pages/MSUSP/p-142.jpg",
+  "dealer_prices": [
+   5190,
+   5190
+  ],
+  "ocr_codes": [
+   "DL2"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 143,
+  "image": "DELITON/pages/MSUSP/p-143.jpg",
+  "dealer_prices": [
+   1665,
+   1665,
+   1665
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 144,
+  "image": "DELITON/pages/MSUSP/p-144.jpg",
+  "dealer_prices": [
+   535,
+   535,
+   535
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 145,
+  "image": "DELITON/pages/MSUSP/p-145.jpg",
+  "dealer_prices": [
+   502,
+   502,
+   502
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 146,
+  "image": "DELITON/pages/MSUSP/p-146.jpg",
+  "dealer_prices": [
+   1092,
+   1092,
+   1092
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 147,
+  "image": "DELITON/pages/MSUSP/p-147.jpg",
+  "dealer_prices": [
+   1092,
+   1092
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 148,
+  "image": "DELITON/pages/MSUSP/p-148.jpg",
+  "dealer_prices": [
+   770,
+   770,
+   770
+  ],
+  "ocr_codes": [
+   "DL194S",
+   "DL195S",
+   "DL197S"
+  ]
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 149,
+  "image": "DELITON/pages/MSUSP/p-149.jpg",
+  "dealer_prices": [
+   415,
+   415
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 150,
+  "image": "DELITON/pages/MSUSP/p-150.jpg",
+  "dealer_prices": [
+   1070
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 151,
+  "image": "DELITON/pages/MSUSP/p-151.jpg",
+  "dealer_prices": [
+   11500
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "MSUSP",
+  "page": 152,
+  "image": "DELITON/pages/MSUSP/p-152.jpg",
+  "dealer_prices": [
+   1435,
+   8600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 2,
+  "image": "DELITON/pages/SUSP/p-002.jpg",
+  "dealer_prices": [
+   1056
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 3,
+  "image": "DELITON/pages/SUSP/p-003.jpg",
+  "dealer_prices": [
+   4960,
+   4960,
+   4960
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 4,
+  "image": "DELITON/pages/SUSP/p-004.jpg",
+  "dealer_prices": [
+   6960,
+   6960,
+   6960
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 5,
+  "image": "DELITON/pages/SUSP/p-005.jpg",
+  "dealer_prices": [
+   6800
+  ],
+  "ocr_codes": [
+   "DL40S"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 6,
+  "image": "DELITON/pages/SUSP/p-006.jpg",
+  "dealer_prices": [
+   6160,
+   6160,
+   880
+  ],
+  "ocr_codes": [
+   "DL42S",
+   "DL41S",
+   "DL43S"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 7,
+  "image": "DELITON/pages/SUSP/p-007.jpg",
+  "dealer_prices": [
+   2432
+  ],
+  "ocr_codes": [
+   "DL119S"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 8,
+  "image": "DELITON/pages/SUSP/p-008.jpg",
+  "dealer_prices": [
+   2288
+  ],
+  "ocr_codes": [
+   "DL125S"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 9,
+  "image": "DELITON/pages/SUSP/p-009.jpg",
+  "dealer_prices": [
+   1520
+  ],
+  "ocr_codes": [
+   "DSL-04-1146"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 10,
+  "image": "DELITON/pages/SUSP/p-010.jpg",
+  "dealer_prices": [
+   960
+  ],
+  "ocr_codes": [
+   "DSL-04-1147"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 11,
+  "image": "DELITON/pages/SUSP/p-011.jpg",
+  "dealer_prices": [
+   3600,
+   5440
+  ],
+  "ocr_codes": [
+   "DSL-04-1148",
+   "DSL-04-1149"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 12,
+  "image": "DELITON/pages/SUSP/p-012.jpg",
+  "dealer_prices": [
+   1840,
+   1840
+  ],
+  "ocr_codes": [
+   "DSL-04-1058",
+   "DSL-04-1059"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 13,
+  "image": "DELITON/pages/SUSP/p-013.jpg",
+  "dealer_prices": [
+   7200,
+   7200
+  ],
+  "ocr_codes": [
+   "DSL-04-1066",
+   "DSL-04-1067"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 14,
+  "image": "DELITON/pages/SUSP/p-014.jpg",
+  "dealer_prices": [
+   7200
+  ],
+  "ocr_codes": [
+   "DSL-04-1068"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 15,
+  "image": "DELITON/pages/SUSP/p-015.jpg",
+  "dealer_prices": [
+   1600,
+   1680,
+   1440
+  ],
+  "ocr_codes": [
+   "DSL-04-1081",
+   "DSL-04-1082",
+   "DSL-04-1083"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 16,
+  "image": "DELITON/pages/SUSP/p-016.jpg",
+  "dealer_prices": [
+   3960,
+   3040
+  ],
+  "ocr_codes": [
+   "DSL-01-018",
+   "DSL-01-019"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 17,
+  "image": "DELITON/pages/SUSP/p-017.jpg",
+  "dealer_prices": [
+   4000,
+   5600
+  ],
+  "ocr_codes": [
+   "DSL-01-047",
+   "DSL-01-054"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 18,
+  "image": "DELITON/pages/SUSP/p-018.jpg",
+  "dealer_prices": [
+   2160,
+   3760
+  ],
+  "ocr_codes": [
+   "DSL-01-057",
+   "DSL-01-058"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 19,
+  "image": "DELITON/pages/SUSP/p-019.jpg",
+  "dealer_prices": [
+   3200
+  ],
+  "ocr_codes": [
+   "DSL-01-098"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 20,
+  "image": "DELITON/pages/SUSP/p-020.jpg",
+  "dealer_prices": [
+   2160,
+   6400
+  ],
+  "ocr_codes": [
+   "DSL-01-070"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 21,
+  "image": "DELITON/pages/SUSP/p-021.jpg",
+  "dealer_prices": [
+   960
+  ],
+  "ocr_codes": [
+   "DSL-02-327"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 22,
+  "image": "DELITON/pages/SUSP/p-022.jpg",
+  "dealer_prices": [
+   1840,
+   1840
+  ],
+  "ocr_codes": [
+   "DSL-02-342",
+   "DSL-02-343"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 23,
+  "image": "DELITON/pages/SUSP/p-023.jpg",
+  "dealer_prices": [
+   1360,
+   1360,
+   1360
+  ],
+  "ocr_codes": [
+   "DSL-02-363",
+   "DSL-02-364",
+   "DSL-02-365"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 24,
+  "image": "DELITON/pages/SUSP/p-024.jpg",
+  "dealer_prices": [
+   1360,
+   1360,
+   1360
+  ],
+  "ocr_codes": [
+   "DSL-02-389",
+   "DSL-02-390",
+   "DSL-02-391"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 25,
+  "image": "DELITON/pages/SUSP/p-025.jpg",
+  "dealer_prices": [
+   6512,
+   1808
+  ],
+  "ocr_codes": [
+   "DSL-03-601",
+   "DSL-03-600"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 28,
+  "image": "DELITON/pages/SUSP/p-028.jpg",
+  "dealer_prices": [
+   6208
+  ],
+  "ocr_codes": [
+   "DSL-03-608"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 29,
+  "image": "DELITON/pages/SUSP/p-029.jpg",
+  "dealer_prices": [
+   6160,
+   3488
+  ],
+  "ocr_codes": [
+   "DSL-03-657",
+   "DSL-03-658"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 30,
+  "image": "DELITON/pages/SUSP/p-030.jpg",
+  "dealer_prices": [
+   4800
+  ],
+  "ocr_codes": [
+   "DSL-03-713"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 31,
+  "image": "DELITON/pages/SUSP/p-031.jpg",
+  "dealer_prices": [
+   2880,
+   5760
+  ],
+  "ocr_codes": [
+   "DSL-03-692",
+   "DSL-03-693"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 32,
+  "image": "DELITON/pages/SUSP/p-032.jpg",
+  "dealer_prices": [
+   7680
+  ],
+  "ocr_codes": [
+   "DSL-03-717"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 33,
+  "image": "DELITON/pages/SUSP/p-033.jpg",
+  "dealer_prices": [
+   4480,
+   6960
+  ],
+  "ocr_codes": [
+   "DSL-03-719",
+   "DSL-03-720"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 35,
+  "image": "DELITON/pages/SUSP/p-035.jpg",
+  "dealer_prices": [
+   2320
+  ],
+  "ocr_codes": [
+   "DSL-03-694"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 36,
+  "image": "DELITON/pages/SUSP/p-036.jpg",
+  "dealer_prices": [
+   4248
+  ],
+  "ocr_codes": [
+   "DSL-03-706",
+   "DSL-03-707"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 37,
+  "image": "DELITON/pages/SUSP/p-037.jpg",
+  "dealer_prices": [
+   7872
+  ],
+  "ocr_codes": [
+   "DSL-03-742",
+   "DSL-03-743"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 38,
+  "image": "DELITON/pages/SUSP/p-038.jpg",
+  "dealer_prices": [
+   896
+  ],
+  "ocr_codes": [
+   "DSL-03-687",
+   "DSL-03-688",
+   "DSL-03-689"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 39,
+  "image": "DELITON/pages/SUSP/p-039.jpg",
+  "dealer_prices": [
+   928
+  ],
+  "ocr_codes": [
+   "DSL-04-703"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 40,
+  "image": "DELITON/pages/SUSP/p-040.jpg",
+  "dealer_prices": [
+   832
+  ],
+  "ocr_codes": [
+   "DSL-03-633"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 41,
+  "image": "DELITON/pages/SUSP/p-041.jpg",
+  "dealer_prices": [
+   1920
+  ],
+  "ocr_codes": [
+   "DSL-03-642"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 42,
+  "image": "DELITON/pages/SUSP/p-042.jpg",
+  "dealer_prices": [
+   1600,
+   1600
+  ],
+  "ocr_codes": [
+   "DSL-03-748",
+   "DSL-03-749"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 43,
+  "image": "DELITON/pages/SUSP/p-043.jpg",
+  "dealer_prices": [
+   880,
+   1152
+  ],
+  "ocr_codes": [
+   "DSL-03-675",
+   "DSL-03-676"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 44,
+  "image": "DELITON/pages/SUSP/p-044.jpg",
+  "dealer_prices": [
+   2640
+  ],
+  "ocr_codes": [
+   "DSL-03-728"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 45,
+  "image": "DELITON/pages/SUSP/p-045.jpg",
+  "dealer_prices": [
+   3760
+  ],
+  "ocr_codes": [
+   "DSL-03-645"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 46,
+  "image": "DELITON/pages/SUSP/p-046.jpg",
+  "dealer_prices": [
+   1088,
+   1088
+  ],
+  "ocr_codes": [
+   "DSL-03-639",
+   "DSL-03-640"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 47,
+  "image": "DELITON/pages/SUSP/p-047.jpg",
+  "dealer_prices": [
+   6400
+  ],
+  "ocr_codes": [
+   "DSL-03-715"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 49,
+  "image": "DELITON/pages/SUSP/p-049.jpg",
+  "dealer_prices": [
+   1920
+  ],
+  "ocr_codes": [
+   "DSL-03-733"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 50,
+  "image": "DELITON/pages/SUSP/p-050.jpg",
+  "dealer_prices": [
+   1600
+  ],
+  "ocr_codes": [
+   "DSL-03-747"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 51,
+  "image": "DELITON/pages/SUSP/p-051.jpg",
+  "dealer_prices": [
+   2960,
+   4960
+  ],
+  "ocr_codes": [
+   "DSL-01-001",
+   "DSL-01-002"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 52,
+  "image": "DELITON/pages/SUSP/p-052.jpg",
+  "dealer_prices": [
+   10378
+  ],
+  "ocr_codes": [
+   "DSL-01-003"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 53,
+  "image": "DELITON/pages/SUSP/p-053.jpg",
+  "dealer_prices": [
+   4320
+  ],
+  "ocr_codes": [
+   "DSL-01-004"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 54,
+  "image": "DELITON/pages/SUSP/p-054.jpg",
+  "dealer_prices": [
+   1328,
+   1360,
+   1568
+  ],
+  "ocr_codes": [
+   "DSL-01-005",
+   "DSL-01-007"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 55,
+  "image": "DELITON/pages/SUSP/p-055.jpg",
+  "dealer_prices": [
+   4437,
+   2320
+  ],
+  "ocr_codes": [
+   "DSL-01-009",
+   "DSL-01-008"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 56,
+  "image": "DELITON/pages/SUSP/p-056.jpg",
+  "dealer_prices": [
+   1920
+  ],
+  "ocr_codes": [
+   "DSL-01-010"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 57,
+  "image": "DELITON/pages/SUSP/p-057.jpg",
+  "dealer_prices": [
+   1968
+  ],
+  "ocr_codes": [
+   "DSL-01-011"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 58,
+  "image": "DELITON/pages/SUSP/p-058.jpg",
+  "dealer_prices": [
+   3120,
+   7840,
+   15280
+  ],
+  "ocr_codes": [
+   "DSL-01-015",
+   "DSL-01-016",
+   "DSL-01-017"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 59,
+  "image": "DELITON/pages/SUSP/p-059.jpg",
+  "dealer_prices": [
+   920,
+   3008,
+   12000
+  ],
+  "ocr_codes": [
+   "DSL-01-027",
+   "DSL-01-026",
+   "DSL-01-028"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 60,
+  "image": "DELITON/pages/SUSP/p-060.jpg",
+  "dealer_prices": [
+   800
+  ],
+  "ocr_codes": [
+   "DSL-01-034"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 61,
+  "image": "DELITON/pages/SUSP/p-061.jpg",
+  "dealer_prices": [
+   1120
+  ],
+  "ocr_codes": [
+   "DSL-01-052"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 62,
+  "image": "DELITON/pages/SUSP/p-062.jpg",
+  "dealer_prices": [
+   2400
+  ],
+  "ocr_codes": [
+   "DSL-01-062"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 63,
+  "image": "DELITON/pages/SUSP/p-063.jpg",
+  "dealer_prices": [
+   3200
+  ],
+  "ocr_codes": [
+   "DSL-01-187"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 64,
+  "image": "DELITON/pages/SUSP/p-064.jpg",
+  "dealer_prices": [
+   1440,
+   4400
+  ],
+  "ocr_codes": [
+   "DSL-02-305",
+   "DSL-02-307"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 65,
+  "image": "DELITON/pages/SUSP/p-065.jpg",
+  "dealer_prices": [
+   8800
+  ],
+  "ocr_codes": [
+   "DSL-02-309"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 66,
+  "image": "DELITON/pages/SUSP/p-066.jpg",
+  "dealer_prices": [
+   1440,
+   4400
+  ],
+  "ocr_codes": [
+   "DSL-02-306",
+   "DSL-02-308"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 67,
+  "image": "DELITON/pages/SUSP/p-067.jpg",
+  "dealer_prices": [
+   8800
+  ],
+  "ocr_codes": [
+   "DSL-02-310"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 68,
+  "image": "DELITON/pages/SUSP/p-068.jpg",
+  "dealer_prices": [
+   1680
+  ],
+  "ocr_codes": [
+   "DSL-01-182",
+   "DSL-01-183",
+   "DSL-01-184"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 69,
+  "image": "DELITON/pages/SUSP/p-069.jpg",
+  "dealer_prices": [
+   1088,
+   1088,
+   992
+  ],
+  "ocr_codes": [
+   "DSL-02-537",
+   "DSL-02-538",
+   "DSL-0"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 70,
+  "image": "DELITON/pages/SUSP/p-070.jpg",
+  "dealer_prices": [
+   1360,
+   1360
+  ],
+  "ocr_codes": [
+   "DSL-02-387",
+   "DSL-02-388"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 71,
+  "image": "DELITON/pages/SUSP/p-071.jpg",
+  "dealer_prices": [
+   880,
+   880
+  ],
+  "ocr_codes": [
+   "DSL-02-313",
+   "DSL-02-314"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 72,
+  "image": "DELITON/pages/SUSP/p-072.jpg",
+  "dealer_prices": [
+   5760
+  ],
+  "ocr_codes": [
+   "DSL-02-315"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 73,
+  "image": "DELITON/pages/SUSP/p-073.jpg",
+  "dealer_prices": [
+   960,
+   1120
+  ],
+  "ocr_codes": [
+   "DSL-02-358",
+   "DSL-02-359"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 74,
+  "image": "DELITON/pages/SUSP/p-074.jpg",
+  "dealer_prices": [
+   848
+  ],
+  "ocr_codes": [
+   "DSL-01-104",
+   "DSL-01-100",
+   "DSL-01-101",
+   "DSL-01-102"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 75,
+  "image": "DELITON/pages/SUSP/p-075.jpg",
+  "dealer_prices": [
+   1360
+  ],
+  "ocr_codes": [
+   "DSL-01-115"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 76,
+  "image": "DELITON/pages/SUSP/p-076.jpg",
+  "dealer_prices": [
+   1568,
+   1568
+  ],
+  "ocr_codes": [
+   "DSL-01-117",
+   "DSL-01-119"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 77,
+  "image": "DELITON/pages/SUSP/p-077.jpg",
+  "dealer_prices": [
+   1440
+  ],
+  "ocr_codes": [
+   "DSL-01-123"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 78,
+  "image": "DELITON/pages/SUSP/p-078.jpg",
+  "dealer_prices": [
+   928
+  ],
+  "ocr_codes": [
+   "DSL-01-130"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 79,
+  "image": "DELITON/pages/SUSP/p-079.jpg",
+  "dealer_prices": [
+   1312,
+   1312
+  ],
+  "ocr_codes": [
+   "DSL-01-136"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 80,
+  "image": "DELITON/pages/SUSP/p-080.jpg",
+  "dealer_prices": [
+   992
+  ],
+  "ocr_codes": [
+   "DSL-01-140"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 81,
+  "image": "DELITON/pages/SUSP/p-081.jpg",
+  "dealer_prices": [
+   1168
+  ],
+  "ocr_codes": [
+   "DSL-01-145"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 82,
+  "image": "DELITON/pages/SUSP/p-082.jpg",
+  "dealer_prices": [
+   1168,
+   1168,
+   1168
+  ],
+  "ocr_codes": [
+   "DSL-02-350",
+   "DSL-02-351",
+   "DSL-02-352"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 83,
+  "image": "DELITON/pages/SUSP/p-083.jpg",
+  "dealer_prices": [
+   608,
+   880
+  ],
+  "ocr_codes": [
+   "DSL-02-353",
+   "DSL-02-354"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 84,
+  "image": "DELITON/pages/SUSP/p-084.jpg",
+  "dealer_prices": [
+   1088
+  ],
+  "ocr_codes": [
+   "DSL-02-384",
+   "DSL-02-385"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 85,
+  "image": "DELITON/pages/SUSP/p-085.jpg",
+  "dealer_prices": [
+   1360
+  ],
+  "ocr_codes": [
+   "DSL-02-355"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 86,
+  "image": "DELITON/pages/SUSP/p-086.jpg",
+  "dealer_prices": [
+   768,
+   768,
+   768
+  ],
+  "ocr_codes": [
+   "DSL-02-366",
+   "DSL-02-367",
+   "DSL-02-368"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 87,
+  "image": "DELITON/pages/SUSP/p-087.jpg",
+  "dealer_prices": [
+   1360,
+   1360
+  ],
+  "ocr_codes": [
+   "DSL-02-369",
+   "DSL-02-370"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 88,
+  "image": "DELITON/pages/SUSP/p-088.jpg",
+  "dealer_prices": [
+   960,
+   960
+  ],
+  "ocr_codes": [
+   "DSL-02-371",
+   "DSL-02-372"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 89,
+  "image": "DELITON/pages/SUSP/p-089.jpg",
+  "dealer_prices": [
+   960,
+   960,
+   960
+  ],
+  "ocr_codes": [
+   "DSL-02-374",
+   "DSL-02-375",
+   "DSL-02-376"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 90,
+  "image": "DELITON/pages/SUSP/p-090.jpg",
+  "dealer_prices": [
+   960,
+   960,
+   960
+  ],
+  "ocr_codes": [
+   "DSL-02-377",
+   "DSL-02-378",
+   "DSL-02-379"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 91,
+  "image": "DELITON/pages/SUSP/p-091.jpg",
+  "dealer_prices": [
+   1088,
+   1088,
+   1088
+  ],
+  "ocr_codes": [
+   "DSL-02-380",
+   "DSL-02-381",
+   "DSL-02-382"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 92,
+  "image": "DELITON/pages/SUSP/p-092.jpg",
+  "dealer_prices": [
+   800,
+   960
+  ],
+  "ocr_codes": [
+   "DSL-02-567",
+   "DSL-02-568"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 93,
+  "image": "DELITON/pages/SUSP/p-093.jpg",
+  "dealer_prices": [
+   1520,
+   1520,
+   1520
+  ],
+  "ocr_codes": [
+   "DSL-02-571",
+   "DSL-02-572",
+   "DSL-02-573"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 94,
+  "image": "DELITON/pages/SUSP/p-094.jpg",
+  "dealer_prices": [
+   528,
+   528
+  ],
+  "ocr_codes": [
+   "DSL-02-392",
+   "DSL-02-393"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 95,
+  "image": "DELITON/pages/SUSP/p-095.jpg",
+  "dealer_prices": [
+   1088
+  ],
+  "ocr_codes": [
+   "DSL-02-397"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 96,
+  "image": "DELITON/pages/SUSP/p-096.jpg",
+  "dealer_prices": [
+   560,
+   560
+  ],
+  "ocr_codes": [
+   "DSL-02-398",
+   "DSL-02-399"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 97,
+  "image": "DELITON/pages/SUSP/p-097.jpg",
+  "dealer_prices": [
+   480
+  ],
+  "ocr_codes": [
+   "DSL-02-400"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 98,
+  "image": "DELITON/pages/SUSP/p-098.jpg",
+  "dealer_prices": [
+   928,
+   928
+  ],
+  "ocr_codes": [
+   "DSL-02-404",
+   "DSL-02-405"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 99,
+  "image": "DELITON/pages/SUSP/p-099.jpg",
+  "dealer_prices": [
+   1312
+  ],
+  "ocr_codes": [
+   "DSL-02-406"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 100,
+  "image": "DELITON/pages/SUSP/p-100.jpg",
+  "dealer_prices": [
+   1680
+  ],
+  "ocr_codes": [
+   "DSL-02-407"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 101,
+  "image": "DELITON/pages/SUSP/p-101.jpg",
+  "dealer_prices": [
+   1120,
+   768
+  ],
+  "ocr_codes": [
+   "DSL-02-409",
+   "DSL-02-410"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 102,
+  "image": "DELITON/pages/SUSP/p-102.jpg",
+  "dealer_prices": [
+   608
+  ],
+  "ocr_codes": [
+   "DSL-02-414",
+   "DSL-02-416"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 103,
+  "image": "DELITON/pages/SUSP/p-103.jpg",
+  "dealer_prices": [
+   800,
+   832
+  ],
+  "ocr_codes": [
+   "DSL-02-417",
+   "DSL-02-418"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 104,
+  "image": "DELITON/pages/SUSP/p-104.jpg",
+  "dealer_prices": [
+   768
+  ],
+  "ocr_codes": [
+   "DSL-02-419"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 105,
+  "image": "DELITON/pages/SUSP/p-105.jpg",
+  "dealer_prices": [
+   1040
+  ],
+  "ocr_codes": [
+   "DSL-02-423"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 106,
+  "image": "DELITON/pages/SUSP/p-106.jpg",
+  "dealer_prices": [
+   1248,
+   1248
+  ],
+  "ocr_codes": [
+   "DSL-02-424",
+   "DSL-02-425"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 107,
+  "image": "DELITON/pages/SUSP/p-107.jpg",
+  "dealer_prices": [
+   1088
+  ],
+  "ocr_codes": [
+   "DSL-02-427"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 108,
+  "image": "DELITON/pages/SUSP/p-108.jpg",
+  "dealer_prices": [
+   2688
+  ],
+  "ocr_codes": [
+   "DSL-02-428"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 109,
+  "image": "DELITON/pages/SUSP/p-109.jpg",
+  "dealer_prices": [
+   1120
+  ],
+  "ocr_codes": [
+   "DSL-02-429"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 110,
+  "image": "DELITON/pages/SUSP/p-110.jpg",
+  "dealer_prices": [
+   976
+  ],
+  "ocr_codes": [
+   "DSL-02-435"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 111,
+  "image": "DELITON/pages/SUSP/p-111.jpg",
+  "dealer_prices": [
+   896
+  ],
+  "ocr_codes": [
+   "DSL-02-437",
+   "DSL-02-442",
+   "DSL-02-443"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 112,
+  "image": "DELITON/pages/SUSP/p-112.jpg",
+  "dealer_prices": [
+   1008
+  ],
+  "ocr_codes": [
+   "DSL-02-445",
+   "DSL-02-444",
+   "DSL-02-447"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 113,
+  "image": "DELITON/pages/SUSP/p-113.jpg",
+  "dealer_prices": [
+   1008
+  ],
+  "ocr_codes": [
+   "DSL-02-448",
+   "DSL-02-450"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 114,
+  "image": "DELITON/pages/SUSP/p-114.jpg",
+  "dealer_prices": [
+   608
+  ],
+  "ocr_codes": [
+   "DSL-02-453",
+   "DSL-02-451",
+   "DSL-02-454"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 115,
+  "image": "DELITON/pages/SUSP/p-115.jpg",
+  "dealer_prices": [
+   608
+  ],
+  "ocr_codes": [
+   "DSL-02-457"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 116,
+  "image": "DELITON/pages/SUSP/p-116.jpg",
+  "dealer_prices": [
+   864
+  ],
+  "ocr_codes": [
+   "DSL-02-458",
+   "DSL-02-460",
+   "DSL-02-461"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 117,
+  "image": "DELITON/pages/SUSP/p-117.jpg",
+  "dealer_prices": [
+   864
+  ],
+  "ocr_codes": [
+   "DSL-02-462",
+   "DSL-02-463"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 118,
+  "image": "DELITON/pages/SUSP/p-118.jpg",
+  "dealer_prices": [
+   6720
+  ],
+  "ocr_codes": [
+   "DSL-02-497"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 119,
+  "image": "DELITON/pages/SUSP/p-119.jpg",
+  "dealer_prices": [
+   7024
+  ],
+  "ocr_codes": [
+   "DSL-02-500"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 120,
+  "image": "DELITON/pages/SUSP/p-120.jpg",
+  "dealer_prices": [
+   4880,
+   3168,
+   2880
+  ],
+  "ocr_codes": [
+   "DSL-02-501",
+   "DSL-02-503"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 121,
+  "image": "DELITON/pages/SUSP/p-121.jpg",
+  "dealer_prices": [
+   2160
+  ],
+  "ocr_codes": [
+   "DSL-02-506"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 122,
+  "image": "DELITON/pages/SUSP/p-122.jpg",
+  "dealer_prices": [
+   7680
+  ],
+  "ocr_codes": [
+   "DSL-02-520"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 123,
+  "image": "DELITON/pages/SUSP/p-123.jpg",
+  "dealer_prices": [
+   10080
+  ],
+  "ocr_codes": [
+   "DSL-02-523"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 124,
+  "image": "DELITON/pages/SUSP/p-124.jpg",
+  "dealer_prices": [
+   10080
+  ],
+  "ocr_codes": [
+   "DSL-02-526"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 125,
+  "image": "DELITON/pages/SUSP/p-125.jpg",
+  "dealer_prices": [
+   4528
+  ],
+  "ocr_codes": [
+   "DSL-02-533"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 126,
+  "image": "DELITON/pages/SUSP/p-126.jpg",
+  "dealer_prices": [
+   3168,
+   4736
+  ],
+  "ocr_codes": [
+   "DSL-02-535",
+   "DSL-02-536"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 127,
+  "image": "DELITON/pages/SUSP/p-127.jpg",
+  "dealer_prices": [
+   1088
+  ],
+  "ocr_codes": [
+   "DSL-01-124",
+   "DSL-01-125",
+   "DSL-01-126",
+   "DSL-01-127"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 128,
+  "image": "DELITON/pages/SUSP/p-128.jpg",
+  "dealer_prices": [
+   1040
+  ],
+  "ocr_codes": [
+   "DSL-01-131"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 129,
+  "image": "DELITON/pages/SUSP/p-129.jpg",
+  "dealer_prices": [
+   1088
+  ],
+  "ocr_codes": [
+   "DSL-02-362"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 130,
+  "image": "DELITON/pages/SUSP/p-130.jpg",
+  "dealer_prices": [
+   12560
+  ],
+  "ocr_codes": [
+   "DL128S"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 131,
+  "image": "DELITON/pages/SUSP/p-131.jpg",
+  "dealer_prices": [
+   9280
+  ],
+  "ocr_codes": [
+   "DL149S"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 132,
+  "image": "DELITON/pages/SUSP/p-132.jpg",
+  "dealer_prices": [
+   6400
+  ],
+  "ocr_codes": [
+   "DL150S"
+  ]
+ },
+ {
+  "catalogue": "SUSP",
+  "page": 133,
+  "image": "DELITON/pages/SUSP/p-133.jpg",
+  "dealer_prices": [
+   960
+  ],
+  "ocr_codes": [
+   "DL154S"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 2,
+  "image": "DELITON/pages/WALLW/p-002.jpg",
+  "dealer_prices": [
+   6500
+  ],
+  "ocr_codes": [
+   "DL472wW"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 3,
+  "image": "DELITON/pages/WALLW/p-003.jpg",
+  "dealer_prices": [
+   5150
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 4,
+  "image": "DELITON/pages/WALLW/p-004.jpg",
+  "dealer_prices": [
+   4000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 5,
+  "image": "DELITON/pages/WALLW/p-005.jpg",
+  "dealer_prices": [
+   5510
+  ],
+  "ocr_codes": [
+   "DL436W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 6,
+  "image": "DELITON/pages/WALLW/p-006.jpg",
+  "dealer_prices": [
+   8850
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 7,
+  "image": "DELITON/pages/WALLW/p-007.jpg",
+  "dealer_prices": [
+   5665
+  ],
+  "ocr_codes": [
+   "DL54C"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 8,
+  "image": "DELITON/pages/WALLW/p-008.jpg",
+  "dealer_prices": [
+   7050
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 9,
+  "image": "DELITON/pages/WALLW/p-009.jpg",
+  "dealer_prices": [
+   5450
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 10,
+  "image": "DELITON/pages/WALLW/p-010.jpg",
+  "dealer_prices": [
+   5450,
+   5450
+  ],
+  "ocr_codes": [
+   "DL516W",
+   "DL517W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 11,
+  "image": "DELITON/pages/WALLW/p-011.jpg",
+  "dealer_prices": [
+   5150
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 12,
+  "image": "DELITON/pages/WALLW/p-012.jpg",
+  "dealer_prices": [
+   3200
+  ],
+  "ocr_codes": [
+   "DL523W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 13,
+  "image": "DELITON/pages/WALLW/p-013.jpg",
+  "dealer_prices": [
+   5550
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 14,
+  "image": "DELITON/pages/WALLW/p-014.jpg",
+  "dealer_prices": [
+   5665
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 15,
+  "image": "DELITON/pages/WALLW/p-015.jpg",
+  "dealer_prices": [
+   3300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 16,
+  "image": "DELITON/pages/WALLW/p-016.jpg",
+  "dealer_prices": [
+   3950
+  ],
+  "ocr_codes": [
+   "DL420W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 17,
+  "image": "DELITON/pages/WALLW/p-017.jpg",
+  "dealer_prices": [
+   11000
+  ],
+  "ocr_codes": [
+   "DL442W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 18,
+  "image": "DELITON/pages/WALLW/p-018.jpg",
+  "dealer_prices": [
+   5250
+  ],
+  "ocr_codes": [
+   "DL419W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 19,
+  "image": "DELITON/pages/WALLW/p-019.jpg",
+  "dealer_prices": [
+   3200
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 20,
+  "image": "DELITON/pages/WALLW/p-020.jpg",
+  "dealer_prices": [
+   4485
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 21,
+  "image": "DELITON/pages/WALLW/p-021.jpg",
+  "dealer_prices": [
+   11500
+  ],
+  "ocr_codes": [
+   "DL435w"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 22,
+  "image": "DELITON/pages/WALLW/p-022.jpg",
+  "dealer_prices": [
+   3400
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 23,
+  "image": "DELITON/pages/WALLW/p-023.jpg",
+  "dealer_prices": [
+   4850
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 24,
+  "image": "DELITON/pages/WALLW/p-024.jpg",
+  "dealer_prices": [
+   3000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 25,
+  "image": "DELITON/pages/WALLW/p-025.jpg",
+  "dealer_prices": [
+   4250,
+   5650
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 26,
+  "image": "DELITON/pages/WALLW/p-026.jpg",
+  "dealer_prices": [
+   2850
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 27,
+  "image": "DELITON/pages/WALLW/p-027.jpg",
+  "dealer_prices": [
+   3550
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 28,
+  "image": "DELITON/pages/WALLW/p-028.jpg",
+  "dealer_prices": [
+   4550
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 29,
+  "image": "DELITON/pages/WALLW/p-029.jpg",
+  "dealer_prices": [
+   2870
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 30,
+  "image": "DELITON/pages/WALLW/p-030.jpg",
+  "dealer_prices": [
+   3500
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 31,
+  "image": "DELITON/pages/WALLW/p-031.jpg",
+  "dealer_prices": [
+   2350
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 32,
+  "image": "DELITON/pages/WALLW/p-032.jpg",
+  "dealer_prices": [
+   2765
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 33,
+  "image": "DELITON/pages/WALLW/p-033.jpg",
+  "dealer_prices": [
+   3400
+  ],
+  "ocr_codes": [
+   "DL533W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 34,
+  "image": "DELITON/pages/WALLW/p-034.jpg",
+  "dealer_prices": [
+   2500
+  ],
+  "ocr_codes": [
+   "DL577W_"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 35,
+  "image": "DELITON/pages/WALLW/p-035.jpg",
+  "dealer_prices": [
+   2480,
+   4960
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 36,
+  "image": "DELITON/pages/WALLW/p-036.jpg",
+  "dealer_prices": [
+   2550
+  ],
+  "ocr_codes": [
+   "DL430W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 37,
+  "image": "DELITON/pages/WALLW/p-037.jpg",
+  "dealer_prices": [
+   4015
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 38,
+  "image": "DELITON/pages/WALLW/p-038.jpg",
+  "dealer_prices": [
+   4015
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 39,
+  "image": "DELITON/pages/WALLW/p-039.jpg",
+  "dealer_prices": [
+   4510
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 40,
+  "image": "DELITON/pages/WALLW/p-040.jpg",
+  "dealer_prices": [
+   2950,
+   2950
+  ],
+  "ocr_codes": [
+   "DL424W",
+   "DL425W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 41,
+  "image": "DELITON/pages/WALLW/p-041.jpg",
+  "dealer_prices": [
+   2950
+  ],
+  "ocr_codes": [
+   "DL426W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 42,
+  "image": "DELITON/pages/WALLW/p-042.jpg",
+  "dealer_prices": [
+   3770
+  ],
+  "ocr_codes": [
+   "DL5\u00e960W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 43,
+  "image": "DELITON/pages/WALLW/p-043.jpg",
+  "dealer_prices": [
+   2360,
+   1650
+  ],
+  "ocr_codes": [
+   "DL346W",
+   "DL427W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 44,
+  "image": "DELITON/pages/WALLW/p-044.jpg",
+  "dealer_prices": [
+   3165
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 45,
+  "image": "DELITON/pages/WALLW/p-045.jpg",
+  "dealer_prices": [
+   4050
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 46,
+  "image": "DELITON/pages/WALLW/p-046.jpg",
+  "dealer_prices": [
+   3650
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 47,
+  "image": "DELITON/pages/WALLW/p-047.jpg",
+  "dealer_prices": [
+   3650
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 48,
+  "image": "DELITON/pages/WALLW/p-048.jpg",
+  "dealer_prices": [
+   5150
+  ],
+  "ocr_codes": [
+   "DL524W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 49,
+  "image": "DELITON/pages/WALLW/p-049.jpg",
+  "dealer_prices": [
+   2400
+  ],
+  "ocr_codes": [
+   "DL349W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 50,
+  "image": "DELITON/pages/WALLW/p-050.jpg",
+  "dealer_prices": [
+   3400
+  ],
+  "ocr_codes": [
+   "DL525W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 51,
+  "image": "DELITON/pages/WALLW/p-051.jpg",
+  "dealer_prices": [
+   2000,
+   2200
+  ],
+  "ocr_codes": [
+   "DL428W",
+   "DL429W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 52,
+  "image": "DELITON/pages/WALLW/p-052.jpg",
+  "dealer_prices": [
+   3900
+  ],
+  "ocr_codes": [
+   "DL431W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 53,
+  "image": "DELITON/pages/WALLW/p-053.jpg",
+  "dealer_prices": [
+   2000,
+   2000
+  ],
+  "ocr_codes": [
+   "DL362W",
+   "DL363w"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 54,
+  "image": "DELITON/pages/WALLW/p-054.jpg",
+  "dealer_prices": [
+   2065,
+   2655
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 55,
+  "image": "DELITON/pages/WALLW/p-055.jpg",
+  "dealer_prices": [
+   7050,
+   8710
+  ],
+  "ocr_codes": [
+   "DL120W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 56,
+  "image": "DELITON/pages/WALLW/p-056.jpg",
+  "dealer_prices": [
+   1770
+  ],
+  "ocr_codes": [
+   "DL311W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 57,
+  "image": "DELITON/pages/WALLW/p-057.jpg",
+  "dealer_prices": [
+   1600,
+   1600
+  ],
+  "ocr_codes": [
+   "DL570W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 58,
+  "image": "DELITON/pages/WALLW/p-058.jpg",
+  "dealer_prices": [
+   1675
+  ],
+  "ocr_codes": [
+   "DL312W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 59,
+  "image": "DELITON/pages/WALLW/p-059.jpg",
+  "dealer_prices": [
+   1950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 60,
+  "image": "DELITON/pages/WALLW/p-060.jpg",
+  "dealer_prices": [
+   4600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 61,
+  "image": "DELITON/pages/WALLW/p-061.jpg",
+  "dealer_prices": [
+   1300,
+   1600,
+   1300
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 62,
+  "image": "DELITON/pages/WALLW/p-062.jpg",
+  "dealer_prices": [
+   2360,
+   2360
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 63,
+  "image": "DELITON/pages/WALLW/p-063.jpg",
+  "dealer_prices": [
+   1600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 64,
+  "image": "DELITON/pages/WALLW/p-064.jpg",
+  "dealer_prices": [
+   1650,
+   1650
+  ],
+  "ocr_codes": [
+   "DL537W_"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 65,
+  "image": "DELITON/pages/WALLW/p-065.jpg",
+  "dealer_prices": [
+   2250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 66,
+  "image": "DELITON/pages/WALLW/p-066.jpg",
+  "dealer_prices": [
+   3650
+  ],
+  "ocr_codes": [
+   "DL539"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 67,
+  "image": "DELITON/pages/WALLW/p-067.jpg",
+  "dealer_prices": [
+   1650,
+   1650
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 68,
+  "image": "DELITON/pages/WALLW/p-068.jpg",
+  "dealer_prices": [
+   2000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 69,
+  "image": "DELITON/pages/WALLW/p-069.jpg",
+  "dealer_prices": [
+   1580,
+   1920
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 70,
+  "image": "DELITON/pages/WALLW/p-070.jpg",
+  "dealer_prices": [
+   3180
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 71,
+  "image": "DELITON/pages/WALLW/p-071.jpg",
+  "dealer_prices": [
+   4485
+  ],
+  "ocr_codes": [
+   "DL348W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 72,
+  "image": "DELITON/pages/WALLW/p-072.jpg",
+  "dealer_prices": [
+   4500,
+   4500
+  ],
+  "ocr_codes": [
+   "DL5",
+   "DL532W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 73,
+  "image": "DELITON/pages/WALLW/p-073.jpg",
+  "dealer_prices": [
+   4300
+  ],
+  "ocr_codes": [
+   "DL434W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 74,
+  "image": "DELITON/pages/WALLW/p-074.jpg",
+  "dealer_prices": [
+   2200
+  ],
+  "ocr_codes": [
+   "DL5s0w"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 75,
+  "image": "DELITON/pages/WALLW/p-075.jpg",
+  "dealer_prices": [
+   2150
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 76,
+  "image": "DELITON/pages/WALLW/p-076.jpg",
+  "dealer_prices": [
+   1010,
+   2065
+  ],
+  "ocr_codes": [
+   "DL78W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 77,
+  "image": "DELITON/pages/WALLW/p-077.jpg",
+  "dealer_prices": [
+   2100,
+   2895
+  ],
+  "ocr_codes": [
+   "DL58W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 78,
+  "image": "DELITON/pages/WALLW/p-078.jpg",
+  "dealer_prices": [
+   3200
+  ],
+  "ocr_codes": [
+   "DL62W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 79,
+  "image": "DELITON/pages/WALLW/p-079.jpg",
+  "dealer_prices": [
+   2715
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 80,
+  "image": "DELITON/pages/WALLW/p-080.jpg",
+  "dealer_prices": [
+   4720
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 81,
+  "image": "DELITON/pages/WALLW/p-081.jpg",
+  "dealer_prices": [
+   2010
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 82,
+  "image": "DELITON/pages/WALLW/p-082.jpg",
+  "dealer_prices": [
+   2950,
+   5630
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 83,
+  "image": "DELITON/pages/WALLW/p-083.jpg",
+  "dealer_prices": [
+   3350
+  ],
+  "ocr_codes": [
+   "DL433W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 84,
+  "image": "DELITON/pages/WALLW/p-084.jpg",
+  "dealer_prices": [
+   2610
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 85,
+  "image": "DELITON/pages/WALLW/p-085.jpg",
+  "dealer_prices": [
+   1125,
+   1125
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 86,
+  "image": "DELITON/pages/WALLW/p-086.jpg",
+  "dealer_prices": [
+   2250
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 87,
+  "image": "DELITON/pages/WALLW/p-087.jpg",
+  "dealer_prices": [
+   2200,
+   2200
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 88,
+  "image": "DELITON/pages/WALLW/p-088.jpg",
+  "dealer_prices": [
+   1770,
+   1770
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 89,
+  "image": "DELITON/pages/WALLW/p-089.jpg",
+  "dealer_prices": [
+   2290
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 90,
+  "image": "DELITON/pages/WALLW/p-090.jpg",
+  "dealer_prices": [
+   1150
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 91,
+  "image": "DELITON/pages/WALLW/p-091.jpg",
+  "dealer_prices": [
+   4350,
+   7675
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 92,
+  "image": "DELITON/pages/WALLW/p-092.jpg",
+  "dealer_prices": [
+   1900
+  ],
+  "ocr_codes": [
+   "DL308W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 93,
+  "image": "DELITON/pages/WALLW/p-093.jpg",
+  "dealer_prices": [
+   2150
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 94,
+  "image": "DELITON/pages/WALLW/p-094.jpg",
+  "dealer_prices": [
+   1950
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 95,
+  "image": "DELITON/pages/WALLW/p-095.jpg",
+  "dealer_prices": [
+   1770
+  ],
+  "ocr_codes": [
+   "DL49W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 96,
+  "image": "DELITON/pages/WALLW/p-096.jpg",
+  "dealer_prices": [
+   1650
+  ],
+  "ocr_codes": [
+   "DL50W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 97,
+  "image": "DELITON/pages/WALLW/p-097.jpg",
+  "dealer_prices": [
+   1580,
+   1580
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 98,
+  "image": "DELITON/pages/WALLW/p-098.jpg",
+  "dealer_prices": [
+   2150
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 99,
+  "image": "DELITON/pages/WALLW/p-099.jpg",
+  "dealer_prices": [
+   2240
+  ],
+  "ocr_codes": [
+   "DL57W"
+  ]
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 100,
+  "image": "DELITON/pages/WALLW/p-100.jpg",
+  "dealer_prices": [
+   5600
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WALLW",
+  "page": 101,
+  "image": "DELITON/pages/WALLW/p-101.jpg",
+  "dealer_prices": [
+   1650
+  ],
+  "ocr_codes": [
+   "DL51W"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 2,
+  "image": "DELITON/pages/WBRK/p-02.jpg",
+  "dealer_prices": [
+   2240
+  ],
+  "ocr_codes": [
+   "DL65W"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 3,
+  "image": "DELITON/pages/WBRK/p-03.jpg",
+  "dealer_prices": [
+   1040
+  ],
+  "ocr_codes": [
+   "DL66W",
+   "DL67W"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 4,
+  "image": "DELITON/pages/WBRK/p-04.jpg",
+  "dealer_prices": [
+   2080
+  ],
+  "ocr_codes": [
+   "DL68w"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 5,
+  "image": "DELITON/pages/WBRK/p-05.jpg",
+  "dealer_prices": [
+   3360
+  ],
+  "ocr_codes": [
+   "DL73W"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 6,
+  "image": "DELITON/pages/WBRK/p-06.jpg",
+  "dealer_prices": [
+   1376
+  ],
+  "ocr_codes": [
+   "DL64W"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 7,
+  "image": "DELITON/pages/WBRK/p-07.jpg",
+  "dealer_prices": [
+   3120
+  ],
+  "ocr_codes": [
+   "DL76W"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 8,
+  "image": "DELITON/pages/WBRK/p-08.jpg",
+  "dealer_prices": [
+   5280,
+   6560
+  ],
+  "ocr_codes": [
+   "DL120S",
+   "DL121S"
+  ]
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 9,
+  "image": "DELITON/pages/WBRK/p-09.jpg",
+  "dealer_prices": [
+   8320
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 10,
+  "image": "DELITON/pages/WBRK/p-10.jpg",
+  "dealer_prices": [
+   1792
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 11,
+  "image": "DELITON/pages/WBRK/p-11.jpg",
+  "dealer_prices": [
+   1200,
+   640
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 12,
+  "image": "DELITON/pages/WBRK/p-12.jpg",
+  "dealer_prices": [
+   1120
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 13,
+  "image": "DELITON/pages/WBRK/p-13.jpg",
+  "dealer_prices": [
+   2368,
+   2368
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 14,
+  "image": "DELITON/pages/WBRK/p-14.jpg",
+  "dealer_prices": [
+   1280,
+   2080
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 15,
+  "image": "DELITON/pages/WBRK/p-15.jpg",
+  "dealer_prices": [
+   3665,
+   5200
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 17,
+  "image": "DELITON/pages/WBRK/p-17.jpg",
+  "dealer_prices": [
+   2704
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 18,
+  "image": "DELITON/pages/WBRK/p-18.jpg",
+  "dealer_prices": [
+   2880
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 19,
+  "image": "DELITON/pages/WBRK/p-19.jpg",
+  "dealer_prices": [
+   1056
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 20,
+  "image": "DELITON/pages/WBRK/p-20.jpg",
+  "dealer_prices": [
+   1520
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 21,
+  "image": "DELITON/pages/WBRK/p-21.jpg",
+  "dealer_prices": [
+   928,
+   1152
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 22,
+  "image": "DELITON/pages/WBRK/p-22.jpg",
+  "dealer_prices": [
+   1088
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 23,
+  "image": "DELITON/pages/WBRK/p-23.jpg",
+  "dealer_prices": [
+   1840,
+   1440
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 24,
+  "image": "DELITON/pages/WBRK/p-24.jpg",
+  "dealer_prices": [
+   1360,
+   1248
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 25,
+  "image": "DELITON/pages/WBRK/p-25.jpg",
+  "dealer_prices": [
+   672,
+   672,
+   1280
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 26,
+  "image": "DELITON/pages/WBRK/p-26.jpg",
+  "dealer_prices": [
+   1440,
+   2000
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 27,
+  "image": "DELITON/pages/WBRK/p-27.jpg",
+  "dealer_prices": [
+   720,
+   928,
+   1088
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 28,
+  "image": "DELITON/pages/WBRK/p-28.jpg",
+  "dealer_prices": [
+   1760
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 29,
+  "image": "DELITON/pages/WBRK/p-29.jpg",
+  "dealer_prices": [
+   2185
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 30,
+  "image": "DELITON/pages/WBRK/p-30.jpg",
+  "dealer_prices": [
+   1440,
+   1520
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 31,
+  "image": "DELITON/pages/WBRK/p-31.jpg",
+  "dealer_prices": [
+   1600,
+   1600,
+   1440,
+   1440
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 32,
+  "image": "DELITON/pages/WBRK/p-32.jpg",
+  "dealer_prices": [
+   3040
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 33,
+  "image": "DELITON/pages/WBRK/p-33.jpg",
+  "dealer_prices": [
+   1888,
+   4416
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 34,
+  "image": "DELITON/pages/WBRK/p-34.jpg",
+  "dealer_prices": [
+   2688,
+   2640
+  ],
+  "ocr_codes": []
+ },
+ {
+  "catalogue": "WBRK",
+  "page": 35,
+  "image": "DELITON/pages/WBRK/p-35.jpg",
+  "dealer_prices": [
+   1376
+  ],
+  "ocr_codes": [
+   "DL59W"
+  ]
+ }
+]
