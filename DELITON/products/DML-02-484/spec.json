@@ -10,5 +10,21 @@
   "catalogue": "MIRC",
   "page": 23,
   "needs_check": true,
-  "note": "Printed 940880DL has anomalous prefix 9408. Literal remaining digits give 80. Verify before use."
+  "note": "Printed 940880DL has anomalous prefix 9408. Literal remaining digits give 80. Verify before use. Conflicting entry for same code on MIRROR-46. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-02-484",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "300*125*140 mm",
+      "light_source": "Led 5wx2 (3 in 1)",
+      "colour": "Brush Gold",
+      "material": "Metal + Aluminium + Acrylic",
+      "price_code": "94051170DL",
+      "dealer_price": 1170,
+      "catalogue": "MIRROR",
+      "page": 46,
+      "needs_check": true,
+      "note": "Different printed price in MIRC-23. Verify applicable price."
+    }
+  ]
 }

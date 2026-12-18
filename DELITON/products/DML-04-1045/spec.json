@@ -10,5 +10,21 @@
   "catalogue": "MIRC",
   "page": 12,
   "needs_check": true,
-  "note": "Price printed over another line. Verify 9405784DL."
+  "note": "Price printed over another line. Verify 9405784DL. Conflicting entry for same code on MIRROR-35. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-04-1045",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "300*130*110mm",
+      "light_source": "LED 3W*2+2W",
+      "colour": "Black + Gold",
+      "material": "Stainless Steel + Acrylic",
+      "price_code": "94051040DL",
+      "dealer_price": 1040,
+      "catalogue": "MIRROR",
+      "page": 35,
+      "needs_check": true,
+      "note": "Different printed price in MIRC-12. Verify applicable price."
+    }
+  ]
 }

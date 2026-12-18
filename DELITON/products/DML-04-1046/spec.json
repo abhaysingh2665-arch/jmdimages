@@ -10,5 +10,21 @@
   "catalogue": "MIRC",
   "page": 12,
   "needs_check": true,
-  "note": "Printed LED 3W*2+3W for three heads. Verify rating."
+  "note": "Printed LED 3W*2+3W for three heads. Verify rating. Conflicting entry for same code on MIRROR-35. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-04-1046",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "460*130*110mm",
+      "light_source": "LED 3W*2+3W",
+      "colour": "Black + Gold",
+      "material": "Stainless Steel + Acrylic",
+      "price_code": "94051320DL",
+      "dealer_price": 1320,
+      "catalogue": "MIRROR",
+      "page": 35,
+      "needs_check": true,
+      "note": "Different printed price in MIRC-12. Verify applicable price."
+    }
+  ]
 }

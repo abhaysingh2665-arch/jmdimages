@@ -8,5 +8,23 @@
   "price_code": "9405800DL",
   "dealer_price": 800,
   "catalogue": "MIRC",
-  "page": 3
+  "page": 3,
+  "needs_check": true,
+  "note": "Conflicting entry for same code on MIRROR-42. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DL29M",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "300MM*W170MM*H80MM",
+      "light_source": "LED*6W*2 Three Color",
+      "colour": "GOLD + BLACK",
+      "material": "Aluminum+Acrylic+Stainless Steel",
+      "price_code": "94051070DL",
+      "dealer_price": 1070,
+      "catalogue": "MIRROR",
+      "page": 42,
+      "needs_check": true,
+      "note": "Different printed price in MIRC-3. Verify applicable price."
+    }
+  ]
 }

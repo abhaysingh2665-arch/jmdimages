@@ -8,5 +8,23 @@
   "price_code": "9405544DL",
   "dealer_price": 544,
   "catalogue": "MIRC",
-  "page": 16
+  "page": 16,
+  "needs_check": true,
+  "note": "Conflicting entry for same code on MIRROR-38. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-01-152",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "L150*W130*H110mm",
+      "light_source": "2700k",
+      "colour": "Sand Brown",
+      "material": "Metal + Aluminium",
+      "price_code": "9405730DL",
+      "dealer_price": 730,
+      "catalogue": "MIRROR",
+      "page": 38,
+      "needs_check": true,
+      "note": "Different printed price in MIRC-16. Verify applicable price."
+    }
+  ]
 }

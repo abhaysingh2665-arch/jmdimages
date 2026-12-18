@@ -8,5 +8,23 @@
   "price_code": "9405544DL",
   "dealer_price": 544,
   "catalogue": "MIRC",
-  "page": 14
+  "page": 14,
+  "needs_check": true,
+  "note": "Conflicting entry for same code on MIRROR-36. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-04-1050",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "150*160*140mm",
+      "light_source": "LED 3W*1",
+      "colour": "Gold + Black",
+      "material": "Metal + Acrylic",
+      "price_code": "9405725DL",
+      "dealer_price": 725,
+      "catalogue": "MIRROR",
+      "page": 36,
+      "needs_check": true,
+      "note": "Different printed price in MIRC-14. Verify applicable price."
+    }
+  ]
 }
