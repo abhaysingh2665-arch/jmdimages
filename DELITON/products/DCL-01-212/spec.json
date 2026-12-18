@@ -10,5 +10,21 @@
   "catalogue": "CCH",
   "page": 6,
   "needs_check": true,
-  "note": "Printed 940537184DL yields 37184, unusually high compared with the 400 and 600 mm variants. Verify price."
+  "note": "Printed 940537184DL yields 37184, unusually high compared with the 400 and 600 mm variants. Verify price. Conflicting entry for same code on CHJ-15. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DCL-01-212",
+      "product_type": "CHANDILIER",
+      "size_mm": "D800MM",
+      "light_source": "LED 80W",
+      "colour": null,
+      "material": null,
+      "price_code": "94059540DL",
+      "dealer_price": 9540,
+      "catalogue": "CHJ",
+      "page": 15,
+      "needs_check": true,
+      "note": "Code also used on CCH-6 with different specifications and price. Verify identity. Colour and material not printed for this variant."
+    }
+  ]
 }

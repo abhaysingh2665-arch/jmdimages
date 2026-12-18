@@ -8,5 +8,23 @@
   "price_code": "94053984DL",
   "dealer_price": 3984,
   "catalogue": "CCH",
-  "page": 6
+  "page": 6,
+  "needs_check": true,
+  "note": "Conflicting entry for same code on CHJ-15. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DCL-01-210",
+      "product_type": "CHANDILIER",
+      "size_mm": "D400MM",
+      "light_source": "LED60W",
+      "colour": "GOLD.",
+      "material": "METAL+CRYSTAL",
+      "price_code": "94055300DL",
+      "dealer_price": 5300,
+      "catalogue": "CHJ",
+      "page": 15,
+      "needs_check": true,
+      "note": "Code also used on CCH-6 with different specifications and price. Verify identity."
+    }
+  ]
 }
