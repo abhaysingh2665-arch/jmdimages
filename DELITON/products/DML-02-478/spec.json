@@ -8,5 +8,21 @@
   "price_code": "9405880DL",
   "dealer_price": 880,
   "catalogue": "MIRC",
-  "page": 22
+  "page": 22,
+  "needs_check": true,
+  "note": "Conflicting entry for same code on MIRROR-19. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-02-478",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "300*125*140 mm",
+      "light_source": "Led 5wx2 (3 in 1)",
+      "colour": "Black+Bronze",
+      "material": "Metal + Acrylic",
+      "price_code": "94051170DL",
+      "dealer_price": 1170,
+      "catalogue": "MIRROR",
+      "page": 19
+    }
+  ]
 }

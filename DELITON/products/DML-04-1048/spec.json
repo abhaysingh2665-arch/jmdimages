@@ -8,5 +8,21 @@
   "price_code": "9405896DL",
   "dealer_price": 896,
   "catalogue": "MIRC",
-  "page": 13
+  "page": 13,
+  "needs_check": true,
+  "note": "Conflicting entry for same code on MIRROR-18. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-04-1048",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "300*150*100mm",
+      "light_source": "COB 5W*2 LED",
+      "colour": "Black",
+      "material": "Metal",
+      "price_code": "94051190DL",
+      "dealer_price": 1190,
+      "catalogue": "MIRROR",
+      "page": 18
+    }
+  ]
 }

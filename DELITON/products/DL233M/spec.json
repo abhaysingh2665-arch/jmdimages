@@ -1,0 +1,30 @@
+{
+  "code": "DL233M",
+  "product_type": "MIRROR LIGHT",
+  "size_mm": "L300MM*150MM*100MM",
+  "light_source": "LED 10W 3000K-6500K",
+  "colour": "BRONZE",
+  "material": "METAL+ACRYLIC",
+  "price_code": "94051475DL",
+  "dealer_price": 1475,
+  "catalogue": "MIRROR",
+  "page": 29,
+  "needs_check": true,
+  "note": "DL233M printed for both two- and three-head versions. Verify model codes.",
+  "alternate_specs": [
+    {
+      "code": "DL233M",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "L460MM*150MM*100MM",
+      "light_source": "LED 15W 3000K-6500K",
+      "colour": "BRONZE",
+      "material": "METAL+ACRYLIC",
+      "price_code": "94052010DL",
+      "dealer_price": 2010,
+      "catalogue": "MIRROR",
+      "page": 29,
+      "needs_check": true,
+      "note": "DL233M printed for both two- and three-head versions. Verify model codes."
+    }
+  ]
+}

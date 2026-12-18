@@ -8,5 +8,21 @@
   "price_code": "94051232DL",
   "dealer_price": 1232,
   "catalogue": "MIRC",
-  "page": 8
+  "page": 8,
+  "needs_check": true,
+  "note": "Conflicting entry for same code on MIRROR-28. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-04-1031",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "460*140*120mm",
+      "light_source": "LED 5W+2W*3",
+      "colour": "Pearl Black",
+      "material": "Stainless Steel + Acrylic",
+      "price_code": "94051640DL",
+      "dealer_price": 1640,
+      "catalogue": "MIRROR",
+      "page": 28
+    }
+  ]
 }

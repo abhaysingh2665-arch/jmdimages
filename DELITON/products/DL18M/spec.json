@@ -10,5 +10,21 @@
   "catalogue": "MIRC",
   "page": 2,
   "needs_check": true,
-  "note": "Printed W17MM differs from W170MM for related models. Check width."
+  "note": "Printed W17MM differs from W170MM for related models. Check width. Conflicting entry for same code on MIRROR-22. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DL18M",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "L160MM*W17MM*H100MM",
+      "light_source": "LED*6W*1 Three Color",
+      "colour": "GOLD + BLACK",
+      "material": "Aluminum+Acrylic+Stainless Steel",
+      "price_code": "9405620DL",
+      "dealer_price": 620,
+      "catalogue": "MIRROR",
+      "page": 22,
+      "needs_check": true,
+      "note": "Check printed W17MM width."
+    }
+  ]
 }

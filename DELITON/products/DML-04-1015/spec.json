@@ -10,5 +10,21 @@
   "catalogue": "MIRC",
   "page": 5,
   "needs_check": true,
-  "note": "Same printed size across all three light counts. Verify length."
+  "note": "Same printed size across all three light counts. Verify length. Conflicting entry for same code on MIRROR-24. Verify against both pages.",
+  "alternate_specs": [
+    {
+      "code": "DML-04-1015",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "460*100*130mm",
+      "light_source": "LED*5W*1 (3 in 1)",
+      "colour": "Black + Gold",
+      "material": "Aluminium + Acrylic + Stainless Steel",
+      "price_code": "9405640DL",
+      "dealer_price": 640,
+      "catalogue": "MIRROR",
+      "page": 24,
+      "needs_check": true,
+      "note": "Same length printed across three models. Verify."
+    }
+  ]
 }
