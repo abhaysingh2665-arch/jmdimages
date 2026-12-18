@@ -6,5 +6,27 @@
     "ARTX-5",
     "ARTX-6"
   ],
-  "failed": []
+  "failed": [],
+  "spec_done": [
+    "ARTX-2",
+    "ARTX-3",
+    "ARTX-4",
+    "ARTX-5",
+    "ARTX-6",
+    "ARTX-7",
+    "ARTX-9",
+    "ARTX-10",
+    "ARTX-11",
+    "ARTX-12",
+    "IMPR-3",
+    "IMPR-5",
+    "IMPR-7",
+    "IMPR-9",
+    "IMPR-11",
+    "IMPR-13",
+    "IMPR-15",
+    "IMPR-17",
+    "IMPR-19",
+    "IMPR-21"
+  ]
 }
