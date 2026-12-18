@@ -1,0 +1,30 @@
+{
+  "code": "DSL-02-445",
+  "product_type": "SUSPENDED LIGHT",
+  "size_mm": "D400 mm",
+  "light_source": "E27*1",
+  "colour": "Yellow",
+  "material": "metal",
+  "price_code": "94051008DL",
+  "dealer_price": 1008,
+  "catalogue": "SUSP",
+  "page": 112,
+  "needs_check": true,
+  "note": "Printed as Yellow on pages 112 and 113. Page 113 shows a coffee pendant.",
+  "alternate_specs": [
+    {
+      "code": "DSL-02-445",
+      "product_type": "SUSPENDED LIGHT",
+      "size_mm": "D400 mm",
+      "light_source": "E27*1",
+      "colour": "Yellow",
+      "material": "metal",
+      "price_code": "94051008DL",
+      "dealer_price": 1008,
+      "catalogue": "SUSP",
+      "page": 113,
+      "needs_check": true,
+      "note": "Printed as Yellow on pages 112 and 113. Page 113 shows a coffee pendant."
+    }
+  ]
+}
