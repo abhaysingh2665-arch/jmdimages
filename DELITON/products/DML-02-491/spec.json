@@ -1,0 +1,30 @@
+{
+  "code": "DML-02-491",
+  "product_type": "MIRROR LIGHT",
+  "size_mm": "300*125*140 mm",
+  "light_source": "Led 5wx2 (3 in 1)",
+  "colour": "Bronze Gold",
+  "material": "Metal + Acrylic",
+  "price_code": "9405928DL",
+  "dealer_price": 928,
+  "catalogue": "MIRC",
+  "page": 25,
+  "needs_check": true,
+  "note": "Conflicting prices for same code on MIRC-25 and MIRROR-8. Verify before use.",
+  "alternate_specs": [
+    {
+      "code": "DML-02-491",
+      "product_type": "MIRROR LIGHT",
+      "size_mm": "300*125*140 mm",
+      "light_source": "Led 5wx2 (3 in 1)",
+      "colour": "Bronze Gold",
+      "material": "Metal + Acrylic",
+      "price_code": "94051235DL",
+      "dealer_price": 1235,
+      "catalogue": "MIRROR",
+      "page": 8,
+      "needs_check": true,
+      "note": "Conflicting prices for same code on MIRC-25 and MIRROR-8. Verify before use."
+    }
+  ]
+}
