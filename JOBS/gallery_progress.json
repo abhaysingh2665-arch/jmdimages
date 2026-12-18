@@ -299,7 +299,17 @@
     "GEO-5441-T",
     "GEO-5443-1",
     "GEO-5444-AB",
-    "GEO-5500--CUSTOMIZABLE"
+    "GEO-5500--CUSTOMIZABLE",
+    "GEO-5700-AB",
+    "GEO-5800-1",
+    "GEO-5950-3",
+    "GEO-6008-12AMB",
+    "GEO-6008-12SM",
+    "GEO-6066",
+    "GEO-6300-H",
+    "GEO-6302-H",
+    "GEO-6410-WH",
+    "GEO-6501-F"
   ],
   "failed": []
 }
