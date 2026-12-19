@@ -469,7 +469,17 @@
     "GEO-K11-CC",
     "GEO-L01-1",
     "GEO-L03-1",
-    "GEO-LD141-14"
+    "GEO-LD141-14",
+    "GEO-LED-3XA",
+    "GEO-LED-5X-CH",
+    "GEO-LL7001-BK",
+    "GEO-LL7001-RUSTIC",
+    "GEO-LL7002-RUSTIC",
+    "GEO-LL7002-WH",
+    "GEO-LL7003-BK",
+    "GEO-LL7003-RUSTIC",
+    "GEO-LL7004-1",
+    "GEO-LM4250"
   ],
   "failed": []
 }
