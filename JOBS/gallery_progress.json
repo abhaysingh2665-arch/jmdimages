@@ -529,7 +529,17 @@
     "GEO-FEATHER-WL-65",
     "GEO-FY08",
     "GEO-FY08-250",
-    "GEO-FY08-400"
+    "GEO-FY08-400",
+    "GEO-GEH-RING",
+    "GEO-GEH-RING-400",
+    "GEO-GEH-RING-600",
+    "GEO-GEH-RING-900",
+    "GEO-GEP-AB-400",
+    "GEO-GEP-AB-600",
+    "GEO-GEP-COP-400",
+    "GEO-GEP-COP-600",
+    "GEO-GEW-318",
+    "GEO-GEW-6506-AB-600"
   ],
   "failed": []
 }
