@@ -499,7 +499,17 @@
     "GEO-MD8050-6COP",
     "GEO-MD8050-WCOP",
     "GEO-MD8060-W",
-    "GEO-MD8070-W"
+    "GEO-MD8070-W",
+    "GEO-R500-AC",
+    "GEO-T406-10",
+    "GEO-TL-8445--FL-ON-REQUEST",
+    "GEO-TL-8500--FL-ON-REQUEST",
+    "GEO-TL-8520",
+    "GEO-TL2016",
+    "GEO-WP0165",
+    "GEO-YL---1P",
+    "GEO-8821",
+    "GEO-8821-350"
   ],
   "failed": []
 }
