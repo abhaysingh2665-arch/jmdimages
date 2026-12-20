@@ -739,7 +739,12 @@
     "GEO-MD1606-LCH",
     "GEO-MD1606-LGD",
     "GEO-TL-05",
-    "GEO-TL2205D-DW"
+    "GEO-TL2205D-DW",
+    "GEO-TL2206C-DW",
+    "GEO-TL2206D-LW",
+    "GEO-TL2208C-AB",
+    "GEO-TL2208D-AC",
+    "GEO-TL2209D-AB"
   ],
   "failed": []
 }
