@@ -164,6 +164,10 @@
     {
       "page": "MSUSP-70",
       "reason": "The catalogue does not identify the complete bead count for each length. Separate full-length references are needed to verify the product images."
+    },
+    {
+      "page": "MSUSP-72",
+      "reason": "DL358S verified. DL359S, DL471S, and DL480S need images that match the catalogue counts of 24, 36, and 48 crystals."
     }
   ],
   "spec_done": [
