@@ -168,6 +168,10 @@
     {
       "page": "MSUSP-72",
       "reason": "DL358S verified. DL359S, DL471S, and DL480S need images that match the catalogue counts of 24, 36, and 48 crystals."
+    },
+    {
+      "page": "MSUSP-73",
+      "reason": "Generated images varied the globe count between views and did not verify against the catalogue variants."
     }
   ],
   "spec_done": [
