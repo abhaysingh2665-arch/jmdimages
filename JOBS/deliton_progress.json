@@ -155,7 +155,12 @@
     "MSUSP-67",
     "MSUSP-68"
   ],
-  "failed": [],
+  "failed": [
+    {
+      "page": "MSUSP-69",
+      "reason": "The catalogue does not identify the complete bead count for each length. Separate full-length references are needed to verify the product images."
+    }
+  ],
   "spec_done": [
     "ARTX-2",
     "ARTX-3",
