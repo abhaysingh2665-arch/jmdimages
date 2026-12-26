@@ -218,6 +218,10 @@
     {
       "page": "MSUSP-73",
       "reason": "Generated images varied the globe count between views and did not verify against the catalogue variants."
+    },
+    {
+      "page": "MSUSP-121",
+      "reason": "Single and three-head variants verified. Six-head variant pending because generated main and room views show seven drops. The catalogue prints DSL-02-540 on both the single and six-head variants."
     }
   ],
   "spec_done": [
