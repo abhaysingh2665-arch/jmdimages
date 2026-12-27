@@ -417,6 +417,10 @@
     {
       "page": "SUSP-37",
       "reason": "The exact twelve-tube count could not be verified consistently across the three finish variants in the generated main and room views."
+    },
+    {
+      "page": "SUSP-68",
+      "reason": "Catalogue shows three individual pendants in different finishes, while the shared spec says six heads. Per-variant configuration requires confirmation."
     }
   ],
   "spec_done": [
