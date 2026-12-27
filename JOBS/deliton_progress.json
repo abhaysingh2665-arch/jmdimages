@@ -384,6 +384,10 @@
     {
       "page": "WALLW-67",
       "reason": "DL569W verified. DL568W main image was rejected by image generation output moderation on two attempts. White variant remains pending."
+    },
+    {
+      "page": "SUSP-37",
+      "reason": "The exact twelve-tube count could not be verified consistently across the three finish variants in the generated main and room views."
     }
   ],
   "spec_done": [
