@@ -435,6 +435,10 @@
     {
       "page": "SUSP-68",
       "reason": "Catalogue shows three individual pendants in different finishes, while the shared spec says six heads. Per-variant configuration requires confirmation."
+    },
+    {
+      "page": "SUSP-83",
+      "reason": "DSL-02-353 images verified. DSL-02-354 has a separate code and price, with no separately identifiable product photo."
     }
   ],
   "spec_done": [
