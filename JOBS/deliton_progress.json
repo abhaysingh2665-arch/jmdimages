@@ -540,6 +540,10 @@
     {
       "page": "MIRROR-29",
       "reason": "DL233M is printed for both two-head and three-head products. Images supplied for the primary two-head spec. The three-head variant needs a confirmed distinct code."
+    },
+    {
+      "page": "MIRROR-50",
+      "reason": "DL230M is the only printed code for one-, two-, and three-head fixtures. The existing spec flags head count as unconfirmed."
     }
   ],
   "spec_done": [
