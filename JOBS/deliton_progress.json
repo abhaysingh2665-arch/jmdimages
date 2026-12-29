@@ -565,7 +565,7 @@
   "failed": [
     {
       "page": "MSUSP-69",
-      "reason": "The catalogue does not identify the complete bead count for each length. Separate full-length references are needed to verify the product images."
+      "reason": "Macro details verified for DL504S, DL505S and DL506S. Main and room views require separate full-length references to confirm bead count and layout for each length."
     },
     {
       "page": "MSUSP-70",
