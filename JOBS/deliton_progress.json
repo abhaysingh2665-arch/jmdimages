@@ -572,7 +572,7 @@
     },
     {
       "page": "MSUSP-72",
-      "reason": "DL358S, DL359S and DL471S verified. DL480S still needs images matching the 48-crystal catalogue count."
+      "reason": "DL358S, DL359S and DL471S verified. DL480S macro verified. Main and room still need a verified 48-crystal match."
     },
     {
       "page": "MSUSP-121",
