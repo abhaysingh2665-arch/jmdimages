@@ -584,7 +584,7 @@
     },
     {
       "page": "SUSP-37",
-      "reason": "The exact twelve-tube count could not be verified consistently across the three finish variants in the generated main and room views."
+      "reason": "Macro images verified for DSL-03-741, DSL-03-742 and DSL-03-743. Main and room views still need a verified twelve-tube match."
     },
     {
       "page": "SUSP-68",
