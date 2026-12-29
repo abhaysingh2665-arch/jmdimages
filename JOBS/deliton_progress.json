@@ -559,7 +559,8 @@
     "WBRK-33",
     "WBRK-34",
     "WBRK-35",
-    "MSUSP-73"
+    "MSUSP-73",
+    "SUSP-37"
   ],
   "failed": [
     {
@@ -581,10 +582,6 @@
     {
       "page": "WALLW-67",
       "reason": "DL569W verified. DL568W main image was rejected by image generation output moderation on two attempts. White variant remains pending."
-    },
-    {
-      "page": "SUSP-37",
-      "reason": "Macro images verified for all three finishes. Twelve-tube main images verified for DSL-03-741 and DSL-03-742. Their room views and the DSL-03-743 main and room remain pending."
     },
     {
       "page": "SUSP-68",
