@@ -558,7 +558,8 @@
     "WBRK-32",
     "WBRK-33",
     "WBRK-34",
-    "WBRK-35"
+    "WBRK-35",
+    "MSUSP-73"
   ],
   "failed": [
     {
@@ -572,10 +573,6 @@
     {
       "page": "MSUSP-72",
       "reason": "DL358S verified. DL359S, DL471S, and DL480S need images that match the catalogue counts of 24, 36, and 48 crystals."
-    },
-    {
-      "page": "MSUSP-73",
-      "reason": "DL181S image set verified against the seven-globe inset. Remaining variants need images with consistent catalogue globe counts. DL182S image set verified against its catalogue inset. DL183S image set verified against ten-globe inset. DL481S image set verified against its 12-globe catalogue inset. DL184S image set verified against its 13-globe catalogue inset. DL185S image set verified against its 14-globe catalogue inset. DL186S main and detail verified. Room view still needs a fourteen-globe match."
     },
     {
       "page": "MSUSP-121",
