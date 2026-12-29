@@ -575,7 +575,7 @@
     },
     {
       "page": "MSUSP-73",
-      "reason": "Generated images varied the globe count between views and did not verify against the catalogue variants."
+      "reason": "DL181S image set verified against the seven-globe inset. Remaining variants need images with consistent catalogue globe counts."
     },
     {
       "page": "MSUSP-121",
