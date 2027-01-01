@@ -1,5 +1,15 @@
 {
  "note": "Queue for ChatGPT image generation, in priority order. For each product make <CODE>_1_main_v1.jpg (white background), <CODE>_2_room_v1.jpg, <CODE>_3_detail_v1.jpg in DELITON/products/<CODE>/, 2000x2000, matching spec.json and the catalogue photo exactly. Push every 20 products. Do not stop after one batch: continue down the list until it is finished.",
+ "priority_0_hero_chandeliers_BLACKBAMBA": {
+  "instruction": "DO THESE FIRST, before anything else in this queue. Folder is BLACKBAMBA/products/<CODE>/ (not DELITON). Each has <CODE>_ref.jpg (supplier photo) and spec.json. Make <CODE>_1_main_v1.jpg (pure white background, whole fitting incl. chain and ceiling cup, no text), <CODE>_2_room_v1.jpg (Indian living or dining room), <CODE>_3_detail_v1.jpg (close-up of the metal fins and crystals), 2000x2000. Match the fin colour, crystal colour and number of tiers in the reference exactly. Do not copy the text overlay. Smaller sizes (300 mm) should look proportionally more compact than 500 mm. Push as soon as these 5 are done with the codes in the commit message.",
+  "codes": [
+   "BB-1207-300RD-GD-AM",
+   "BB-1207-400RD-GD-AM",
+   "BB-1207-400RD-BK-SM",
+   "BB-1207-500RD-BK-SM",
+   "BB-1207-500-LRG-GD"
+  ]
+ },
  "priority_1_no_images_not_listed": [
   "DL559W",
   "DL568W",
