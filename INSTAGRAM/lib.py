@@ -48,11 +48,18 @@ def pick(folder, part):
     fs = sorted(f for f in glob.glob(os.path.join(ROOT, folder, f"*_{part}_*.jpg")) if "_c1" not in f) \
          or sorted(glob.glob(os.path.join(ROOT, folder, f"*_{part}_*.jpg")))
     return fs[-1] if fs else None
+def held(r):
+    """Ranges whose photos are blown-up catalogue cut-outs (soft, with stray lines): not good enough to post."""
+    f = r["folder"]
+    if f.startswith("GEO"): return "held back: photo quality (catalogue cut-out)"
+    if f.startswith("DELITON") and not [x for x in glob.glob(os.path.join(ROOT, f, "*_1_main_v*.jpg")) if "_c1" not in x]: return "held back: no finished photo yet"
+    return ""
 def products():
     out = []
     for r in csv.DictReader(open(os.path.join(HERE, "products.csv"), encoding="utf-8")):
         if r["qty"] in ("", "0"): continue
         if r["asin"] in EXCLUDE: continue
+        if held(r): continue
         name, specs, kind = parse(r["title"])
         if not name or BANNED.search(name + " " + specs): continue
         room = pick(r["folder"], "2_room") or pick(r["folder"], "5_lifestyle")
@@ -64,12 +71,18 @@ def products():
     rank = lambda p: 0 if p["folder"].startswith("JMD-TLC") else 1 if p["folder"].startswith("BLACKBAMBA") else 2
     hero = sorted([p for p in out if p["folder"].startswith(("BLACKBAMBA", "JMD-TLC", "ORV-"))], key=rank)
     rest = [p for p in out if p not in hero]
-    groups = {}
-    for p in rest: groups.setdefault(p["kind"][0], []).append(p)
+    def band(p):
+        try: v = float(p["price"])
+        except Exception: v = 1e9
+        return 0 if v <= 3000 else 1 if v <= 6000 else 2 if v <= 10000 else 3
     mixed = []
-    while any(groups.values()):
-        for k in list(groups):
-            if groups[k]: mixed.append(groups[k].pop(0))
+    for b in range(4):                      # mass-market first, premium last
+        groups = {}
+        for p in rest:
+            if band(p) == b: groups.setdefault(p["kind"][0], []).append(p)
+        while any(groups.values()):
+            for k in list(groups):
+                if groups[k]: mixed.append(groups[k].pop(0))
     return hero + mixed
 def caption(p):
     kind = p["kind"]; price = rupees(p["price"])
