@@ -1,0 +1,34 @@
+name: Google Business Profile - post next ORAVELLE product
+on:
+  schedule:
+    - cron: "30 7 * * *"    # 1:00 pm IST, once a day
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Type 1 to preview without posting"
+        default: "1"
+permissions:
+  contents: write
+concurrency: google-profile
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python INSTAGRAM/build_queue.py
+      - run: python GOOGLE/post.py
+        env:
+          GBP_CLIENT_ID: ${{ secrets.GBP_CLIENT_ID }}
+          GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+          GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN }}
+          GBP_ACCOUNT_ID: ${{ secrets.GBP_ACCOUNT_ID }}
+          GBP_LOCATION_ID: ${{ secrets.GBP_LOCATION_ID }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          POSTS_PER_RUN: "1"
+      - run: |
+          git config user.name "oravelle-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add GOOGLE/posted.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Google profile: update posted list" && git pull --rebase && git push)
