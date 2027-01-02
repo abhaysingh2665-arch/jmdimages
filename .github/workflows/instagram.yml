@@ -1,0 +1,32 @@
+name: Instagram - post next ORAVELLE product
+on:
+  schedule:
+    - cron: "30 6 * * *"    # 12:00 noon IST
+    - cron: "30 13 * * *"   # 7:00 pm IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Type 1 to preview without posting"
+        default: "1"
+permissions:
+  contents: write
+concurrency: instagram
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python INSTAGRAM/build_queue.py
+      - run: python INSTAGRAM/post.py
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          POSTS_PER_RUN: "1"
+      - run: |
+          git config user.name "oravelle-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add INSTAGRAM/queue.json
+          git diff --cached --quiet || (git commit -m "Instagram: update queue" && git pull --rebase && git push)
