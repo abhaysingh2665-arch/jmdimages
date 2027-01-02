@@ -5,8 +5,6 @@
   "light_source": "LED 5W*2",
   "colour": "Pearl Black",
   "material": "Stainless Steel + Acrylic",
-  "price_code": "9405784DL",
-  "dealer_price": 784,
   "catalogue": "MIRC",
   "page": 9,
   "needs_check": true,
@@ -19,8 +17,6 @@
       "light_source": "LED 5W*2",
       "colour": "Pearl Black",
       "material": "Stainless Steel + Acrylic",
-      "price_code": "94051040DL",
-      "dealer_price": 1040,
       "catalogue": "MIRROR",
       "page": 26
     }

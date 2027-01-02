@@ -5,8 +5,6 @@
   "light_source": "Led 5w (3 in 1)",
   "colour": "Black+Bronze",
   "material": "Metal + Acrylic",
-  "price_code": "9405592DL",
-  "dealer_price": 592,
   "catalogue": "MIRC",
   "page": 22,
   "needs_check": true,
@@ -19,8 +17,6 @@
       "light_source": "Led 5w (3 in 1)",
       "colour": "Black+Bronze",
       "material": "Metal + Acrylic",
-      "price_code": "9405790DL",
-      "dealer_price": 790,
       "catalogue": "MIRROR",
       "page": 19
     }

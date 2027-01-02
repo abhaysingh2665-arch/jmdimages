@@ -5,8 +5,6 @@
   "light_source": "LED 10W*3+5W",
   "colour": "Coffee Color",
   "material": "Aluminium + Acrylic",
-  "price_code": "94051248DL",
-  "dealer_price": 1248,
   "catalogue": "MIRC",
   "page": 10,
   "needs_check": true,
@@ -19,8 +17,6 @@
       "light_source": "LED 10W*3+5W",
       "colour": "Coffee Color",
       "material": "Aluminium + Acrylic",
-      "price_code": "94051660DL",
-      "dealer_price": 1660,
       "catalogue": "MIRROR",
       "page": 31
     }
