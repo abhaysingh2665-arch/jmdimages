@@ -38,6 +38,8 @@ jobs:
       - name: Remember what was posted and refresh the link-in-bio shop page
         if: always()
         run: |
-          (cd INSTAGRAM && python shop.py) || true
-          git add INSTAGRAM/posted.json docs 2>/dev/null || true
+          (cd INSTAGRAM && python shop.py && python tracker.py) || true
+          git config user.name "oravelle-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add INSTAGRAM/posted.json INSTAGRAM/tracker.csv INSTAGRAM/TRACKER.md docs 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Instagram: posted list" && git pull --rebase && git push)

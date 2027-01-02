@@ -4,6 +4,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 RAW = "https://raw.githubusercontent.com/abhaysingh2665-arch/jmdimages/main/"
 BANNED = re.compile(r"\b(deliton|geo|tlc|f ?plus|fulux|jmd)\b", re.I)
 SOURCES = {"deliton", "geo", "tlc"}
+EXCLUDE = {"B0HWXRYYF8": "held back: uses the Hello Kitty character (trademark risk)"}
 KINDS = [("mirror light", "Mirror light", "bathroom and vanity", ["mirrorlight", "bathroomdecor"]),
          ("chandelier", "Chandelier", "living room and hall", ["chandelier", "jhumar"]),
          ("floor lamp", "Floor lamp", "living room and reading corner", ["floorlamp", "livingroomdecor"]),
@@ -23,13 +24,13 @@ SEARCH = {"mirror light": "bathroom mirror light, LED vanity light, wash basin l
           "light": "fancy lights for home, decorative lights for living room"}
 def parse(title):
     """'ORAVELLE Deliton DL349W White and Milky Wall Light, 1 x G4 Holder, 27 cm – tail' -> name, specs, kind"""
-    head = re.split(r"\s[–-]\s", title, 1)[0]
-    toks = head.split()
+    toks = title.split()
     if toks and toks[0].upper() == "ORAVELLE": toks = toks[1:]
-    if toks and toks[0].lower() in SOURCES:
+    if toks and re.match(r"(tlc|geo|deliton)-", toks[0], re.I): toks = toks[1:]      # 'TLC-2016/1 Pink ...'
+    elif toks and toks[0].lower() in SOURCES:
         toks = toks[1:]
-        while toks and (re.search(r"\d", toks[0]) or toks[0].endswith("-") or (toks[0].isupper() and len(toks[0]) <= 3)): toks = toks[1:]
-    head = " ".join(toks)
+        while toks and (re.search(r"\d", toks[0]) or toks[0] in "-–" or toks[0].endswith("-") or re.fullmatch(r"[A-Z-]{1,8}", toks[0]) and ("-" in toks[0] or len(toks[0]) <= 3)): toks = toks[1:]
+    head = re.split(r"\s[–-]\s", " ".join(toks), 1)[0]
     name, _, specs = head.partition(",")
     name = re.split(r"\s+for\s+", name.strip(), 1, flags=re.I)[0].strip(); specs = specs.strip(" ,")
     if len(specs) > 70 or "(" in specs: specs = ""          # hero titles: keep the caption clean
@@ -51,6 +52,7 @@ def products():
     out = []
     for r in csv.DictReader(open(os.path.join(HERE, "products.csv"), encoding="utf-8")):
         if r["qty"] in ("", "0"): continue
+        if r["asin"] in EXCLUDE: continue
         name, specs, kind = parse(r["title"])
         if not name or BANNED.search(name + " " + specs): continue
         room = pick(r["folder"], "2_room") or pick(r["folder"], "5_lifestyle")
@@ -59,7 +61,7 @@ def products():
         r.update(name=name, specs=specs, kind=kind, room=room, main=main, detail=detail)
         out.append(r)
     # hero ranges first, then rotate through the kinds so the feed stays mixed
-    rank = lambda p: 0 if p["folder"].startswith("BLACKBAMBA") else 1 if p["folder"].startswith("JMD-TLC") else 2
+    rank = lambda p: 0 if p["folder"].startswith("JMD-TLC") else 1 if p["folder"].startswith("BLACKBAMBA") else 2
     hero = sorted([p for p in out if p["folder"].startswith(("BLACKBAMBA", "JMD-TLC", "ORV-"))], key=rank)
     rest = [p for p in out if p not in hero]
     groups = {}
