@@ -7,6 +7,9 @@ on:
       dry_run:
         description: "Type 1 to preview without posting"
         default: "1"
+      count:
+        description: "How many products to post in this run (blank = normal pace)"
+        default: ""
 permissions:
   contents: write
 concurrency: instagram
@@ -20,6 +23,8 @@ jobs:
       - run: pip install --quiet pillow
       - name: Draw the cover slides
         run: cd INSTAGRAM && python prepare.py
+        env:
+          POSTS_PER_RUN: ${{ github.event.inputs.count }}
       - name: Publish the covers so Instagram can fetch them
         if: ${{ github.event.inputs.dry_run != '1' }}
         run: |
@@ -35,6 +40,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_API_HOST: ${{ vars.IG_API_HOST }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
+          POST_GAP: ${{ github.event.inputs.count != '' && '150' || '20' }}
       - name: Remember what was posted and refresh the link-in-bio shop page
         if: always()
         run: |

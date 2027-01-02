@@ -36,7 +36,7 @@ for p in todo:
         if left is not None:
             print("Posts still allowed in this 24 hours:", left)
             if left <= 3: print("Close to Meta's daily cap - stopping here; the rest go out in later runs."); break
-        time.sleep(20)
+        time.sleep(int(os.environ.get("POST_GAP") or 20))
     print("Posting", p["asin"], len(p["images"]), "image(s)")
     if DRY: print(p["caption"], "\n", *p["images"], sep="\n"); continue
     if len(p["images"]) == 1:
