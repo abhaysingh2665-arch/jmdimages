@@ -11,7 +11,8 @@ def http(url, data=None, headers=None):
     req = urllib.request.Request(url, data=data, headers=headers or {}, method="POST")
     try: return json.load(urllib.request.urlopen(req, timeout=60))
     except urllib.error.HTTPError as e: sys.exit(f"Google API error {e.code}: {e.read().decode()[:500]}")
-queue = json.load(open(os.path.join(ROOT, "INSTAGRAM", "queue.json")))
+sys.path.insert(0, os.path.join(ROOT, "INSTAGRAM")); import lib
+queue = [{"asin": p["asin"], "caption": lib.caption(p), "images": [lib.url(p["room"] or p["main"])]} for p in lib.products()]
 posted = json.load(open(SP)) if os.path.exists(SP) else {}
 todo = [p for p in queue if p["asin"] not in posted][:N]
 if not todo: print("Nothing left to post."); sys.exit(0)
@@ -20,7 +21,7 @@ if not DRY and not all(E(k) for k in need):
 tok = None
 for p in todo:
     text = p["caption"].split("#")[0]                       # hashtags do nothing on Google
-    text = "\n".join(l for l in text.splitlines() if "amazon.in" not in l and "link in our bio" not in l).strip()
+    text = "\n".join(l for l in text.splitlines() if "amazon.in" not in l and "link in bio" not in l and "Save this" not in l).strip()
     body = {"languageCode": "en-IN", "topicType": "STANDARD", "summary": text + "\n\nTap Shop to buy on Amazon.",
             "callToAction": {"actionType": "SHOP", "url": f"https://www.amazon.in/dp/{p['asin']}"},
             "media": [{"mediaFormat": "PHOTO", "sourceUrl": p["images"][0]}]}

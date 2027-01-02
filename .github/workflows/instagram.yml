@@ -1,8 +1,7 @@
-name: Instagram - post next ORAVELLE product
+name: Instagram - post next ORAVELLE products
 on:
   schedule:
-    - cron: "30 6 * * *"    # 12:00 noon IST
-    - cron: "30 13 * * *"   # 7:00 pm IST
+    - cron: "30 3-15 * * *"   # every hour from 9:00 am to 9:00 pm IST
   workflow_dispatch:
     inputs:
       dry_run:
@@ -11,6 +10,8 @@ on:
 permissions:
   contents: write
 concurrency: instagram
+env:
+  POSTS_PER_RUN: "2"           # 13 runs a day x 2 = 26 posts a day
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -18,16 +19,25 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python INSTAGRAM/build_queue.py
-      - run: python INSTAGRAM/post.py
+      - run: pip install --quiet pillow
+      - name: Draw the cover slides
+        run: cd INSTAGRAM && python prepare.py
+      - name: Publish the covers so Instagram can fetch them
+        if: ${{ github.event.inputs.dry_run != '1' }}
+        run: |
+          git config user.name "oravelle-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add INSTAGRAM/covers
+          git diff --cached --quiet || (git commit -m "Instagram: covers" && git pull --rebase && git push)
+          sleep 75
+      - name: Post to Instagram
+        run: python INSTAGRAM/post.py
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_API_HOST: ${{ vars.IG_API_HOST }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
-          POSTS_PER_RUN: "1"
-      - run: |
-          git config user.name "oravelle-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add INSTAGRAM/queue.json
-          git diff --cached --quiet || (git commit -m "Instagram: update queue" && git pull --rebase && git push)
+      - name: Remember what was posted
+        run: |
+          git add INSTAGRAM/posted.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Instagram: posted list" && git pull --rebase && git push)
