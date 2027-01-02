@@ -76,7 +76,7 @@ def caption(p):
     tags = " ".join("#" + t for t in (kind[3] + ["homedecorindia", "interiordesignindia", "oravelle"]))
     lines = [f"{p['name']} for {kind[2]}, by ORAVELLE." + (f" {price} with pan-India delivery." if price else " Pan-India delivery."),
              "", (p["specs"] + ". " if p["specs"] else "") + "Ships anywhere in India through Amazon, with easy returns.",
-             "", "Buy now: tap the link in our bio, then tap this light to open it on Amazon.", f"Or search on Amazon: amazon.in/dp/{p['asin']}",
+             "", f"Buy on Amazon: amazon.in/dp/{p['asin']}",
              "", "Looking for " + SEARCH.get(kind[0], SEARCH["light"]) + "? Save this for your home makeover and share it with whoever is doing up their house.",
              "", tags]
     cap = "\n".join(lines)
@@ -122,7 +122,7 @@ def make_cover(p, dest):
     if price:
         f = F(36, 700); w = d.textlength(price, font=f)
         d.rounded_rectangle((70, 1234, 70 + w + 52, 1296), radius=31, fill=GOLD); d.text((96, 1243), price, font=f, fill=BG); x = 70 + w + 52 + 26
-    d.text((x, 1232), "Pan-India delivery  ·  Buy now: link in bio", font=F(24, 500), fill=CREAM)
+    d.text((x, 1232), "Pan-India delivery  ·  Buy on Amazon", font=F(24, 500), fill=CREAM)
     d.text((x, 1262), f"amazon.in/dp/{p['asin']}", font=F(32, 700), fill="white")
     os.makedirs(os.path.dirname(dest), exist_ok=True); im.save(dest, quality=92)
 def posted(path):
