@@ -73,7 +73,13 @@ def products():
     return hero + mixed
 def caption(p):
     kind = p["kind"]; price = rupees(p["price"])
-    tags = " ".join("#" + t for t in (kind[3] + ["homedecorindia", "interiordesignindia", "oravelle"]))
+    ROOM = {"mirror light": ["bathroomdesign", "vanitylights", "modernbathroom"], "chandelier": ["livingroomdecor", "luxurylighting", "diningroomdecor"],
+            "floor lamp": ["cozycorner", "luxurylighting", "readingnook"], "table lamp": ["bedsidelamp", "studytable", "luxurylighting"],
+            "ceiling light": ["falseceiling", "bedroomdecor", "luxurylighting"], "pendant light": ["diningroomdecor", "livingroomdecor", "luxurylighting"],
+            "hanging light": ["diningroomdecor", "livingroomdecor", "luxurylighting"], "wall light": ["livingroomdecor", "bedroomdecor", "luxurylighting"]}
+    pool = [t for t in ROOM.get(kind[0], ["livingroomdecor", "luxurylighting", "homelighting"]) if t not in kind[3]]
+    extra = pool[sum(map(ord, p["asin"])) % len(pool)]          # rotates by product, stays the same for a given product
+    tags = " ".join("#" + t for t in (kind[3] + [extra, "homedecorindia", "oravelle"]))
     lines = [f"{p['name']} for {kind[2]}, by ORAVELLE." + (f" {price} with pan-India delivery." if price else " Pan-India delivery."),
              "", (p["specs"] + ". " if p["specs"] else "") + "Ships anywhere in India through Amazon, with easy returns.",
              "", f"Buy on Amazon: amazon.in/dp/{p['asin']}",
