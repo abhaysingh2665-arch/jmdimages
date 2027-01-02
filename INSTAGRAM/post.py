@@ -3,7 +3,7 @@ Content Publishing API. Needs two secrets: IG_USER_ID and IG_ACCESS_TOKEN.
 DRY_RUN=1 prints what would be posted and changes nothing."""
 import datetime, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__)); QP = os.path.join(HERE, "next.json"); PP = os.path.join(HERE, "posted.json")
-HOST = os.environ.get("IG_API_HOST") or "https://graph.instagram.com"
+HOST = os.environ.get("IG_API_HOST") or "https://graph.facebook.com"
 UID = os.environ.get("IG_USER_ID", ""); TOK = os.environ.get("IG_ACCESS_TOKEN", "")
 DRY = os.environ.get("DRY_RUN", "") == "1"
 def call(path, **params):
