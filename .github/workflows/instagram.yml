@@ -1,7 +1,7 @@
 name: Instagram - post next ORAVELLE products
 on:
   schedule:
-    - cron: "30 3,5,7,9,11,13,15 * * *"   # 9 am to 9 pm IST, every 2 hours (7 runs)
+    - cron: "30 2-17 * * *"   # every hour, 8 am to 11 pm IST (16 runs a day)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -10,8 +10,6 @@ on:
 permissions:
   contents: write
 concurrency: instagram
-env:
-  POSTS_PER_RUN: "2"           # 7 runs a day x 2 = 14 posts a day
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -38,6 +36,7 @@ jobs:
           IG_API_HOST: ${{ vars.IG_API_HOST }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
       - name: Remember what was posted and refresh the link-in-bio shop page
+        if: always()
         run: |
           (cd INSTAGRAM && python shop.py) || true
           git add INSTAGRAM/posted.json docs 2>/dev/null || true
