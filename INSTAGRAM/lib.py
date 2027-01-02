@@ -12,6 +12,15 @@ KINDS = [("mirror light", "Mirror light", "bathroom and vanity", ["mirrorlight",
          ("pendant light", "Pendant light", "dining table and living room", ["pendantlight", "hanginglights"]),
          ("hanging light", "Hanging light", "dining table and living room", ["hanginglights", "pendantlight"]),
          ("wall light", "Wall light", "living room and bedroom", ["walllight", "walldecor"])]
+SEARCH = {"mirror light": "bathroom mirror light, LED vanity light, wash basin light",
+          "chandelier": "jhumar for living room, chandelier for hall, modern chandelier for home",
+          "floor lamp": "floor lamp for living room, corner lamp, standing lamp for home",
+          "table lamp": "bedside lamp, table lamp for bedroom, study lamp",
+          "ceiling light": "ceiling lights for living room, false ceiling light, bedroom ceiling light",
+          "pendant light": "hanging lights for dining table, pendant lights for living room, hanging lamp",
+          "hanging light": "hanging lights for living room, dining table hanging light, hanging lamp",
+          "wall light": "wall lights for living room, wall lamp for bedroom, fancy wall light",
+          "light": "fancy lights for home, decorative lights for living room"}
 def parse(title):
     """'ORAVELLE Deliton DL349W White and Milky Wall Light, 1 x G4 Holder, 27 cm – tail' -> name, specs, kind"""
     head = re.split(r"\s[–-]\s", title, 1)[0]
@@ -65,8 +74,9 @@ def caption(p):
     tags = " ".join("#" + t for t in (kind[3] + ["homedecorindia", "interiordesignindia", "oravelle"]))
     lines = [f"{p['name']} for {kind[2]}, by ORAVELLE." + (f" {price} with pan-India delivery." if price else " Pan-India delivery."),
              "", (p["specs"] + ". " if p["specs"] else "") + "Ships anywhere in India through Amazon, with easy returns.",
-             "", f"Buy on Amazon: amazon.in/dp/{p['asin']}", "Full ORAVELLE store: link in bio.",
-             "", "Save this for your next room makeover.", "", tags]
+             "", "Buy now: tap the link in our bio, then tap this light to open it on Amazon.", f"Or search on Amazon: amazon.in/dp/{p['asin']}",
+             "", "Looking for " + SEARCH.get(kind[0], SEARCH["light"]) + "? Save this for your home makeover and share it with whoever is doing up their house.",
+             "", tags]
     cap = "\n".join(lines)
     assert not BANNED.search(cap), cap
     return cap
@@ -110,7 +120,7 @@ def make_cover(p, dest):
     if price:
         f = F(36, 700); w = d.textlength(price, font=f)
         d.rounded_rectangle((70, 1234, 70 + w + 52, 1296), radius=31, fill=GOLD); d.text((96, 1243), price, font=f, fill=BG); x = 70 + w + 52 + 26
-    d.text((x, 1232), "Pan-India delivery  ·  Buy on Amazon", font=F(24, 500), fill=CREAM)
+    d.text((x, 1232), "Pan-India delivery  ·  Buy now: link in bio", font=F(24, 500), fill=CREAM)
     d.text((x, 1262), f"amazon.in/dp/{p['asin']}", font=F(32, 700), fill="white")
     os.makedirs(os.path.dirname(dest), exist_ok=True); im.save(dest, quality=92)
 def posted(path):

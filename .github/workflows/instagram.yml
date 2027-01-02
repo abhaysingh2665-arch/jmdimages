@@ -1,9 +1,7 @@
 name: Instagram - post next ORAVELLE products
 on:
   schedule:
-    - cron: "30 5 * * *"    # 11:00 am IST
-    - cron: "30 9 * * *"    # 3:00 pm IST
-    - cron: "30 14 * * *"   # 8:00 pm IST
+    - cron: "30 3,5,7,9,11,13,15 * * *"   # 9 am to 9 pm IST, every 2 hours (7 runs)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -13,7 +11,7 @@ permissions:
   contents: write
 concurrency: instagram
 env:
-  POSTS_PER_RUN: "1"           # 3 runs a day x 1 = 3 posts a day (gentle start after the account lock)
+  POSTS_PER_RUN: "2"           # 7 runs a day x 2 = 14 posts a day
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -39,7 +37,8 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_API_HOST: ${{ vars.IG_API_HOST }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
-      - name: Remember what was posted
+      - name: Remember what was posted and refresh the link-in-bio shop page
         run: |
-          git add INSTAGRAM/posted.json 2>/dev/null || true
+          (cd INSTAGRAM && python shop.py) || true
+          git add INSTAGRAM/posted.json docs 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Instagram: posted list" && git pull --rebase && git push)
