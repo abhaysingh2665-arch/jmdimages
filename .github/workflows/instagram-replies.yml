@@ -1,0 +1,32 @@
+name: Instagram - send Amazon link to commenters
+on:
+  schedule:
+    - cron: "5,20,35,50 2-18 * * *"   # every 15 minutes, 8 am to midnight IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: instagram-replies
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: INSTAGRAM
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet pillow
+      - name: Read comments and send links
+        run: cd INSTAGRAM && python reply.py
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_HOST: ${{ vars.IG_API_HOST }}
+          IG_DM_LIVE: ${{ vars.IG_DM_LIVE }}
+      - name: Remember who was answered
+        if: always()
+        run: |
+          git config user.name "oravelle-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add INSTAGRAM/replied.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Instagram: replied list" && git pull --rebase && git push)
